@@ -1,0 +1,325 @@
+#
+#     ____                        _   _
+#    / ___|___  ___ _ __ ___   ___| |_(_) ___ ___
+#   | |   / _ \/ __| '_ ` _ \ / _ \ __| |/ __/ __|
+#   | |__| (_) \__ \ | | | | |  __/ |_| | (__\__ \
+#    \____\___/|___/_| |_| |_|\___|\__|_|\___|___/
+#
+# Cosméticos do SkyWars.
+#
+# Cada entrada:
+#   display: nome no menu.
+#   permission: vazio = liberado. Se preenchido, precisa da perm OU comprar.
+#   price: coins para comprar (0 = não vende). Quem tem a permission não paga.
+#   icon: bloco SetupItem (material, name, lore, glow).
+#   message: chat do abate. {player} {killer} {final}
+#   particle: partícula 1.8 (happy_villager, crit, heart, flame, spell, cloud).
+#   sound: Sound do Bukkit 1.8.
+#   firework: true solta fogos na vitória.
+#   animation (packet-events): none | mush | storm | helix | spiral | rain | tornado | nova | burst | pulse | lightning
+#   skin: nick da skin (NPC da ilha) ou dono da cabeça (balão).
+#   material: bloco/item na cabeça do balão. [EX: WOOL:14]
+#   count: quantidade de balões (1-4).
+#   offset: altura acima do spawn da ilha.
+#
+
+# Mensagens de abate.
+kill:
+  default:
+    display: '&7Padrão'
+    icon:
+      material: IRON_SWORD
+      lore:
+        - '&7Mensagem de abate padrão do servidor.'
+    message: ''
+  rage:
+    display: '&cRaiva'
+    permission: 'yskywars.cosmetic.kill.rage'
+    price: 800
+    icon:
+      material: REDSTONE
+      lore:
+        - '&7Anuncia o abate com uma'
+        - '&7mensagem agressiva.'
+    message: '&c{killer} dizimou {player}.'
+  ice:
+    display: '&bGelo'
+    permission: 'yskywars.cosmetic.kill.ice'
+    price: 800
+    icon:
+      material: SNOW_BALL
+      lore:
+        - '&7Congela o nome da vítima'
+        - '&7no chat de abate.'
+    message: '&b{killer} congelou {player}.'
+
+# Efeito ao eliminar um jogador (packet-events, estilo Mush).
+bed:
+  default:
+    display: '&7Padrão'
+    icon:
+      material: BED
+      lore:
+        - '&7Raio, anel e hélice ao'
+        - '&7eliminar um inimigo.'
+    particle: firework
+    animation: mush
+    sound: WITHER_DEATH
+  thunder:
+    display: '&eTrovão'
+    permission: 'yskywars.cosmetic.bed.thunder'
+    price: 1200
+    icon:
+      material: BLAZE_ROD
+      lore:
+        - '&7Tempestade com raios e'
+        - '&7partículas de crítico.'
+    particle: crit
+    animation: storm
+    sound: AMBIENCE_THUNDER
+  fire:
+    display: '&cInferno'
+    permission: 'yskywars.cosmetic.bed.fire'
+    price: 1500
+    icon:
+      material: BLAZE_POWDER
+      lore:
+        - '&7Tornado de fogo no local'
+        - '&7da eliminação.'
+    particle: flame
+    animation: tornado
+    sound: GHAST_FIREBALL
+  heart:
+    display: '&dCorações'
+    permission: 'yskywars.cosmetic.bed.heart'
+    price: 1400
+    icon:
+      material: REDSTONE
+      lore:
+        - '&7Explosão de corações ao'
+        - '&7eliminar um inimigo.'
+    particle: heart
+    animation: nova
+  magic:
+    display: '&5Magia'
+    permission: 'yskywars.cosmetic.bed.magic'
+    price: 1600
+    icon:
+      material: ENCHANTMENT_TABLE
+      lore:
+        - '&7Hélice encantada sobe'
+        - '&7no local da eliminação.'
+    particle: enchant
+    animation: helix
+
+# Animações de vitória (packet-events).
+win:
+  default:
+    display: '&7Padrão'
+    icon:
+      material: BARRIER
+      lore:
+        - '&7Sem animação extra na vitória.'
+    firework: false
+    animation: none
+  show:
+    display: '&aShow'
+    permission: 'yskywars.cosmetic.win.show'
+    price: 1500
+    icon:
+      material: FIREWORK
+      lore:
+        - '&7Fogos e explosão de'
+        - '&7partículas na vitória.'
+    firework: true
+    animation: nova
+    particle: firework
+  spiral:
+    display: '&dEspiral'
+    permission: 'yskywars.cosmetic.win.spiral'
+    price: 2000
+    icon:
+      material: NETHER_STAR
+      lore:
+        - '&7Hélice mágica gira em'
+        - '&7volta de você.'
+    firework: true
+    animation: helix
+    particle: witch
+  thunder:
+    display: '&eTrovão'
+    permission: 'yskywars.cosmetic.win.thunder'
+    price: 1800
+    icon:
+      material: BLAZE_POWDER
+      lore:
+        - '&7Raios e tempestade no'
+        - '&7momento da vitória.'
+    animation: storm
+    particle: crit
+    sound: AMBIENCE_THUNDER
+  rain:
+    display: '&bChuva de partículas'
+    permission: 'yskywars.cosmetic.win.rain'
+    price: 1600
+    icon:
+      material: WATER_BUCKET
+      lore:
+        - '&7Chuva de partículas cai'
+        - '&7sobre o vencedor.'
+    animation: rain
+    particle: cloud
+  tornado:
+    display: '&fTornado'
+    permission: 'yskywars.cosmetic.win.tornado'
+    price: 2200
+    icon:
+      material: FEATHER
+      lore:
+        - '&7Um tornado de nuvens sobe'
+        - '&7ao redor de você.'
+    animation: tornado
+    particle: cloud
+
+# Skin dos NPCs da ilha (loja e melhorias) — só o time do jogador.
+# rarity: maior vence se o time tiver mais de uma skin.
+npc:
+  default:
+    display: '&7Padrão'
+    icon:
+      material: 19f85bf314b9cd52184555cf4ddd71c97552ad237a6746096b33455c221741
+      lore:
+        - '&7Skin padrão da loja e'
+        - '&7das melhorias da ilha.'
+    skin: 'Steve'
+    rarity: 0
+  villager:
+    display: '&aAldeão'
+    permission: 'yskywars.cosmetic.npc.villager'
+    price: 1800
+    rarity: 1
+    icon:
+      material: de75cad09f2779a94b7bf959a83c5247d4bdf8ed7d8481bda591530f60d653d5
+      lore:
+        - '&7Troca a skin do NPC da'
+        - '&7sua ilha por um aldeão.'
+    skin: 'Villager'
+  ender:
+    display: '&5Enderman'
+    permission: 'yskywars.cosmetic.npc.ender'
+    price: 2200
+    rarity: 2
+    icon:
+      material: 913c9cdda0a302303275351060a8b4499a7116b204586aa996c40446f7b3857b
+      lore:
+        - '&7NPC da ilha com a skin'
+        - '&7de Enderman.'
+    skin: 'Enderman'
+  herobrine:
+    display: '&8Herobrine'
+    permission: 'yskywars.cosmetic.npc.herobrine'
+    price: 2500
+    rarity: 3
+    icon:
+      material: e742eda592d9b2afd242cf9f5e55ad2a6cb98d79dc1b0e097dc42c74b96ef1ef
+      lore:
+        - '&7A skin mais rara: Herobrine'
+        - '&7nos NPCs do seu time.'
+    skin: 'Herobrine'
+
+# Grito de morte (ouvido por perto).
+scream:
+  default:
+    display: '&7Nenhum'
+    icon:
+      material: BARRIER
+      lore:
+        - '&7Sem grito extra ao morrer.'
+    sound: ''
+  ghast:
+    display: '&cGrito do Ghast'
+    permission: 'yskywars.cosmetic.scream.ghast'
+    price: 900
+    icon:
+      material: GHAST_TEAR
+      lore:
+        - '&7Quem está perto ouve o'
+        - '&7grito de um Ghast.'
+    sound: GHAST_SCREAM
+  wolf:
+    display: '&7Uivo'
+    permission: 'yskywars.cosmetic.scream.wolf'
+    price: 700
+    icon:
+      material: BONE
+      lore:
+        - '&7Uivo de lobo ao morrer.'
+    sound: WOLF_HOWL
+  dragon:
+    display: '&5Dragão'
+    permission: 'yskywars.cosmetic.scream.dragon'
+    price: 2000
+    icon:
+      material: DRAGON_EGG
+      lore:
+        - '&7Rugido do dragão ecoa'
+        - '&7na sua morte.'
+    sound: ENDERDRAGON_GROWL
+
+# Balões presos na ilha (enfeitam o spawn do time).
+balloon:
+  default:
+    display: '&7Nenhum'
+    icon:
+      material: BARRIER
+      lore:
+        - '&7Sem balões na ilha.'
+    material: ''
+  heart:
+    display: '&cCoração'
+    permission: 'yskywars.cosmetic.balloon.heart'
+    price: 1500
+    icon:
+      material: 'WOOL:14'
+      lore:
+        - '&7Balões vermelhos flutuam'
+        - '&7no spawn da sua ilha.'
+    material: 'WOOL:14'
+    count: 3
+    offset: 2.6
+  gold:
+    display: '&6Ouro'
+    permission: 'yskywars.cosmetic.balloon.gold'
+    price: 1500
+    icon:
+      material: GOLD_BLOCK
+      lore:
+        - '&7Balões de ouro enfeitam'
+        - '&7a ilha do time.'
+    material: GOLD_BLOCK
+    count: 2
+    offset: 2.8
+  diamond:
+    display: '&bDiamante'
+    permission: 'yskywars.cosmetic.balloon.diamond'
+    price: 2200
+    icon:
+      material: DIAMOND_BLOCK
+      lore:
+        - '&7Balões de diamante giram'
+        - '&7acima do spawn.'
+    material: DIAMOND_BLOCK
+    count: 3
+    offset: 2.7
+  slime:
+    display: '&aSlime'
+    permission: 'yskywars.cosmetic.balloon.slime'
+    price: 1200
+    icon:
+      material: SLIME_BALL
+      lore:
+        - '&7Balões de slime pulam'
+        - '&7na sua ilha.'
+    material: SLIME_BLOCK
+    count: 2
+    offset: 2.5

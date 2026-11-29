@@ -1,0 +1,53 @@
+#
+#      ___                  _
+#     / _ \ _   _  ___  ___| |_ ___
+#    | | | | | | |/ _ \/ __| __/ __|
+#    | |_| | |_| |  __/\__ \ |_\__ \
+#     \__\_\\__,_|\___||___/\__|___/
+#
+# Missões diárias. O progresso zera à meia-noite (UTC).
+#
+# type: KILLS | WINS | FINALS
+# display: nome no menu (aceita &).
+# description: lore do item (lista).
+# amount: meta da missão.
+# reward-xp: XP de estrela ao concluir.
+# reward-coins: coins ao concluir.
+#
+
+quests:
+  kills:
+    type: KILLS
+    display: '&aAssassino'
+    description:
+      - '&7Elimine jogadores nas partidas.'
+      - '&7Meta: &f15 abates&7 no dia.'
+    amount: 15
+    reward-xp: 80
+    reward-coins: 40
+  hunter:
+    type: KILLS
+    display: '&cCaçador'
+    description:
+      - '&7Elimine jogadores nas partidas.'
+      - '&7Meta: &f25 abates&7 no dia.'
+    amount: 25
+    reward-xp: 100
+    reward-coins: 50
+  wins:
+    type: WINS
+    display: '&6Vencedor'
+    description:
+      - '&7Vença uma partida hoje.'
+    amount: 1
+    reward-xp: 150
+    reward-coins: 80
+  finals:
+    type: FINALS
+    display: '&eEliminações'
+    description:
+      - '&7Elimine jogadores nas partidas.'
+      - '&7Meta: &f5 eliminações&7.'
+    amount: 5
+    reward-xp: 90
+    reward-coins: 45

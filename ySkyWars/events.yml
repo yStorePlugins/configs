@@ -1,0 +1,62 @@
+#
+#     _____                 _
+#    | ____|_   _____ _ __ | |_ ___
+#    |  _| \ \ / / _ \ '_ \| __/ __|
+#    | |___ \ V /  __/ | | | |_\__ \
+#    |_____| \_/ \___|_| |_|\__|___/
+#
+# Timeline de eventos da partida (segundos após o início).
+#
+# time: segundos após o início da partida.
+# type: CHEST_REFILL | FEAST | BORDER_SHRINK | SUDDEN_DEATH | DRAGON | FINAL_COUNTDOWN
+# message: chat da partida.
+# sound: nome de Sound do Bukkit.
+# title: título. Use <nl> para separar título e subtítulo.
+
+chest-refill-1:
+  display: 'Refill de Baús'
+  time: 180
+  type: CHEST_REFILL
+  message: '&eOs baús foram reabastecidos!'
+  sound: NOTE_PLING
+  title: '&eRefill<nl>&7Os baús foram reabastecidos'
+
+feast:
+  display: 'Feast'
+  time: 240
+  type: FEAST
+  message: '&6&lO feast foi reabastecido no centro!'
+  sound: ENDERDRAGON_GROWL
+  title: '&6&lFEAST<nl>&7Baús do centro reabastecidos'
+
+chest-refill-2:
+  display: 'Refill de Baús II'
+  time: 360
+  type: CHEST_REFILL
+  message: '&eOs baús foram reabastecidos novamente!'
+  sound: NOTE_PLING
+  title: '&eRefill II<nl>&7Os baús foram reabastecidos'
+
+border-shrink:
+  display: 'Redução da Borda'
+  time: 480
+  type: BORDER_SHRINK
+  message: '&cA borda começou a diminuir!'
+  sound: WITHER_SPAWN
+  title: '&cBorda<nl>&7A arena está diminuindo'
+
+sudden-death:
+  display: 'Morte Súbita'
+  time: 720
+  type: SUDDEN_DEATH
+  message: '&c&lMorte Súbita! A borda está fechando!'
+  sound: WITHER_SPAWN
+  title: '&c&lMORTE SÚBITA<nl>&7Sobreviva!'
+
+final-countdown:
+  display: 'Fim de Jogo'
+  time: 840
+  type: FINAL_COUNTDOWN
+  message: '&eA partida encerrará em breve!'
+  sound: NOTE_PLING
+  title: '&eContagem Final<nl>&7A partida vai encerrar'

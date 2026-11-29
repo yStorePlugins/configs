@@ -1,0 +1,148 @@
+#
+#   ____ _               _
+#  / ___| |__   ___  ___| |_
+# | |   | '_ \ / _ \/ __| __|
+# | |___| | | |  __/\__ \ |_
+#  \____|_| |_|\___||___/\__|
+#
+# Templates de loot dos baús.
+# type: ISLAND | CENTER | FEAST
+#
+# Itens: material + amount (nomes 1.8 ou modernos).
+# /swadmin saveloot <nome> <island|center|feast> salva o baú que você está olhando.
+
+templates:
+  island-1:
+    display-name: Ilha básica
+    type: ISLAND
+    items:
+      - material: STONE_SWORD
+        amount: 1
+      - material: WOODEN_PICKAXE
+        amount: 1
+      - material: WOODEN_AXE
+        amount: 1
+      - material: LEATHER_HELMET
+        amount: 1
+      - material: LEATHER_CHESTPLATE
+        amount: 1
+      - material: LEATHER_LEGGINGS
+        amount: 1
+      - material: LEATHER_BOOTS
+        amount: 1
+      - material: BREAD
+        amount: 8
+      - material: ARROW
+        amount: 8
+      - material: SNOW_BALL
+        amount: 8
+      - material: WOOD
+        amount: 16
+      - material: STONE
+        amount: 16
+  island-2:
+    display-name: Ilha combate
+    type: ISLAND
+    items:
+      - material: IRON_SWORD
+        amount: 1
+      - material: STONE_PICKAXE
+        amount: 1
+      - material: BOW
+        amount: 1
+      - material: ARROW
+        amount: 16
+      - material: IRON_HELMET
+        amount: 1
+      - material: IRON_BOOTS
+        amount: 1
+      - material: COOKED_BEEF
+        amount: 4
+      - material: EGG
+        amount: 8
+      - material: FISHING_ROD
+        amount: 1
+      - material: WOOD
+        amount: 24
+      - material: IRON_INGOT
+        amount: 2
+  center-1:
+    display-name: Centro
+    type: CENTER
+    items:
+      - material: IRON_SWORD
+        amount: 1
+      - material: IRON_CHESTPLATE
+        amount: 1
+      - material: IRON_LEGGINGS
+        amount: 1
+      - material: BOW
+        amount: 1
+      - material: ARROW
+        amount: 24
+      - material: GOLDEN_APPLE
+        amount: 1
+      - material: ENDER_PEARL
+        amount: 1
+      - material: WATER_BUCKET
+        amount: 1
+      - material: LAVA_BUCKET
+        amount: 1
+      - material: EXP_BOTTLE
+        amount: 8
+      - material: IRON_INGOT
+        amount: 8
+      - material: DIAMOND
+        amount: 1
+  center-2:
+    display-name: Centro extra
+    type: CENTER
+    items:
+      - material: DIAMOND_SWORD
+        amount: 1
+      - material: IRON_HELMET
+        amount: 1
+      - material: IRON_CHESTPLATE
+        amount: 1
+      - material: GOLDEN_APPLE
+        amount: 2
+      - material: ENDER_PEARL
+        amount: 2
+      - material: TNT
+        amount: 4
+      - material: FLINT_AND_STEEL
+        amount: 1
+      - material: COOKED_BEEF
+        amount: 8
+      - material: DIAMOND
+        amount: 2
+      - material: WEB
+        amount: 4
+  feast-1:
+    display-name: Feast
+    type: FEAST
+    items:
+      - material: DIAMOND_SWORD
+        amount: 1
+      - material: DIAMOND_HELMET
+        amount: 1
+      - material: DIAMOND_CHESTPLATE
+        amount: 1
+      - material: DIAMOND_LEGGINGS
+        amount: 1
+      - material: DIAMOND_BOOTS
+        amount: 1
+      - material: GOLDEN_APPLE
+        amount: 4
+      - material: ENDER_PEARL
+        amount: 4
+      - material: TNT
+        amount: 8
+      - material: BOW
+        amount: 1
+      - material: ARROW
+        amount: 32
+      - material: POTION
+        amount: 1
+      - material: DIAMOND
+        amount: 5
