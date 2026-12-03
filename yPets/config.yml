@@ -128,3 +128,56 @@ progress-bar:
   symbol: ':'
   color-yes: '&a'
   color-no: '&7'
+
+#  __  __           _      _
+# |  \/  | ___   __| | ___| |___
+# | |\/| |/ _ \ / _` |/ _ \ / __|
+# | |  | | (_) | (_| |  __/ \__ \
+# |_|  |_|\___/ \__,_|\___|_|___/
+#
+# Visual dos pets: modelos animados em pacotes (yPlugins ModelPets).
+# Requer o yPlugins atualizado (3.7.3+), ProtocolLib no 1.20.5+,
+# servidor 1.19.4+ e o resource pack dos modelos instalado pelos jogadores.
+# Sem isso os pets continuam com o visual antigo (skull / mob) automaticamente.
+
+render:
+  # LEGACY (padrão): cada pet usa o visual do seu arquivo (skull / mob), exceto os que têm "model: <id>".
+  # MODEL: todo pet que tiver modelo (chave "model:" no pets/<pet>.yml, render.model-map ou nome parecido)
+  #        usa o modelo animado; os demais continuam no visual antigo.
+  # Por pet: "model: tigre" força o modelo; "model: none" ou "render: legacy" força o visual antigo;
+  #          "render: model" usa modelo mesmo com mode LEGACY (mapeando pelo nome do pet).
+  mode: LEGACY
+
+  # Mapeia o nome do pet (arquivo pets/<nome>.yml) para um modelo. Sobrescreve o mapeamento automático.
+  # Modelos: use /pets models (andam: W, voam: F, nadam: S).
+  model-map:
+    # lion: leao
+    # dragon: dragao_ender
+
+  # Altura do holograma acima dos pés do modelo (no visual antigo o off-set é do armor stand).
+  # Por pet: hologram.model-off-set
+  hologram-model-off-set: 1.6
+
+  # Raio em que OUTROS jogadores veem o pet (o dono sempre vê).
+  other-players-radius: 10.0
+
+  # Resource pack dos modelos (arquivo: plugins/yPlugins/modelpets/yPlugins-ModelPets.zip).
+  # O SHA-1 é calculado pelo yPlugins. Precisa de um link público (HTTP/HTTPS)
+  # ou ligue o servidor HTTP embutido abaixo.
+  # Se o seu servidor já envia outro resource pack, junte os dois ou deixe send-on-join: false.
+  resource-pack:
+    url: ''
+    send-on-join: true
+    required: false
+    prompt: '&eInstale o resource pack para ver os pets.'
+    # Ticks depois do login para enviar o pack
+    delay: 60
+
+  # Servidor HTTP embutido que entrega o pack (DESLIGADO por padrão).
+  # O link vira http://<public-host>:<port>/yPlugins-ModelPets.zip. Libere a porta no firewall/host.
+  http-server:
+    enabled: false
+    bind: '0.0.0.0'
+    port: 25590
+    # IP/domínio público do servidor. Vazio = server-ip do server.properties ou 127.0.0.1
+    public-host: ''

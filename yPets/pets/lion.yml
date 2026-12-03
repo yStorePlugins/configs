@@ -18,6 +18,12 @@ display-type: 'skull'
 #mob:
 #  type: 'ZOMBIE'
 
+# Modelo animado do yPlugins ModelPets (anda / voa / nada). Veja render.mode no config.yml.
+# 'model: leao' usa o modelo neste pet; 'model: none' ou 'render: legacy' mantém o visual antigo.
+# hologram.model-off-set: altura do holograma acima dos pés do modelo.
+#model: 'leao'
+#render: default
+
 # Cabeça do PET (usado apenas quando display-type: skull)
 skull:
   material: '85b70944ef8967762d53064d21dfe1e260eacfa7b29788c3e3abb45bcf650577'
