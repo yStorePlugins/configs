@@ -33,6 +33,7 @@ chat:
     &a/x1 arenas &8- &7Abre o menu de arenas.
     &a/x1 top [limite] &8- &7Mostra o top de vitórias.
     &a/x1 stats [jogador] &8- &7Mostra estatísticas de X1.
+    &a/x1 toggle &8- &7Ativa/desativa o recebimento de desafios.
 
   help-admin: |
 
@@ -41,6 +42,7 @@ chat:
     &a/x1 aceitar &8- &7Aceita um desafio pendente.
     &a/x1 negar &8- &7Nega um desafio pendente.
     &a/x1 cancelar &8- &7Cancela seu desafio pendente.
+    &a/x1 toggle &8- &7Ativa/desativa o recebimento de desafios.
     &a/x1 camarote [arena] &8- &7Entra no camarote de uma arena em luta.
     &a/x1 saircamarote &8- &7Sai do modo espectador do camarote.
     &a/x1 setpos1 <arena> &8- &7Seta a posição 1 da arena.
@@ -119,6 +121,9 @@ chat:
   challenge-cancelled: '&cVocê cancelou seu desafio na arena &f{arena}&c.'
   challenge-not-found: '&cVocê não possui desafio pendente.'
   challenge-not-target: '&cVocê não foi desafiado por ninguém.'
+  challenge-requests-disabled: '&cVocê desativou o recebimento de desafios de X1.'
+  challenge-requests-enabled: '&aVocê ativou o recebimento de desafios de X1.'
+  challenge-target-disabled: '&cO jogador &f{player} &cdesativou o recebimento de desafios.'
   pvp-countdown-actionbar: '&aA batalha começa em &e{time}s &7na arena &f{arena}&7.'
   pvp-countdown-title: '&aX1 em {time}s<nl>&fArena: {arena}'
   pvp-enabled: '&aO PVP foi liberado na arena &f{arena}&a.'
@@ -137,7 +142,7 @@ chat:
   location-set: '&aLocal &f{location} &asetado na arena &f{arena}&a.'
   location-missing: '&cAs localizações da arena &f{arena} &cnão estão configuradas corretamente.'
   teleported: '&aTeleportado para a arena &f{arena}&a.'
-  mito-lost: '&cO mito &f{player} &cperdeu o mito por recusar/ignorar desafios.'
+  mito-lost: '&cO mito &f{player} &cperdeu o mito por recusar/ignorar desafios. &7Novo mito: &f{challenger}'
   top-header: '&6Top vitórias X1'
   top-format: '&f#{pos} &7- &f{player} &7com &a{wins} &7vitórias.'
   top-empty: '&cNenhum jogador no top ainda.'
