@@ -1,0 +1,205 @@
+#
+#     _  ___ _
+#    | |/ (_| |_ ___
+#    | ' /| | __/ __|
+#    | . \| | |_\__ \
+#    |_|\_|_|\__|___/
+#
+# Kits selecionáveis antes e durante a espera da partida.
+
+kits:
+  warrior:
+    display: '&cGuerreiro'
+    permission: ''
+    price: 0
+    provider: money
+    cooldown-seconds: 0
+    default: true
+    icon:
+      material: IRON_SWORD
+      name: '&c&lGuerreiro'
+      lore:
+        - ''
+        - ' &7Focado em combate corpo a corpo.'
+        - ' &eClique para selecionar'
+        - ''
+    helmet:
+      material: LEATHER_HELMET
+    chestplate:
+      material: LEATHER_CHESTPLATE
+    leggings:
+      material: LEATHER_LEGGINGS
+    boots:
+      material: LEATHER_BOOTS
+    items:
+      '0':
+        slot: 0
+        material: IRON_SWORD
+        amount: 1
+      '1':
+        slot: 1
+        material: BOW
+        amount: 1
+      '2':
+        slot: 2
+        material: IRON_PICKAXE
+        amount: 1
+      '3':
+        slot: 3
+        material: 'WOOL:0'
+        amount: 64
+      '7':
+        slot: 7
+        material: GOLDEN_APPLE
+        amount: 8
+      '8':
+        slot: 8
+        material: ARROW
+        amount: 8
+  archer:
+    display: '&aArqueiro'
+    permission: ''
+    price: 0
+    provider: money
+    default: false
+    icon:
+      material: BOW
+      name: '&a&lArqueiro'
+      lore:
+        - ''
+        - ' &7Arco e flechas para combate à distância.'
+        - ' &eClique para selecionar'
+        - ''
+    helmet:
+      material: LEATHER_HELMET
+    chestplate:
+      material: LEATHER_CHESTPLATE
+    leggings:
+      material: LEATHER_LEGGINGS
+    boots:
+      material: LEATHER_BOOTS
+    items:
+      '0':
+        slot: 0
+        material: STONE_SWORD
+        amount: 1
+      '1':
+        slot: 1
+        material: BOW
+        amount: 1
+      '2':
+        slot: 2
+        material: IRON_PICKAXE
+        amount: 1
+      '3':
+        slot: 3
+        material: 'WOOL:0'
+        amount: 64
+      '7':
+        slot: 7
+        material: GOLDEN_APPLE
+        amount: 6
+      '8':
+        slot: 8
+        material: ARROW
+        amount: 16
+  tank:
+    display: '&9Tanque'
+    permission: ''
+    price: 0
+    provider: money
+    default: false
+    icon:
+      material: IRON_CHESTPLATE
+      name: '&9&lTanque'
+      lore:
+        - ''
+        - ' &7Mais resistência e sobrevivência.'
+        - ' &eClique para selecionar'
+        - ''
+    helmet:
+      material: IRON_HELMET
+    chestplate:
+      material: LEATHER_CHESTPLATE
+    leggings:
+      material: IRON_LEGGINGS
+    boots:
+      material: IRON_BOOTS
+    items:
+      '0':
+        slot: 0
+        material: STONE_SWORD
+        amount: 1
+      '1':
+        slot: 1
+        material: BOW
+        amount: 1
+      '2':
+        slot: 2
+        material: IRON_PICKAXE
+        amount: 1
+      '3':
+        slot: 3
+        material: 'WOOL:0'
+        amount: 48
+      '7':
+        slot: 7
+        material: GOLDEN_APPLE
+        amount: 12
+      '8':
+        slot: 8
+        material: ARROW
+        amount: 6
+    effects:
+      - 'DAMAGE_RESISTANCE:0:999999'
+  strategist:
+    display: '&eEstratégico'
+    permission: ''
+    price: 0
+    provider: money
+    default: false
+    icon:
+      material: ENDER_PEARL
+      name: '&e&lEstratégico'
+      lore:
+        - ''
+        - ' &7Itens especiais para movimentação.'
+        - ' &eClique para selecionar'
+        - ''
+    helmet:
+      material: LEATHER_HELMET
+    chestplate:
+      material: LEATHER_CHESTPLATE
+    leggings:
+      material: LEATHER_LEGGINGS
+    boots:
+      material: LEATHER_BOOTS
+    items:
+      '0':
+        slot: 0
+        material: IRON_SWORD
+        amount: 1
+      '1':
+        slot: 1
+        material: BOW
+        amount: 1
+      '2':
+        slot: 2
+        material: IRON_PICKAXE
+        amount: 1
+      '3':
+        slot: 3
+        material: 'WOOL:0'
+        amount: 80
+      '4':
+        slot: 4
+        material: ENDER_PEARL
+        amount: 1
+      '7':
+        slot: 7
+        material: GOLDEN_APPLE
+        amount: 6
+      '8':
+        slot: 8
+        material: ARROW
+        amount: 8

@@ -1,0 +1,46 @@
+#
+# Arena de exemplo TheBridge (não é copiada automaticamente).
+# Crie arenas in-game com /tbadmin.
+#
+# Locations: world;x;y;z;yaw;pitch
+# mode: SOLO (1v1) | DOUBLES (2v2) | TRIOS (3v3) | SQUADS (4v4)
+# execution-mode: SHARED_WORLD | SEPARATE_WORLDS | SERVER_INSTANCE | HYBRID
+# goal1/goal2: cubo do portal da equipe.
+
+id: example
+name: '&aExample'
+world: world
+mode: SOLO
+enabled: false
+min-players: 2
+max-players: 2
+team-size: 1
+team-count: 2
+max-score: 5
+round-prepare-seconds: 5
+void-y: 0
+execution-mode: SHARED_WORLD
+lobby: world;0;100;0;0;0
+spectator: world;0;120;0;0;0
+pos1: world;-80;40;-80;0;0
+pos2: world;80;140;80;0;0
+schematic: example
+reset-after-match: true
+waiting-countdown: 20
+game-max-duration: 900
+respawn-seconds: 5
+teams:
+  RED:
+    spawn: world;40;70;0;90;0
+    cage: world;40;70;0;90;0
+    goal1: world;48;69;-2;0;0
+    goal2: world;50;73;2;0;0
+    safe1: world;36;69;-4;0;0
+    safe2: world;48;78;4;0;0
+  BLUE:
+    spawn: world;-40;70;0;-90;0
+    cage: world;-40;70;0;-90;0
+    goal1: world;-50;69;-2;0;0
+    goal2: world;-48;73;2;0;0
+    safe1: world;-48;69;-4;0;0
+    safe2: world;-36;78;4;0;0

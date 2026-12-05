@@ -1,0 +1,64 @@
+#
+#     _____                 _
+#    | ____|_   _____ _ __ | |_ ___
+#    |  _| \ \ / / _ \ '_ \| __/ __|
+#    | |___ \ V /  __/ | | | |_\__ \
+#    |_____| \_/ \___|_| |_|\__|___/
+#
+# Eventos especiais durante a partida (segundos após o início).
+# type: DOUBLE_POINTS | SPEED | KNOCKBACK | LOW_GRAVITY | NO_BOW | NO_RESPAWN | COMPETITIVE
+# duration: duração em segundos (0 = permanente até o fim).
+
+double-points:
+  display: 'Pontos Duplos'
+  time: 300
+  duration: 45
+  type: DOUBLE_POINTS
+  message: '&6&lPONTOS DUPLOS! &7Cada gol vale 2 pontos por 45s.'
+  sound: NOTE_PLING
+  title: '&6Pontos Duplos<nl>&7Cada gol vale 2 pontos'
+
+speed:
+  display: 'Velocidade'
+  time: 420
+  duration: 40
+  type: SPEED
+  message: '&b&lVELOCIDADE AUMENTADA!'
+  sound: NOTE_PLING
+  title: '&bVelocidade<nl>&7Corra mais rápido'
+
+knockback:
+  display: 'Knockback'
+  time: 540
+  duration: 30
+  type: KNOCKBACK
+  message: '&c&lKNOCKBACK AUMENTADO!'
+  sound: NOTE_PLING
+  title: '&cKnockback<nl>&7Repulsão aumentada'
+
+low-gravity:
+  display: 'Gravidade Reduzida'
+  time: 660
+  duration: 30
+  type: LOW_GRAVITY
+  message: '&a&lGRAVIDADE REDUZIDA!'
+  sound: NOTE_PLING
+  title: '&aGravidade<nl>&7Pule mais alto'
+
+no-bow:
+  display: 'Sem Arco'
+  time: 780
+  duration: 40
+  type: NO_BOW
+  message: '&e&lMODO SEM ARCO! &7Arcos e flechas removidos.'
+  sound: NOTE_PLING
+  title: '&eSem Arco<nl>&7Somente corpo a corpo'
+
+overtime-warning:
+  display: 'Fim'
+  time: 870
+  duration: 0
+  type: COMPETITIVE
+  message: '&c&lO tempo está acabando!'
+  sound: NOTE_BASS
+  title: '&cTempo<nl>&7A partida vai encerrar'
