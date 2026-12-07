@@ -24,6 +24,16 @@ Missoes:
       Permissao: ''
       Mensagem: '&aVocê coletou as recompensas do desafio 1.'
       Mensagem-Perm: '&cVocê não permissão para coletar o desafio 1.'
+      # Mensagens quando atinge o tempo / coleta a recompensa
+      messages:
+         title: '&aDesafio 1 concluído!<nl>&7Use /tempo para coletar'
+         actionbar: '&aVocê ficou &e1m &aonline! Use /tempo para coletar'
+         chat: |
+            <nl>
+            &aVocê ficou &e1m &aonline e completou o desafio 1!
+            &7Use &e/tempo &7para coletar a recompensa.
+            <nl>
+      sound: 'ENTITY_PLAYER_LEVELUP'
       Command:
          Use: false
          List: ['give {player} stone 1']
@@ -43,6 +53,16 @@ Missoes:
          lore: ['']
       Tempo: 3600
       Permissao: ''
+      Mensagem: '&aVocê coletou as recompensas do desafio 2.'
+      messages:
+         title: '&aDesafio 2 concluído!<nl>&7Use /tempo para coletar'
+         actionbar: '&aVocê ficou &e1h &aonline! Use /tempo para coletar'
+         chat: |
+            <nl>
+            &aVocê ficou &e1h &aonline e completou o desafio 2!
+            &7Use &e/tempo &7para coletar a recompensa.
+            <nl>
+      sound: 'ENTITY_PLAYER_LEVELUP'
       Command:
          Use: true
          List: ['give {player} diamond 2']
