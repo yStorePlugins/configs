@@ -1,3 +1,12 @@
+# Opções comuns a qualquer encantamento:
+#   type: haste                  # ID próprio + mesmo efeito. Sem type, o ID é o efeito.
+#   players-only: true           # Só ativa contra jogadores, não contra mobs
+#   cooldown: 5                  # Recarga em segundos (aviso na actionbar)
+#   max-level: 3                 # Níveis I, II, III no item. /ce give <player> <id> <qtd> <nivel>
+#   disabled-worlds: []          # Mundos onde este encantamento não ativa
+#   disabled-regions: []         # Regiões WorldGuard onde não ativa
+#   disabled-events: []          # attack, projectile-hit, double-jump... ou nome de evento (/ce event)
+#   custom-lore: '{level}'       # Placeholder romano (I, II, III)
 enchants:
   gravity:
     # Nome nos itens e mensagens
@@ -65,9 +74,15 @@ enchants:
         amount: 0.0
     chance: 100.0
     # Efeitos que serão removidos do inimigo
+    # Aceita nomes 1.8 e 1.13+ (INCREASE_DAMAGE/STRENGTH, DAMAGE_RESISTANCE/RESISTANCE, FAST_DIGGING/HASTE, CONFUSION/NAUSEA, JUMP/JUMP_BOOST)
     remove-target-effects:
       - 'DAMAGE_RESISTANCE'
       - 'REGENERATION'
+      - 'INCREASE_DAMAGE'
+    messages:
+      chat: ''
+      actionbar: '&eEfeitos do inimigo removidos!'
+      title: ''
     book:
       material: 'ENCHANTED_BOOK'
       name: '&eLivro Encantado'
@@ -243,7 +258,7 @@ enchants:
         provider: 'money'
         amount: 750.0
     # Lista de efeitos que o jogador irá ter
-    # effect:level
+    # effect:level  (aceita nomes 1.8 e 1.13+: INCREASE_DAMAGE ou STRENGTH, JUMP ou JUMP_BOOST, etc.)
     buffs-effect-list: [ 'INCREASE_DAMAGE:1', 'SPEED:1' ]
     book:
       material: 'ENCHANTED_BOOK'
@@ -262,6 +277,12 @@ enchants:
       - '&e{display-name}'
     # Itens que poderá aplicar o encantamento
     apply-whitelist: [ 'DIAMOND_BOOTS', 'GOLD_BOOTS', 'IRON_BOOTS', 'CHAINMAIL_BOOTS', 'LEATHER_BOOTS' ]
+    # Impulso do pulo duplo. Vertical 1.0 ≈ 3-4 blocos; 1.5 ≈ 8; 2.0 ≈ 15 blocos
+    double-jump: true
+    double-jump-horizontal: 1.5
+    double-jump-vertical: 1.0
+    # Recarga em segundos (0 = sem recarga). Também aceita a chave genérica cooldown:
+    double-jump-cooldown: 3
     # Mensagens ao ativar
     messages:
       chat: ''
@@ -292,6 +313,8 @@ enchants:
         amount: 0.0
     # Chance de ativação
     chance: 100.0
+    # Cancela o dano recebido ao ser atacado
+    cancel-incoming-damage: true
     # Mensagens ao ativar
     messages:
       chat: ''
@@ -464,6 +487,8 @@ enchants:
         provider: 'money'
         amount: 0.0
     chance: 100.0
+    # Só teleporta quando a flecha acerta um alvo. Com players-only, só jogadores.
+    players-only: true
     # Ativa o efeito de teleporte
     teleport-to-arrow: true
     # Delay em segundos entre usos
@@ -479,8 +504,8 @@ enchants:
         - '&7Encantamento: &b{display-name}'
         - ''
         - '&7Ao utilizar este encantamento em'
-        - '&7seu arco, irá se teleportar para'
-        - '&7o local que usa flecha atingir.'
+        - '&7seu arco, irá se teleportar quando'
+        - '&7a flecha acertar um jogador.'
         - ''
         - '&7Encantamento para:&f Arcos'
         - '&7Delay: &f8 segundos'
@@ -713,6 +738,8 @@ enchants:
     multi-arrow: true
     # Quantidade total de flechas
     multi-arrow-count: 5
+    # Delay em ticks entre cada flecha extra (10 = 0.5s). Evita a invencibilidade de hit do Minecraft
+    multi-arrow-delay: 10
     messages:
       chat: ''
       actionbar: '&eChuva Mortal ativada!'

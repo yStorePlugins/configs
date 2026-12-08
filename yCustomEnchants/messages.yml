@@ -19,7 +19,14 @@ chat:
 
     &a/ce give &8- &7Dar um encantamento.
     &a/ce reload &8- &7Recarrega as configurações.
+    &a/ce event <nome> &8- &7Liga/desliga encantamentos para um evento.
+    &a/ce debug &8- &7Liga/desliga o log de debug no console.
 
+  event-on: '&aEvento &f{event} &aativado. Encantamentos que o listam em disabled-events ficam desligados.'
+  event-off: '&eEvento &f{event} &edesativado.'
+  event-list: '&7Eventos ativos: &f{list}'
+  debug-on: '&aDebug ligado. Motivos de falha aparecem no console.'
+  debug-off: '&eDebug desligado.'
   no-balance: '&cVocê não tem {provider_display} suficiente para isto. Disponível: {provider_balance}&c.'
   enchant-found: '&cEncantamento não encontrado.<nl>&cDisponíveis: &7{list}'
   enchant-give: '&aVocê deu &f{amount}x Livro(s) de &e{enchant}&a para &f{player}&a.'
@@ -27,3 +34,6 @@ chat:
   enchant-already: '&cEste item já está encantado com o encantamento &f{enchant}&c.'
   enchant-whitelist: '&cEste item não pode ser encantado com o encantamento &f{enchant}&c.'
   enchanted: '&aEste item foi encantado com o encantamento &f{enchant}&a.'
+
+actionbar:
+  cooldown: '&cAguarde {seconds} segundos para usar novamente.'

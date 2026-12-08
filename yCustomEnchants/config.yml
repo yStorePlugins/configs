@@ -9,3 +9,27 @@
 # Texto exibido apenas uma vez ao aplicar o primeiro encantamento custom no item.
 custom-enchants-lore-header:
   - '&dEncantamentos especiais:'
+
+# Explica no console por que um encantamento não ativou. Também: /ce debug
+debug: false
+
+# Desliga TODOS os encantamentos nestes mundos. Use '*' para todos.
+disabled-worlds: []
+
+# Desliga TODOS os encantamentos nestas regiões WorldGuard. Use '*' para todas.
+disabled-regions: []
+
+# Desliga encantamentos específicos (ID ou type:). Ex: [ 'teleporter', 'haste' ]
+disabled-enchants: []
+
+# Desliga flags/efeitos. Ex: [ 'teleport-to-arrow', 'double-jump', 'give-haste' ]
+disabled-flags: []
+
+# Sempre desliga nestes eventos de ativação: attack, projectile, projectile-hit,
+# double-jump, sneak, break, armor, fall, shoot, damage, death, kill
+# Também aceita nomes de evento do servidor. Com /ce event guerra, enchants
+# que listam 'guerra' em disabled-events ficam desligados.
+disabled-events: []
+
+# Eventos de servidor já ativos ao ligar o plugin (os mesmos do /ce event)
+active-events: []
