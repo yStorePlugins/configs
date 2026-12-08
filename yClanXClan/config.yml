@@ -67,6 +67,19 @@ update-period: 3
 # em segundos
 challenge-expire-time: 300
 
+# Seleções padrão usadas quando o jogador não escolheu modo, kit, habilidade ou arena
+# IDs: nome do arquivo em /modes, /kits, /abilities (sem .yml) e nome da arena
+# Deixe vazio ('') para não definir um padrão
+# Exemplo (servidor de eventos): default-mode: 'elimination'
+default-mode: ''
+default-kit: ''
+default-ability: ''
+default-arena: ''
+
+# Se true, exige habilidade selecionada para enviar um desafio
+# Se false, o desafio pode ser enviado sem habilidade
+require-ability: true
+
 # Tempo de duração máxima de uma batalha
 # em segundos
 max-battle-duration: 1800

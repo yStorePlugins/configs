@@ -106,6 +106,8 @@ chat:
     challenger-already-in-battle: '&cO clan desafiante já está em outra batalha!'
     no-arena-available: '&cNenhuma arena disponível no momento. Tente novamente mais tarde.'
     battle-broadcast: '&e&l⚔ BATALHA INICIADA! &f{clan1} &evs &f{clan2}'
+    kit-type-mismatch: '&cA batalha precisa ser itens próprios x itens próprios ou kits setados x kits setados!'
+    own-items-locked: '&eO clan desafiante escolheu itens próprios. Esta batalha será com os itens dos jogadores.'
   
   # Mensagens de recusa de desafio
   decline:
