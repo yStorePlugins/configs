@@ -176,6 +176,9 @@ edit-item:
     item-slot: 13
     chance-slot: 11
     rarity-slot: 15
+    actionbar-slot: 20
+    title-slot: 22
+    chat-slot: 24
     chance:
       material: GOLD_INGOT
       name: '&aChance'
@@ -196,6 +199,36 @@ edit-item:
         - '&fRaridade atual: &a{rarity}'
         - ''
         - '&aClique para alterar.'
+    actionbar:
+      material: NAME_TAG
+      name: '&aActionbar'
+      lore:
+        - '&7Mensagem privada no actionbar'
+        - '&7ao ganhar esta recompensa.'
+        - ''
+        - '&fAtual: &a{actionbar}'
+        - ''
+        - '&aClique para alterar.'
+    title:
+      material: BOOK
+      name: '&aTitle'
+      lore:
+        - '&7Mensagem privada no title'
+        - '&7ao ganhar esta recompensa.'
+        - ''
+        - '&fAtual: &a{title}'
+        - ''
+        - '&aClique para alterar.'
+    chat:
+      material: PAPER
+      name: '&aChat'
+      lore:
+        - '&7Mensagem privada no chat'
+        - '&7ao ganhar esta recompensa.'
+        - ''
+        - '&fAtual: &a{chat}'
+        - ''
+        - '&aClique para alterar.'
 
 # Menu de editar um comando
 edit-command:
@@ -207,6 +240,9 @@ edit-command:
     chance-slot: 11
     rarity-slot: 12
     command-slot: 16
+    actionbar-slot: 20
+    title-slot: 22
+    chat-slot: 24
     chance:
       material: GOLD_INGOT
       name: '&aChance'
@@ -234,6 +270,36 @@ edit-command:
         - '&7Altere o comando dessa recompensa'
         - ''
         - '&fComando atual: &a{command}'
+        - ''
+        - '&aClique para alterar.'
+    actionbar:
+      material: NAME_TAG
+      name: '&aActionbar'
+      lore:
+        - '&7Mensagem privada no actionbar'
+        - '&7ao ganhar esta recompensa.'
+        - ''
+        - '&fAtual: &a{actionbar}'
+        - ''
+        - '&aClique para alterar.'
+    title:
+      material: BOOK
+      name: '&aTitle'
+      lore:
+        - '&7Mensagem privada no title'
+        - '&7ao ganhar esta recompensa.'
+        - ''
+        - '&fAtual: &a{title}'
+        - ''
+        - '&aClique para alterar.'
+    chat:
+      material: MAP
+      name: '&aChat'
+      lore:
+        - '&7Mensagem privada no chat'
+        - '&7ao ganhar esta recompensa.'
+        - ''
+        - '&fAtual: &a{chat}'
         - ''
         - '&aClique para alterar.'
 

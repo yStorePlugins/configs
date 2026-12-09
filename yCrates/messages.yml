@@ -39,8 +39,32 @@ chat:
     &aDigite o comando para qual deseja alterar.
     &7para cancelar digite &ncancelar&7.
 
+  digit-actionbar: |
+
+    &aDigite a mensagem do actionbar.
+    &7Placeholders: &f{player} {crate} {item}
+    &7para remover digite &nnenhuma&7.
+    &7para cancelar digite &ncancelar&7.
+
+  digit-title: |
+
+    &aDigite a mensagem do title.
+    &7Placeholders: &f{player} {crate} {item}
+    &7para remover digite &nnenhuma&7.
+    &7para cancelar digite &ncancelar&7.
+
+  digit-chat: |
+
+    &aDigite a mensagem privada do chat.
+    &7Placeholders: &f{player} {crate} {item}
+    &7para remover digite &nnenhuma&7.
+    &7para cancelar digite &ncancelar&7.
+
   change-chance: '&aVocê alterou a chance para {chance}.'
   change-command: '&aVocê alterou o comando para {command}.'
+  change-actionbar: '&aVocê alterou o actionbar para {actionbar}.'
+  change-title: '&aVocê alterou o title para {title}.'
+  change-chat: '&aVocê alterou o chat para {chat}.'
   invalid-chance: '&cA chance não pode ser maior que 100 nem menor que 0.'
   crate-give: '&aVocê deu &7{amount}x &acrate(s) {crate} &apara o jogador &7{player}&a.'
   crate-received: '&aVocê recebeu &7{amount}x &acrate(s) {crate}&a.'
