@@ -8,6 +8,8 @@ Tags:
       Permissao: ''
       # Permitir equipar a tag (mesmo sem comprar) apenas por ter a permissão
       Equipar-Permissao: false
+      # Tag padrão: não pode ser desequipada. Se o jogador desequipar outra tag, esta é equipada automaticamente.
+      Default: false
       Preco:
          Compravel: true
          Tipo: 'MONEY'
