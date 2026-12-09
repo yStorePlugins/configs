@@ -66,10 +66,12 @@ chat:
   help: |
     <nl>
     &a/pesca &8- &7Abre o menu principal.
-    &a/pesca ir &8- &7Vai até a pesca.
+    &a/pesca ir [local] &8- &7Vai até a pesca.
     &a/pesca sair &8- &7Sai da pesca.
+    &a/pesca locais &8- &7Abre o menu de locais.
+    &a/pesca criar <nome> &8- &7Cria um local de pesca.
     &a/pesca peixes &8- &7Abre o armazem de peixes.
-    &a/pesca setspawn &8- &7Seta o local de spawn da pesca.
+    &a/pesca setspawn [local] &8- &7Seta o local de spawn da pesca.
     &a/pesca setsaida &8- &7Seta o local de saída da pesca.
     &a/pesca iniciartorneio &8- &7Inicia um torneio.
     &a/pesca parartorneio &8- &7Finaliza um torneio.
@@ -207,3 +209,20 @@ chat:
     &cVara não encontrada.
     &cDisponíveis: &7{list}
   set: '&aVocê setou a vara do jogador &f{player}&a para o nível &f{level}&a.'
+  local-created: '&aLocal &f{local} &acriado com sucesso.'
+  local-deleted: '&cLocal &f{local} &cdeletado com sucesso.'
+  local-exists: '&cJá existe um local com o nome &f{local}&c.'
+  local-not-found: '&cLocal &f{local} &cnão encontrado.'
+  local-permission: '&cVocê não tem permissão para entrar em &f{local}&c. Necessário: &f{permission}&c.'
+  local-full: '&cO local &f{local} &cestá lotado. Capacidade: &f{capacity}&c.'
+  local-no-spawn: '&cO spawn do local &f{local} &cnão foi setado.'
+  local-set-name: '&aNome do local alterado para &f{local}&a.'
+  local-set-permission: '&aPermissão do local &f{local} &aalterada para &f{permission}&a.'
+  local-set-capacity: '&aCapacidade do local &f{local} &aalterada para &f{capacity}&a.'
+  local-set-spawn: '&aSpawn do local &f{local} &asetado com sucesso.'
+  local-set-server: '&aServidor do local &f{local} &aalterado para &f{servidor}&a.'
+  local-digit-name: '&eDigite o novo nome do local no chat. Digite &fcancelar &epara cancelar.'
+  local-digit-permission: '&eDigite a permissão do local no chat. Use &fnenhuma &epara todos. Digite &fcancelar &epara cancelar.'
+  local-digit-capacity: '&eDigite a capacidade de jogadores no chat. Use &f0 &epara ilimitado. Digite &fcancelar &epara cancelar.'
+  local-digit-create: '&eDigite o ID do novo local no chat. Digite &fcancelar &epara cancelar.'
+  local-digit-server: '&eDigite o nome do servidor Bungee no chat. Digite &fcancelar &epara cancelar.'

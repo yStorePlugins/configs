@@ -157,6 +157,126 @@ main:
         - '&fSua classe: &7{classe}'
         - ''
         - '&aClique para gerenciar as classes'
+
+# Menu de seleção de locais (jogador)
+locations:
+  name: '&8Locais de pesca'
+  size: 54
+  slots: [11, 12, 13, 14, 15, 20, 21, 22, 23, 24, 29, 30, 31, 32, 33]
+  back-slot: 48
+  previous-slot: 18
+  next-slot: 26
+  items:
+    local:
+      material: 'WATER_BUCKET'
+      name: '&a{nome}'
+      lore:
+        - '&7Jogadores: &f{online}&7/&f{capacity}'
+        - ''
+        - '&aClique para entrar'
+    locked:
+      material: 'BARRIER'
+      name: '&c{nome}'
+      lore:
+        - '&cVocê não tem permissão para entrar.'
+        - '&7Permissão: &f{permission}'
+    full:
+      material: 'BARRIER'
+      name: '&e{nome}'
+      lore:
+        - '&cEste local está lotado.'
+        - '&7Jogadores: &f{online}&7/&f{capacity}'
+
+# Menu admin de locais
+admin-locations:
+  name: '&8Locais - Admin'
+  size: 54
+  slots: [11, 12, 13, 14, 15, 20, 21, 22, 23, 24, 29, 30, 31, 32, 33]
+  previous-slot: 18
+  next-slot: 26
+  items:
+    create:
+      slot: 49
+      material: 'EMERALD'
+      name: '&aCriar local'
+      lore:
+        - '&7Clique para criar um novo'
+        - '&7local de pesca.'
+    local:
+      material: 'WATER_BUCKET'
+      name: '&e{nome}'
+      lore:
+        - '&7ID: &f{id}'
+        - '&7Permissão: &f{permission}'
+        - '&7Capacidade: &f{capacity}'
+        - '&7Jogadores: &f{online}'
+        - ''
+        - '&aClique esquerdo para editar'
+        - '&cAperte Q para deletar'
+
+# Menu de gerenciar um local
+admin-location:
+  name: '&8Gerenciar local'
+  size: 27
+  back-slot: 18
+  items:
+    name:
+      slot: 10
+      material: 'NAME_TAG'
+      name: '&aNome do local'
+      lore:
+        - '&fAtual: &a{nome}&f.'
+        - ''
+        - '&7Clique para alterar'
+    permission:
+      slot: 11
+      material: 'TRIPWIRE_HOOK'
+      name: '&aPermissão'
+      lore:
+        - '&7Quem pode entrar neste local.'
+        - ''
+        - '&fPermissão: &7{permission}&f.'
+        - ''
+        - '&aClique para alterar'
+        - '&7Digite &fnenhuma &7no chat para todos.'
+    capacity:
+      slot: 12
+      material: 'CHEST'
+      name: '&aCapacidade'
+      lore:
+        - '&7Limite de jogadores neste local.'
+        - ''
+        - '&fCapacidade: &7{capacity}&f.'
+        - ''
+        - '&aClique para alterar'
+        - '&7Use &f0 &7para ilimitado.'
+    spawn:
+      slot: 13
+      material: 'COMPASS'
+      name: '&aLocal de spawn'
+      lore:
+        - '&fLocalização: &fX:&b{x}&f - &fY:&b{y}&f - &fZ:&b{z}'
+        - ''
+        - '&aClique esquerdo para teleportar'
+        - '&aClique direito para definir'
+        - '&cAperte Q para remover'
+    bungee:
+      slot: 14
+      material: 'ENDER_PEARL'
+      name: '&aBungeecord'
+      lore:
+        - '&fAtivado: &7{estado}&f.'
+        - '&fServidor: &7{servidor}&f.'
+        - ''
+        - '&aClique esquerdo para alternar'
+        - '&aClique direito para alterar o servidor'
+        - '&cAperte Q para remover o servidor'
+    delete:
+      slot: 16
+      material: 'BARRIER'
+      name: '&cDeletar local'
+      lore:
+        - '&7Clique para deletar este local.'
 # Menu top
 top:
   name: '&8Top pescaria'
