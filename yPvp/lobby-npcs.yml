@@ -1,0 +1,9 @@
+#
+# NPCs de lobby do yPvp.
+#
+# Formato da localização: world;x;y;z;yaw;pitch
+# Chave = tipo do NPC (deve existir em general.lobby-npcs na config.yml).
+# Defina in-game com /pvpadmin setnpc [tipo].
+#
+# Exemplo:
+# arena: world;0.5;64;0.5;90;0

@@ -1,0 +1,25 @@
+#  _____                                  _
+# | ____| ___  ___  _ __   ___  _ __ ___ (_) ___  ___
+# |  _|  / __|/ _ \| '_ \ / _ \| '_ ` _ \| |/ _ \/ __|
+# | |___| (__| (_) | | | | (_) | | | | | | |  __/\__ \
+# |_____|\___|\___/|_| |_|\___/|_| |_| |_|_|\___||___/
+
+# Providers disponíveis:
+#
+#   AtlasEconomiaSecundaria, AtlasMinas, AtlasMinasV2,
+#   JH_Shop, LegendaryEconomy, NextCash, PlayerPoints,
+#   StormEconomiaSecundaria, StormMinas, TGCash,
+#   yAlmas, yPoints, yRankup,
+#   Vault
+#
+
+# Economia padrão utilizada pelo plugin.
+# Deve corresponder a uma das chaves definidas em 'economies' abaixo.
+default: 'money'
+
+economies:
+  money:
+    # Nome do plugin / chave passada ao PointsManager. Para Vault use money.
+    provider: 'money'
+    # Nome exibido nas mensagens e menus.
+    display: '&6Dinheiro'

@@ -1,0 +1,195 @@
+#
+#   ____ _               _
+#  / ___| |__   ___  ___| |_
+# | |   | '_ \ / _ \/ __| __|
+# | |___| | | |  __/\__ \ |_
+#  \____|_| |_|\___||___/\__|
+#
+# Itens dos baús do Feast e da Arena Final.
+#
+# chance: 0.0 a 100.0 — probabilidade de o item aparecer no baú.
+# amount: quantidade fixa (número) ou intervalo min/max.
+# material: nome 1.8 ou moderno. data: valor legado (poções, maçãs).
+# enchantments: lista ENCHANT:LEVEL (ex: DAMAGE_ALL:1).
+#
+
+# Loot dos baús do Feast.
+feast:
+  items:
+    diamond-sword:
+      material: DIAMOND_SWORD
+      amount: 1
+      chance: 35.0
+      enchantments:
+        - DAMAGE_ALL:1
+    diamond-helmet:
+      material: DIAMOND_HELMET
+      amount: 1
+      chance: 30.0
+    diamond-chestplate:
+      material: DIAMOND_CHESTPLATE
+      amount: 1
+      chance: 25.0
+    diamond-leggings:
+      material: DIAMOND_LEGGINGS
+      amount: 1
+      chance: 25.0
+    diamond-boots:
+      material: DIAMOND_BOOTS
+      amount: 1
+      chance: 30.0
+    golden-apple:
+      material: GOLDEN_APPLE
+      amount:
+        min: 1
+        max: 3
+      chance: 55.0
+    bow:
+      material: BOW
+      amount: 1
+      chance: 40.0
+      enchantments:
+        - ARROW_DAMAGE:1
+    arrow:
+      material: ARROW
+      amount:
+        min: 16
+        max: 32
+      chance: 50.0
+    ender-pearl:
+      material: ENDER_PEARL
+      amount:
+        min: 1
+        max: 2
+      chance: 20.0
+    tnt:
+      material: TNT
+      amount:
+        min: 2
+        max: 6
+      chance: 30.0
+    web:
+      material: WEB
+      amount:
+        min: 4
+        max: 8
+      chance: 35.0
+    soup:
+      material: MUSHROOM_SOUP
+      amount:
+        min: 8
+        max: 16
+      chance: 80.0
+    iron-sword:
+      material: IRON_SWORD
+      amount: 1
+      chance: 45.0
+      enchantments:
+        - DAMAGE_ALL:1
+        - FIRE_ASPECT:1
+    potion-heal:
+      material: POTION
+      data: 16421
+      amount: 1
+      chance: 25.0
+    flint-steel:
+      material: FLINT_AND_STEEL
+      amount: 1
+      chance: 20.0
+
+# Loot dos baús da Arena Final (mais forte que o feast).
+final:
+  items:
+    diamond-sword:
+      material: DIAMOND_SWORD
+      amount: 1
+      chance: 70.0
+      enchantments:
+        - DAMAGE_ALL:2
+        - FIRE_ASPECT:1
+    diamond-helmet:
+      material: DIAMOND_HELMET
+      amount: 1
+      chance: 60.0
+      enchantments:
+        - PROTECTION_ENVIRONMENTAL:2
+    diamond-chestplate:
+      material: DIAMOND_CHESTPLATE
+      amount: 1
+      chance: 55.0
+      enchantments:
+        - PROTECTION_ENVIRONMENTAL:2
+    diamond-leggings:
+      material: DIAMOND_LEGGINGS
+      amount: 1
+      chance: 55.0
+      enchantments:
+        - PROTECTION_ENVIRONMENTAL:2
+    diamond-boots:
+      material: DIAMOND_BOOTS
+      amount: 1
+      chance: 60.0
+      enchantments:
+        - PROTECTION_ENVIRONMENTAL:2
+        - PROTECTION_FALL:2
+    golden-apple:
+      material: GOLDEN_APPLE
+      data: 1
+      amount:
+        min: 1
+        max: 2
+      chance: 40.0
+    golden-apple-normal:
+      material: GOLDEN_APPLE
+      amount:
+        min: 2
+        max: 5
+      chance: 70.0
+    bow:
+      material: BOW
+      amount: 1
+      chance: 55.0
+      enchantments:
+        - ARROW_DAMAGE:2
+        - ARROW_FIRE:1
+    arrow:
+      material: ARROW
+      amount:
+        min: 32
+        max: 64
+      chance: 70.0
+    ender-pearl:
+      material: ENDER_PEARL
+      amount:
+        min: 2
+        max: 4
+      chance: 45.0
+    tnt:
+      material: TNT
+      amount:
+        min: 8
+        max: 16
+      chance: 50.0
+    soup:
+      material: MUSHROOM_SOUP
+      amount:
+        min: 16
+        max: 32
+      chance: 90.0
+    potion-heal:
+      material: POTION
+      data: 16421
+      amount:
+        min: 1
+        max: 3
+      chance: 50.0
+    potion-speed:
+      material: POTION
+      data: 8226
+      amount: 1
+      chance: 35.0
+    potion-strength:
+      material: POTION
+      data: 8233
+      amount: 1
+      chance: 30.0

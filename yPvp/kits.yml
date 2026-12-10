@@ -1,0 +1,497 @@
+#
+#      _  ___ _
+#     | |/ (_) |_ ___
+#     | ' /| | __/ __|
+#     | . \| | |_\__ \
+#     |_|\_\_|\__|___/
+#
+# Kits da Arena (Mush-style).
+#
+# Cada entrada:
+#   display: nome colorido no menu / mensagens.
+#   ability: identificador da habilidade no código (enum).
+#   description: texto usado em {description} nas lores dos menus.
+#   permission: vazio = liberado. Se preenchido, precisa da perm OU comprar.
+#   price: valor na economia padrão (0 = grátis).
+#   default: true = todos os jogadores já possuem.
+#   cooldown-seconds: cooldown da habilidade (0 = sem cooldown).
+#   icon: bloco SetupItem (material, name, lore, data).
+#   extra-item / extra-items: itens extras no inventário ao pular.
+#     slot, material, amount, name, enchantments (ENCHANT:LEVEL).
+#   Campos específicos da habilidade (ex: magma-chance) ficam na própria entrada.
+#
+
+kits:
+  nenhum:
+    display: '&cNenhum'
+    ability: NONE
+    description: 'Sem habilidade extra.'
+    permission: ''
+    price: 0
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: BARRIER
+      name: '&cNenhum'
+
+  anchor:
+    display: '&7Anchor'
+    ability: ANCHOR
+    description: 'Não cause e nem receba repulsão.'
+    permission: ''
+    price: 5000
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: ANVIL
+      name: '&7Anchor'
+
+  archer:
+    display: '&aArcher'
+    ability: ARCHER
+    description: 'Utilize o seu arco e sua flecha e acabe com seus inimigos.'
+    permission: ''
+    price: 2500
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: BOW
+      name: '&aArcher'
+    extra-item:
+      slot: 1
+      material: BOW
+      amount: 1
+      name: '&aArco'
+    extra-items:
+      - slot: 9
+        material: ARROW
+        amount: 16
+
+  autobowl:
+    display: '&6Auto Bowl'
+    ability: AUTO_BOWL
+    description: 'Junte os seus potes automaticamente ao beber sopa.'
+    permission: ''
+    price: 3000
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: BOWL
+      name: '&6Auto Bowl'
+
+  berserker:
+    display: '&cBerserker'
+    ability: BERSERKER
+    description: 'Fique mais forte ao derrotar oponentes.'
+    permission: ''
+    price: 4000
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: SKULL_ITEM
+      data: 1
+      name: '&cBerserker'
+    # Duração (segundos) e amplifier do Strength ao matar.
+    berserker-duration-seconds: 8
+    berserker-amplifier: 0
+
+  boxer:
+    display: '&eBoxer'
+    ability: BOXER
+    description: 'Receba menos dano e dê mais com sua mão.'
+    permission: ''
+    price: 4500
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: STONE_SWORD
+      name: '&eBoxer'
+    # Fração de dano reduzido ao receber hit. Bônus de dano com o punho.
+    boxer-reduce: 0.33
+    boxer-fist-bonus: 2.0
+
+  camel:
+    display: '&eCamel'
+    ability: CAMEL
+    description: 'Ganhe vantagens no deserto.'
+    permission: ''
+    price: 2000
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: SAND
+      name: '&eCamel'
+
+  echo:
+    display: '&bEcho'
+    ability: ECHO
+    description: 'Copie a armadura de seu oponente.'
+    permission: ''
+    price: 6000
+    default: true
+    cooldown-seconds: 30
+    icon:
+      material: STICK
+      name: '&bEcho'
+
+  fireman:
+    display: '&cFireman'
+    ability: FIREMAN
+    description: 'Não receba nenhum dano de fogo.'
+    permission: ''
+    price: 2500
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: WATER_BUCKET
+      name: '&cFireman'
+
+  fisherman:
+    display: '&bFisherman'
+    ability: FISHERMAN
+    description: 'Use sua Vara de pesca para pescar os seus oponentes.'
+    permission: ''
+    price: 5000
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: FISHING_ROD
+      name: '&bFisherman'
+    extra-item:
+      slot: 1
+      material: FISHING_ROD
+      amount: 1
+      name: '&bVara de pesca'
+
+  flash:
+    display: '&eFlash'
+    ability: FLASH
+    description: 'Teleporte-se instantaneamente para onde você estiver olhando.'
+    permission: ''
+    price: 5500
+    default: true
+    cooldown-seconds: 8
+    icon:
+      material: REDSTONE_TORCH_ON
+      name: '&eFlash'
+    extra-item:
+      slot: 1
+      material: REDSTONE_TORCH_ON
+      amount: 1
+      name: '&eFlash'
+    # Distância máxima (blocos) do teleporte.
+    flash-max-distance: 30
+
+  gladiator:
+    display: '&7Gladiator'
+    ability: GLADIATOR
+    description: 'Desafie outros jogadores em uma arena nos céus.'
+    permission: ''
+    price: 8000
+    default: true
+    cooldown-seconds: 5
+    icon:
+      material: IRON_FENCE
+      name: '&7Gladiator'
+    extra-item:
+      slot: 1
+      material: IRON_FENCE
+      amount: 1
+      name: '&7Gladiator'
+    # Tamanho da caixa (blocos) e altura Y da arena.
+    gladiator-size: 8
+    gladiator-height: 110
+
+  grandpa:
+    display: '&6Grandpa'
+    ability: GRANDPA
+    description: 'Empurre jogadores utilizando o seu graveto.'
+    permission: ''
+    price: 3500
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: STICK
+      name: '&6Grandpa'
+    extra-item:
+      slot: 1
+      material: STICK
+      amount: 1
+      name: '&6Graveto'
+      enchantments:
+        - KNOCKBACK:2
+
+  grappler:
+    display: '&6Grappler'
+    ability: GRAPPLER
+    description: 'Agarre-se aos seus inimigos e não os solte.'
+    permission: ''
+    price: 8000
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: LEASH
+      name: '&6Grappler'
+    extra-item:
+      slot: 1
+      material: LEASH
+      amount: 1
+      name: '&6Grappler'
+
+  hulk:
+    display: '&aHulk'
+    ability: HULK
+    description: 'Carregue um jogador em cima de você e destrua-o.'
+    permission: ''
+    price: 4500
+    default: true
+    cooldown-seconds: 8
+    icon:
+      material: DISPENSER
+      name: '&aHulk'
+
+  kangaroo:
+    display: '&6Kangaroo'
+    ability: KANGAROO
+    description: 'Pule como um canguru!'
+    permission: ''
+    price: 7000
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: FIREWORK
+      name: '&6Kangaroo'
+    extra-item:
+      slot: 1
+      material: FIREWORK
+      amount: 1
+      name: '&6Kangaroo'
+
+  magma:
+    display: '&cMagma'
+    ability: MAGMA
+    description: 'Coloque fogo em seus oponentes ao atacá-los.'
+    permission: ''
+    price: 3500
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: LAVA_BUCKET
+      name: '&cMagma'
+    # Chance (%) de incendiar e duração em ticks (20 ticks = 1s).
+    magma-chance: 33
+    magma-ticks: 80
+
+  meteor:
+    display: '&6Meteor'
+    ability: METEOR
+    description: 'Ascenda igual um meteoro.'
+    permission: ''
+    price: 6000
+    default: true
+    cooldown-seconds: 12
+    icon:
+      material: FIREBALL
+      name: '&6Meteor'
+    extra-item:
+      slot: 1
+      material: FIREBALL
+      amount: 1
+      name: '&6Meteor'
+    meteor-radius: 4.0
+    meteor-damage: 6.0
+
+  monk:
+    display: '&6Monk'
+    ability: MONK
+    description: 'Desarme seu inimigo.'
+    permission: ''
+    price: 5000
+    default: true
+    cooldown-seconds: 16
+    icon:
+      material: BLAZE_ROD
+      name: '&6Monk'
+    extra-item:
+      slot: 1
+      material: BLAZE_ROD
+      amount: 1
+      name: '&6Monk'
+
+  neo:
+    display: '&fNeo'
+    ability: NEO
+    description: 'Seja imune à projéteis e Kit Gladiator.'
+    permission: ''
+    price: 5500
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: ARROW
+      name: '&fNeo'
+
+  ninja:
+    display: '&aNinja'
+    ability: NINJA
+    description: 'Ataque seu oponente pelas costas.'
+    permission: ''
+    price: 6500
+    default: true
+    cooldown-seconds: 6
+    icon:
+      material: EMERALD
+      name: '&aNinja'
+
+  poseidon:
+    display: '&bPoseidon'
+    ability: POSEIDON
+    description: 'Fique mais forte ao entrar na água.'
+    permission: ''
+    price: 3000
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: WATER_BUCKET
+      name: '&bPoseidon'
+
+  rain:
+    display: '&bRain'
+    ability: RAIN
+    description: 'Invoque uma chuva de flechas para seu inimigo.'
+    permission: ''
+    price: 5500
+    default: true
+    cooldown-seconds: 18
+    icon:
+      material: ARROW
+      name: '&bRain'
+    extra-item:
+      slot: 1
+      material: ARROW
+      amount: 1
+      name: '&bRain'
+    rain-arrows: 12
+
+  snail:
+    display: '&8Snail'
+    ability: SNAIL
+    description: 'Cause lentidão ao atacar inimigos.'
+    permission: ''
+    price: 3500
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: SOUL_SAND
+      name: '&8Snail'
+    # Chance (%) de aplicar Slow, duração (s) e amplifier.
+    snail-chance: 33
+    snail-duration-seconds: 5
+    snail-amplifier: 0
+
+  specialist:
+    display: '&dSpecialist'
+    ability: SPECIALIST
+    description: 'Utilize seu Encantador portátil e encante itens matando jogadores.'
+    permission: ''
+    price: 5000
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: BOOK
+      name: '&dSpecialist'
+    extra-item:
+      slot: 1
+      material: BOOK
+      amount: 1
+      name: '&dEncantador'
+
+  steelhead:
+    display: '&eSteelhead'
+    ability: STEELHEAD
+    description: 'Seja imune à Kit Stomper.'
+    permission: ''
+    price: 2500
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: GOLD_HELMET
+      name: '&eSteelhead'
+
+  stomper:
+    display: '&7Stomper'
+    ability: STOMPER
+    description: 'Esmague seus inimigos.'
+    permission: ''
+    price: 7500
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: IRON_BOOTS
+      name: '&7Stomper'
+    # Dano máximo refletido no Stomper e raio (blocos) do smash.
+    stomper-max-damage: 6.0
+    stomper-radius: 3.5
+
+  switcher:
+    display: '&fSwitcher'
+    ability: SWITCHER
+    description: 'Troque de lugar com jogadores com suas bolas de neve!'
+    permission: ''
+    price: 4500
+    default: true
+    cooldown-seconds: 5
+    icon:
+      material: SNOW_BALL
+      name: '&fSwitcher'
+    extra-item:
+      slot: 1
+      material: SNOW_BALL
+      amount: 16
+      name: '&fSwitcher'
+
+  thor:
+    display: '&eThor'
+    ability: THOR
+    description: 'Envie raios e destrua seus inimigos.'
+    permission: ''
+    price: 5000
+    default: true
+    cooldown-seconds: 10
+    icon:
+      material: WOOD_AXE
+      name: '&eThor'
+    extra-item:
+      slot: 1
+      material: WOOD_AXE
+      amount: 1
+      name: '&eThor'
+
+  vampire:
+    display: '&cVampire'
+    ability: VAMPIRE
+    description: 'Regenere sua vida matando oponentes.'
+    permission: ''
+    price: 4000
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: BOW
+      name: '&cVampire'
+    # Vida restaurada ao matar. [EX: 4.0 = 2 corações]
+    vampire-heal: 4.0
+
+  viper:
+    display: '&aViper'
+    ability: VIPER
+    description: 'Envenene jogadores até a morte.'
+    permission: ''
+    price: 4000
+    default: true
+    cooldown-seconds: 0
+    icon:
+      material: SPIDER_EYE
+      name: '&aViper'
+    # Chance (%) de aplicar Poison, duração (s) e amplifier.
+    viper-chance: 33
+    viper-duration-seconds: 5
+    viper-amplifier: 0

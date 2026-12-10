@@ -1,0 +1,45 @@
+#
+#     _                           
+#    / \   _ __ ___ _ __   __ _   
+#   / _ \ | '__/ _ \ '_ \ / _` |  
+#  / ___ \| | |  __/ | | | (_| |  
+# /_/   \_\_|  \___|_| |_|\__,_|  
+#
+# Arena de exemplo.
+# Locations: world;x;y;z;yaw;pitch  —  use "none" até definir in-game.
+#
+# /pvpadmin setspawn          spawn da plataforma
+# /pvpadmin setspawnpos1/2    limites da área protegida
+# /pvpadmin setfeast          centro do feast
+# /pvpadmin addfeastchest     baú do feast (olhando para o baú)
+# /pvpadmin setfinal          centro da arena final
+# /pvpadmin addfinalchest     baú da arena final
+# /pvpadmin addrecraft        placa de recraft no bloco olhado
+#
+
+# Identificador da arena (nome do arquivo sem .yml). Deve bater com general.default-arena.
+id: arena
+# Nome colorido exibido ao jogador.
+name: '&cArena'
+# Se false, a arena não entra na rotação / não aceita jogadores.
+enabled: true
+# Mundo da arena.
+world: world
+# Spawn da plataforma (kits / proteção).
+spawn: none
+# Canto 1 da cuboid da plataforma (proteção de spawn).
+spawn-pos1: none
+# Canto 2 da cuboid da plataforma.
+spawn-pos2: none
+# Local de saída (sem bungeecord-mode).
+exit: none
+# Centro do feast.
+feast-location: none
+# Lista de baús do feast (preenchida pelo comando).
+feast-chests: []
+# Centro da arena final.
+final-location: none
+# Lista de baús da arena final.
+final-chests: []
+# Lista de placas de recraft.
+recraft-plates: []

@@ -1,0 +1,218 @@
+#         ____
+#  _   _|  _ \__   ___ __
+# | | | | |_) \ \ / / '_ \
+# | |_| |  __/ \ V /| |_) |
+#  \__, |_|     \_/ | .__/
+#  |___/            |_|
+#
+# Discord: discord.ystoreplugins.com.br
+# Site: ystoreplugins.com.br
+
+# Modo de depuração para correção de problemas no plugin.
+debug-mode: false
+
+database:
+  # Determina o tipo de banco de dados. Valores válidos: [SQLITE, MYSQL, HIKARI (recomendado)]
+  storage-type: SQLITE
+
+  # Dados para conexão ao banco de dados MYSQL.
+  data:
+    # Endereço de conexão do banco de dados. [EX: 127.0.0.1]
+    host: localhost
+    # Porta de conexão do banco de dados. [EX: 3306]
+    port: 3306
+    # Nome do banco de dados a ser conectado. [EX: minecraft]
+    database: ''
+    # Usuário de conexão. [EX: root]
+    username: ''
+    # Senha do usuário de conexão: [EX: 123]
+    password: ''
+
+# Configurações do servidor redis
+redis:
+  # Ativar a conexão com o redis
+  enabled: false
+  # Endereço de conexão. [EX: 127.0.0.1]
+  host: 'localhost'
+  # Porta de conexão. [EX: 3306]
+  port: 6379
+  # Usuário de conexão. [EX: root]
+  username: ''
+  # Senha do usuário de conexão: [EX: 123]
+  password: ''
+  # Prefixo das chaves / canais Redis (multi-server).
+  channel-prefix: 'ypvp:'
+  # Intervalo (segundos) do heartbeat publicado no Redis.
+  heartbeat-seconds: 5
+
+# Delay para carregar os dados depois do login
+# Necessário para usar em servidor de mina separado
+# Recomendado: 20 ticks
+login-delay: 20
+
+# Sistemas gerais
+general:
+  # Nome deste servidor (usado no proxy / redis).
+  server-name: 'pvp-1'
+  # Se true, envia o jogador ao lobby via BungeeCord/Velocity ao sair da arena.
+  bungeecord-mode: false
+  # Servidor de lobby no proxy. [EX: lobby]
+  lobby-server: 'lobby'
+  # Papel deste backend no proxy. Valores: [LOBBY, GAME, BOTH]
+  server-role: BOTH
+  # Arena padrão (arquivo em arenas/<id>.yml) usada ao entrar sem argumento.
+  default-arena: arena
+  # Quantidade de vida restaurada ao beber sopa. [EX: 7.0 = 3.5 corações]
+  soup-heal: 7.0
+  # Quantidade de cogumelos marrons reabastecidos na placa de recraft.
+  recraft-brown-mushroom: 64
+  # Quantidade de cogumelos vermelhos reabastecidos na placa de recraft.
+  recraft-red-mushroom: 64
+  # Quantidade de tigelas reabastecidas na placa de recraft.
+  recraft-bowls: 64
+  # Se true, preenche o inventário com sopas ao pular da plataforma.
+  soup-fill-inventory: true
+  # Se true, bloqueia PvP e dano na área da plataforma (spawn-pos1 / spawn-pos2).
+  spawn-protection: true
+  # Se true, os itens dropam no chão ao morrer. Se false, o inventário é limpo.
+  drop-items-on-death: false
+  # Tempo (segundos) de combate. Impede /spawn e /leave enquanto marcado.
+  combat-tag-seconds: 10
+  # Moedas creditadas ao abater um jogador.
+  coins-per-kill: 5.0
+  # Moedas removidas ao morrer. [EX: 0.0 = sem perda]
+  coins-per-death: 0.0
+  # Hora (0–23) em que o kit diário reseta.
+  daily-kit-reset-hour: 0
+  # Limite de jogadores neste servidor de arena.
+  max-players: 80
+
+  # Killstreaks anunciados no chat ao serem atingidos.
+  killstreak-announce:
+    - 5
+    - 10
+    - 15
+    - 20
+    - 25
+    - 30
+    - 50
+    - 100
+
+  # Janela (ms) para contar double/triple/quadra/penta kill. [EX: 4000 = 4s]
+  combo-window-ms: 4000
+
+  # Feast — baús de loot no centro do mapa.
+  feast:
+    # Se true, o feast nasce automaticamente no intervalo configurado.
+    enabled: true
+    # Delay (segundos) até o primeiro feast após o servidor ligar.
+    first-delay-seconds: 300
+    # Intervalo (segundos) entre feasts.
+    interval-seconds: 300
+    # Segundos restantes em que o feast é anunciado no chat.
+    announce-seconds: [45, 30, 15, 10, 5, 4, 3, 2, 1]
+    # Se true, solta um raio no centro ao nascer.
+    lightning: true
+
+  # Arena final — área reduzida após o feast.
+  final-arena:
+    # Se true, a arena final pode nascer automaticamente.
+    enabled: true
+    # Se true, inicia após o feast (respeitando delay-after-feast-seconds).
+    after-feast: true
+    # Delay (segundos) após o feast para nascer a arena final.
+    delay-after-feast-seconds: 180
+    # Mínimo de jogadores vivos para iniciar a arena final.
+    min-players: 8
+    # Segundos restantes em que a arena final é anunciada no chat.
+    announce-seconds: [45, 30, 15, 10, 5, 4, 3, 2, 1]
+    # Se true, solta um raio no centro ao nascer.
+    lightning: true
+    # Se true, teleporta os lutadores para o centro da arena final.
+    teleport-fighters: true
+
+  # Placa de recraft (cogumelos + tigelas).
+  recraft-plate:
+    # Cooldown (segundos) entre usos da placa pelo mesmo jogador.
+    cooldown-seconds: 3
+
+  # Sons (nomes de Sound do Bukkit). Nomes inválidos são ignorados.
+  sounds:
+    kit-select: 'ENTITY_EXPERIENCE_ORB_PICKUP'
+    jump: 'ENTITY_PLAYER_LEVELUP'
+    kill: 'ENTITY_EXPERIENCE_ORB_PICKUP'
+    death: 'ENTITY_VILLAGER_NO'
+    feast: 'ENTITY_LIGHTNING_BOLT_THUNDER'
+    recraft: 'ENTITY_ITEM_PICKUP'
+    combo: 'ENTITY_PLAYER_LEVELUP'
+
+  # NPCs de fila no lobby. Posições em lobby-npcs.yml (/pvpadmin setnpc).
+  # Placeholders do holograma: {count}
+  lobby-npcs:
+    arena:
+      skin: Steve
+      hologram-offset: 2.4
+      hologram:
+        - '&c&lARENA'
+        - '&e{count} jogando'
+        - '&7Clique para jogar'
+
+  # Scoreboard da arena. Placeholders: {kills} {deaths} {kit1} {kit2} {killstreak} {coins}
+  scoreboard:
+    enabled: true
+    # Intervalo (ticks) para atualizar a scoreboard. [EX: 20 = 1 segundo]
+    update-ticks: 20
+    title: '&b&lARENA'
+    lines:
+      - ''
+      - '&fKills: &a{kills}'
+      - '&fDeaths: &c{deaths}'
+      - '&fKit 1: &e{kit1}'
+      - '&fKit 2: &e{kit2}'
+      - '&fKillstreak: &e{killstreak}'
+      - '&fCoins: &6{coins}'
+      - ''
+      - '&7ystoreplugins.com.br'
+
+  # Itens recebidos na plataforma (spawn). Formato SetupItem.
+  spawn-items:
+    kit1:
+      slot: 0
+      material: CHEST
+      name: '&aSelecionar kit 1'
+      lore:
+        - ''
+        - ' &7Clique para escolher o kit 1.'
+        - ''
+    kit2:
+      slot: 1
+      material: CHEST
+      name: '&aSelecionar kit 2'
+      lore:
+        - ''
+        - ' &7Clique para escolher o kit 2.'
+        - ''
+    shop:
+      slot: 2
+      material: EMERALD
+      name: '&aLoja de Kits'
+      lore:
+        - ''
+        - ' &7Clique para comprar kits.'
+        - ''
+    daily:
+      slot: 4
+      material: STORAGE_MINECART
+      name: '&eKit Diário'
+      lore:
+        - ''
+        - ' &7Clique para receber o kit do dia.'
+        - ''
+    leave:
+      slot: 8
+      material: BED
+      name: '&cVoltar ao lobby'
+      lore:
+        - ''
+        - ' &7Clique para voltar ao lobby.'
+        - ''

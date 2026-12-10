@@ -1,0 +1,128 @@
+#
+#    /\/\   ___ ___ ___  __ _  __ _  ___  ___
+#   /    \ / _ / __/ __|/ _` |/ _` |/ _ \/ __|
+#  / /\/\ \  __\__ \__ \ (_| | (_| |  __/\__ \
+#  \/    \/\___|___/___/\__,_|\__, |\___||___/
+#                             |___/
+#
+# Plugin messages
+#
+# chat: mensagens de chat (uma por ação).
+# title: títulos. Use <nl> para separar título e subtítulo.
+
+# Mensagens de chat — agrupadas por funcionalidade.
+chat:
+  target: '&cJogador {player} não encontrado.'
+  permission: '&cVocê não tem permissão para fazer isto.'
+  console: '&cApenas jogadores in-game podem realizar esta ação.'
+  reload: '&aConfigurações recarregadas com sucesso.'
+  # Ajuda do jogador. {cmd} = label do comando.
+  help: |
+
+    &8&m-&r &c&lArena &8— &7Comandos
+    &8&m-&r
+    &8&m-&r &e/{cmd} &8- &7Entra na arena.
+    &8&m-&r &e/{cmd} spawn &8- &7Volta para a plataforma.
+    &8&m-&r &e/{cmd} kit &8- &7Abre o seletor de kits.
+    &8&m-&r &e/{cmd} stats [jogador] &8- &7Mostra estatísticas.
+    &8&m-&r &e/{cmd} leave &8- &7Sai da arena.
+    &8&m-&r
+
+  # Ajuda do admin. Exibida quando o sender tem ypvp.admin.
+  admin-help: |
+
+    &8&m-&r &c&lArena Admin &8— &7Comandos
+    &8&m-&r
+    &8&m-&r &e/{cmd} setspawn &8- &7Define o spawn da plataforma.
+    &8&m-&r &e/{cmd} setspawnpos1 &8- &7Define pos1 da plataforma.
+    &8&m-&r &e/{cmd} setspawnpos2 &8- &7Define pos2 da plataforma.
+    &8&m-&r &e/{cmd} setfeast &8- &7Define o centro do feast.
+    &8&m-&r &e/{cmd} addfeastchest &8- &7Adiciona um baú do feast.
+    &8&m-&r &e/{cmd} setfinal &8- &7Define o centro da arena final.
+    &8&m-&r &e/{cmd} addfinalchest &8- &7Adiciona um baú da arena final.
+    &8&m-&r &e/{cmd} addrecraft &8- &7Adiciona placa de recraft no bloco.
+    &8&m-&r &e/{cmd} setnpc [tipo] &8- &7Define o NPC de lobby.
+    &8&m-&r &e/{cmd} delnpc [tipo] &8- &7Remove o NPC de lobby.
+    &8&m-&r &e/{cmd} startfeast &8- &7Inicia o feast agora.
+    &8&m-&r &e/{cmd} startfinal &8- &7Inicia a arena final agora.
+    &8&m-&r &e/{cmd} reload &8- &7Recarrega as configurações.
+    &8&m-&r
+
+  joined: '&aVocê entrou na arena. Selecione seus kits e pule da plataforma!'
+  spawn-set: '&aSpawn da plataforma definido.'
+  spawn-pos-set: '&aPosição {pos} da plataforma definida.'
+  feast-set: '&aLocal do feast definido.'
+  feast-chest-added: '&aBaú do feast adicionado.'
+  final-set: '&aLocal da arena final definido.'
+  final-chest-added: '&aBaú da arena final adicionado.'
+  recraft-added: '&aPlaca de recraft adicionada.'
+  look-block: '&cOlhe para um bloco.'
+  kit-selected: '&aKit {kit} selecionado no slot {slot}.'
+  kit-not-owned: '&cVocê não possui o kit {kit}.'
+  kit-bought: |
+
+    &aVocê comprou o kit {kit}!
+
+    &7Preço: &f{price}
+    &7Economia: &f{provider}
+
+  kit-already-owned: '&aVocê já possui este kit.'
+  no-balance: |
+
+    &cVocê não tem saldo suficiente!
+
+    &7Economia: &f{provider}
+    &7Saldo atual: &f{balance}
+    &7Necessário: &f{required}
+
+  daily-kit: '&aO seu kit de hoje é o {kit}.'
+  daily-kit-already: '&eO seu kit diário é o {kit}.'
+  sent-server: '&aEnviando você para a arena...'
+  no-server: '&cNenhuma arena disponível no momento.'
+  npc-set: '&aNPC {type} definido na sua posição.'
+  npc-removed: '&aNPC {type} removido.'
+  left: '&cVocê saiu da arena.'
+  recraft-refill: '&aRecraft reabastecido.'
+  recraft-cooldown: '&cAguarde {seconds}s para usar a placa novamente.'
+  kit-on-jump: '&aSeus kits foram aplicados. Boa sorte!'
+  stats: |
+
+    &8&m-----------------------------
+    &c&lEstatísticas &7de &f{player}
+    &8&m-----------------------------
+
+    &7Kills: &a{kills}
+    &7Deaths: &c{deaths}
+    &7KDR: &f{kdr}
+    &7Killstreak: &e{killstreak}
+    &7Melhor killstreak: &6{best}
+    &7Doublekills: &e{double}
+    &7Triplekills: &e{triple}
+    &7Quadrakills: &e{quadra}
+    &7Pentakills: &e{penta}
+    &7Coins: &6{coins}
+
+    &8&m-----------------------------
+
+  kill: '&c{victim} &7foi morto por &a{killer}&7.'
+  kill-void: '&c{victim} &7morreu no void.'
+  killstreak-lost: '&c{player} &7perdeu um killstreak de &e{streak} &7para &a{killer}&7!'
+  killstreak-reach: '&a{player} &7atingiu um killstreak de &e{streak}&7!'
+  combo: '&b{player} &7fez um &e&l{combo}&e!'
+  feast-countdown: '&6FEAST &eO Feast irá nascer em {seconds} segundo{s}.'
+  feast-spawned: '&6FEAST &eO Feast nasceu!'
+  final-countdown: '&cARENA FINAL &eA arena final irá nascer em {seconds} segundo{s}.'
+  final-spawned: '&cARENA FINAL &eA arena final nasceu!'
+  gladiator-start: '&aDuelo Gladiator iniciado contra {player}!'
+  gladiator-win: '&aVocê venceu o Gladiator contra {player}!'
+  gladiator-lose: '&cVocê perdeu o Gladiator contra {player}.'
+  ability-cooldown: '&cAguarde {seconds}s para usar esta habilidade.'
+  ability-no-target: '&cNenhum alvo encontrado.'
+
+# Títulos exibidos ao jogador (use <nl> para separar título e subtítulo)
+title:
+  feast: '&6&lFEAST<nl>&eO feast nasceu!'
+  final: '&c&lARENA FINAL<nl>&eA arena final nasceu!'
+  kill: '&c&lABATE<nl>&7{victim}'
+  death: '&4&lVOCÊ MORREU<nl>&7{killer}'
+  combo: '&e&l{combo}<nl>&7{player}'
