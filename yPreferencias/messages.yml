@@ -22,6 +22,7 @@ chat:
     &a/preferencias &8- &7Abre o menu de preferências.
     &a/preferencias reload &8- &7Recarrega as configurações.
     &a/preferencias set <jogador> <pref> <on|off> [tempo] &8- &7Força uma preferência.
+    &a/musica &8- &7Abre a biblioteca musical.
 
     &8&m----------------------------------
 
@@ -40,3 +41,32 @@ chat:
   set-on: '&aativado'
   set-off: '&cdesativado'
   set-permanent: 'permanente'
+  music-disabled: '&cO sistema de músicas não está disponível.'
+  music-play: '&aTocando &f{song}&a.'
+  music-stop: '&cMúsica parada: &f{song}&c.'
+  music-play-other: '&aTocando &f{song} &apara &f{player}&a.'
+  music-stop-other: '&cMúsica de &f{player} &cparada: &f{song}&c.'
+  music-not-found: '&cMúsica &f{song} &cnão encontrada.'
+  music-no-permission: '&cVocê não tem permissão para ouvir &f{song}&c.'
+  music-world: '&cEsta música não pode ser reproduzida neste mundo.'
+  music-favorite-add: '&a{song} &aadicionada aos favoritos.'
+  music-favorite-remove: '&e{song} &eremovida dos favoritos.'
+  music-loop-on: '&aRepetição ativada.'
+  music-loop-off: '&cRepetição desativada.'
+  music-not-playing: '&cNenhuma música está tocando.'
+  music-play-all: '&aTocando todas as músicas em ordem.'
+  music-play-all-off: '&cReprodução de todas as músicas desativada.'
+  music-empty: '&cNão há músicas para tocar.'
+  music-help: |
+
+    &8&m----------------------------------
+    &6&l  Musicas &7— Comandos
+    &8&m----------------------------------
+
+    &a/{command} &8- &7Abre a biblioteca musical.
+    &a/{command} play <musica> &8- &7Toca uma música.
+    &a/{command} stop &8- &7Para a música atual.
+    &a/{command} loop &8- &7Ativa ou desativa a repetição.
+    &a/{command} favoritas &8- &7Abre a biblioteca de favoritas.
+
+    &8&m----------------------------------

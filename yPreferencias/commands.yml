@@ -9,3 +9,4 @@
 # Utilize "comando|alias" para criar aliases.
 commands:
   ypreferencias: 'preferencias|toggle|opcoes'
+  music: 'musica|music|musicas'

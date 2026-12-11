@@ -1,0 +1,54 @@
+# Biblioteca musical (.nbs) — yPreferenciasMusicAddon
+# Compatível com Note Block Studio / MC Utils (Note Block Songs).
+# Coloque os arquivos .nbs em plugins/yPreferencias/songs/
+
+general:
+  volume: 1.0
+  auto-play: true
+  default-loop: true
+  transpose-notes: true
+  songs-folder: 'songs'
+
+actionbar:
+  enabled: true
+  format: '&6♫ &f{song} &8• &7{time}&8/&7{duration}'
+
+# all = todos os mundos | whitelist | blacklist
+worlds:
+  mode: all
+  list:
+    - world
+    - world_nether
+    - world_the_end
+  defaults:
+    world:
+      song: ''
+      auto-play: false
+
+# Integração com eventos do servidor.
+# Eventos customizados: MusicAPI.playEvent(player, "id")
+events:
+  join:
+    enabled: false
+    song: ''
+  world-change:
+    enabled: false
+    song: ''
+  death:
+    enabled: false
+    song: ''
+  respawn:
+    enabled: false
+    song: ''
+
+# Metadados opcionais. Arquivos .nbs na pasta songs/ são detectados automaticamente.
+# permission vazio = todos. worlds vazio = todos os mundos permitidos.
+#
+# exemplo:
+#   file: 'exemplo.nbs'
+#   display-name: '&bExemplo'
+#   author: 'Note Block Studio'
+#   permission: ''
+#   category: 'geral'
+#   worlds: []
+songs: {}

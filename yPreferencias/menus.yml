@@ -94,6 +94,16 @@ preferences:
           - '&7Estado: &cDesligado'
           - ''
           - '&eClique para ativar.'
+  music-button:
+    slot: 49
+    material: 'NOTE_BLOCK:0'
+    name: '&6Biblioteca Musical'
+    lore:
+      - ''
+      - ' &7Abra sua biblioteca de músicas'
+      - ' &7e escolha o que deseja ouvir.'
+      - ''
+      - ' &eClique para abrir.'
   # Itens decorativos fixos (não clicáveis com ação)
   # Formato: cada entrada tem um slot e os campos do SetupItem
   facing: {}
@@ -145,3 +155,117 @@ custom-preferences:
         - '&7Estado: &cDesligado'
         - ''
         - '&eClique para ativar.'
+
+music:
+  name: '&8Biblioteca Musical'
+  size: 54
+  slots: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34]
+  previous-slot: 48
+  next-slot: 50
+  back-slot: 45
+  loop-slot: 46
+  favorites-slot: 47
+  stop-slot: 49
+  play-all-slot: 51
+  placeholders:
+    favorite-yes: '&aSim'
+    favorite-no: '&cNão'
+    state-playing: '&aTocando'
+    state-stopped: '&7Parada'
+  item:
+    material: 'NOTE_BLOCK:0'
+    name: '&e{name}'
+    lore:
+      - ''
+      - ' &7Autor: &f{author}'
+      - ' &7Duração: &f{duration}'
+      - ' &7Categoria: &f{category}'
+      - ' &7Estado: {state}'
+      - ' &7Favorita: {favorite}'
+      - ''
+      - ' &eClique para tocar.'
+      - ' &eShift-clique para favoritar.'
+  playing-item:
+    material: 'GOLD_RECORD:0'
+    name: '&a{name}'
+    lore:
+      - ''
+      - ' &7Autor: &f{author}'
+      - ' &7Duração: &f{duration}'
+      - ' &7Categoria: &f{category}'
+      - ' &7Estado: {state}'
+      - ' &7Favorita: {favorite}'
+      - ''
+      - ' &eClique para parar.'
+      - ' &eShift-clique para favoritar.'
+  locked-item:
+    material: 'BARRIER:0'
+    name: '&c{name}'
+    lore:
+      - ''
+      - ' &7Autor: &f{author}'
+      - ' &7Duração: &f{duration}'
+      - ' &7Categoria: &f{category}'
+      - ''
+      - ' &cVocê não tem permissão'
+      - ' &cpara ouvir esta música.'
+  stop:
+    material: 'REDSTONE:0'
+    name: '&cParar música'
+    lore:
+      - ''
+      - ' &7Clique para parar a'
+      - ' &7reprodução atual.'
+  loop-on:
+    material: 'EMERALD:0'
+    name: '&aRepetir: Ligado'
+    lore:
+      - ''
+      - ' &7A música atual será'
+      - ' &7repetida automaticamente.'
+      - ''
+      - ' &eClique para desativar.'
+  loop-off:
+    material: 'COAL:0'
+    name: '&cRepetir: Desligado'
+    lore:
+      - ''
+      - ' &7A música para ao terminar.'
+      - ''
+      - ' &eClique para ativar.'
+  favorites-on:
+    material: 'NETHER_STAR:0'
+    name: '&6Favoritas'
+    lore:
+      - ''
+      - ' &7Exibindo apenas as suas'
+      - ' &7músicas favoritas.'
+      - ''
+      - ' &eClique para ver todas.'
+  favorites-off:
+    material: 'NETHER_STAR:0'
+    name: '&7Todas as músicas'
+    lore:
+      - ''
+      - ' &7Exibindo a biblioteca completa.'
+      - ''
+      - ' &eClique para ver favoritas.'
+  play-all-on:
+    material: 'JUKEBOX:0'
+    name: '&aTocar Todas: Ligado'
+    lore:
+      - ''
+      - ' &7Reproduzindo a lista atual'
+      - ' &7em ordem.'
+      - ''
+      - ' &eClique para desativar.'
+  play-all-off:
+    material: 'JUKEBOX:0'
+    name: '&eTocar Todas'
+    lore:
+      - ''
+      - ' &7Toca todas as músicas da'
+      - ' &7lista atual em ordem.'
+      - ''
+      - ' &eClique para iniciar.'
+  facing: {}
