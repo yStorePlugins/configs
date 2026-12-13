@@ -108,6 +108,10 @@ death-spawn: true
 # Ativar sistema de auto-reconnect ao ser kickado de um servidor
 auto-reconnect: false
 
+# Cooldown em segundos ao conectar em um servidor/lobby (NPC, portal, menu).
+# Evita cliques duplicados. Use 0 para instantâneo.
+connect-cooldown: 1
+
 # Kickar o jogador ao reiniciar
 kick-on-restart: true
 
