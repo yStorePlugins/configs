@@ -59,6 +59,7 @@ hologram:
     - ''
     - '&7Ver conteúdo: &fBotão esquerdo&7.'
     - '&7Abrir crate: &fBotão direito com a chave&7.'
+    - '&7Abrir várias: &fShift + botão direito&7.'
     - ''
     - ''
     - '[item]DIAMOND_BLOCK'

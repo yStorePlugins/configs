@@ -303,6 +303,59 @@ edit-command:
         - ''
         - '&aClique para alterar.'
 
+# Menu de abertura em lote (shift + clique direito)
+# open: -1 abre todas as keys disponíveis (até o all-limit)
+batch:
+  name: '&8Abrir {crate}'
+  size: 27
+  amounts:
+    one:
+      slot: 10
+      open: 1
+      material: CHEST
+      name: '&aAbrir &f1x'
+      lore:
+        - '&7Clique para abrir &f1 &7crate.'
+        - ''
+        - '&7Disponível: &f{available}'
+    ten:
+      slot: 12
+      open: 10
+      material: CHEST
+      name: '&aAbrir &f10x'
+      lore:
+        - '&7Clique para abrir &f10 &7crates.'
+        - ''
+        - '&7Disponível: &f{available}'
+    twentyfive:
+      slot: 14
+      open: 25
+      material: CHEST
+      name: '&aAbrir &f25x'
+      lore:
+        - '&7Clique para abrir &f25 &7crates.'
+        - ''
+        - '&7Disponível: &f{available}'
+    fifty:
+      slot: 16
+      open: 50
+      material: CHEST
+      name: '&aAbrir &f50x'
+      lore:
+        - '&7Clique para abrir &f50 &7crates.'
+        - ''
+        - '&7Disponível: &f{available}'
+    all:
+      slot: 22
+      open: -1
+      material: ENDER_CHEST
+      name: '&aAbrir todas'
+      lore:
+        - '&7Clique para abrir todas as'
+        - '&7crates disponíveis.'
+        - ''
+        - '&7Quantia: &f{available}'
+
 # Menu de seleção de raridade
 rarities:
   name: '&8Caixa'

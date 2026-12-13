@@ -89,6 +89,22 @@ chat:
   batch-interrupted: '&6Abertura interrompida! &aForam abertas &f{amount}&a caixas.'
   batch-progress: '&7Progresso: &a{percentage}% &7({consumed}/{total}).'
   batch-finalized: '&aFinalizou a abertura de &f{amount}&a crates.'
+  # Mensagem privada agrupada ao abrir várias crates. Placeholders: {player} {crate} {amount} {rewards}
+  batch-rewards: |
+
+    &aVocê abriu &f{amount}&a crates {crate}&a e recebeu:
+    {rewards}
+
+  # Linha de cada recompensa na mensagem privada. Placeholders: {quantity} {item}
+  batch-reward-line: '&7▸ &fx{quantity} {item}'
+  # Broadcast agrupado (raridades). Placeholders: {player} {crate} {amount} {rewards}
+  batch-broadcast: |
+
+    &b[CRATES] &fO jogador &b{player}&f abriu &b{amount}&f crates {crate}&f e encontrou:
+    {rewards}
+
+  # Linha de cada recompensa rara no broadcast. Placeholders: {quantity} {item}
+  batch-broadcast-line: '&b▸ &7x{quantity} {item}'
   key-holding: '&cVocê deve estar segurando uma key para abrir a crate &7{crate}&c.'
   key-cant: '&cEsta key não abre a crate &7{crate}&c.'
   item-no: '&cO item não pode ser nulo.'
