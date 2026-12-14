@@ -29,3 +29,34 @@ items:
       actionbar: ''
       chat: '&bVocê comprou um &fReset-KDR&b no mercado do clan.'
       title: ''
+
+  # Item exclusivo do addon Discord (só aparece se ContainerUtil.isDiscordEnabled() for true)
+  discordtag:
+    action: discord-tag
+    prices:
+      price1:
+        display: 'Money'
+        type: 'Clan_Money'
+        price: 50000.0
+    slot: 13
+    display:
+      material: 'NAME_TAG'
+      name: '&bTag Discord'
+      lore:
+        - '&7Adquira uma tag exclusiva no Discord'
+        - '&7da comunidade para o seu clã.'
+        - ''
+        - '&fExemplo: &bCall do Clan'
+        - ''
+        - '&7Um cargo com a tag do clã será'
+        - '&7criado automaticamente no Discord.'
+        - '&7Membros vinculados receberão o cargo.'
+        - ''
+        - '&fPreço: &2$&a50K'
+        - ''
+      amount: 1
+    commands: []
+    messages:
+      actionbar: ''
+      chat: '&bVocê adquiriu a Tag de Discord do clã &f{clan_tag}&b.'
+      title: ''

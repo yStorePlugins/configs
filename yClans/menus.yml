@@ -159,6 +159,13 @@ main-clan:
       name: '&aMercado do Clan'
       lore:
         - '&7Clique para comprar itens especiais'
+    discord:
+      slot: 13
+      material: 'NAME_TAG'
+      name: '&bDiscord'
+      lore:
+        - '&7Veja o cargo e a call do clan'
+        - '&7no Discord da comunidade.'
     ask:
       slot: 14
       material: '614d173379fa48707ff2f146c87515bc5a37629c64c7caa5e0ffbbc6b121539d'
@@ -282,6 +289,35 @@ main-clan:
         - ' &7Seu clan possui &f{newsletters_size}&7 boletins.'
         - ''
         - '&aClique para gerenciar os boletins'
+
+# Menu do Discord (somente se o clan já tiver a Tag Discord)
+discord:
+  name: '&8Discord | {clan_tag}'
+  size: 9
+  back-slot: 8
+  items:
+    role:
+      slot: 0
+      material: 'NAME_TAG'
+      name: '&bCARGO DO CLAN'
+      lore:
+        - '&7O cargo que os membros do clan'
+        - '&7recebem no Discord do servidor.'
+        - ''
+        - '&7Cargo: &f{role_name}'
+        - '&7Cor: &f{role_color}'
+        - '&7Com o cargo: &f{role_members}/{members_total}'
+        - ''
+        - '&7Quem ainda não aparece ali precisa'
+        - '&7vincular a conta com /vincular.'
+    voice:
+      slot: 1
+      material: 'JUKEBOX'
+      name: '&bCALL DO CLAN'
+      lore:
+        - '&7A call privada do clan.'
+        - ''
+        - '&7Canal: &f{voice_channel}'
 
 # Menu da base do clan
 home:

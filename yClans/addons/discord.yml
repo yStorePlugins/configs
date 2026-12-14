@@ -1,0 +1,17 @@
+#
+# Integração com o Discord (somente se o addon yClansDiscordAddon estiver ativo)
+# Requer o yDiscordHook para sincronizar cargos e canais automaticamente.
+# Placeholders: {tag} {clan_tag} {clan_name}
+#
+
+# A categoria onde os canais dos clans nascem.
+category-id: '1234567890'
+# Nome do cargo criado no Discord.
+role-name: '{tag}'
+# Destacar o cargo na lista de membros.
+role-hoisted: true
+channels:
+  # Nome do canal de chat.
+  chat-name: 'clan-{tag}'
+  # Nome da call.
+  voice-name: 'Call {tag}'
