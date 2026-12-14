@@ -56,6 +56,9 @@ chat:
     &b-> &f/clan convidar <player> &8-&7 Convida um player ao clan
     &b-> &f/clan kickar <player> &8-&7 Kicka um player do clan
     &b-> &f/clan membros &8-&7 Mostra os membros do clan
+    &b-> &f/clan rooster &8-&7 Mostra o elenco do clan
+    &b-> &f/clan rooster add <player> &8-&7 Adiciona um jogador ao elenco
+    &b-> &f/clan rooster remove <player> &8-&7 Remove um jogador do elenco
     &b-> &f/clan boletins &8-&7 Mostra os boletins do clan
     &b-> &f/clan transferir <player> &8-&7 Transferir a liderança do clan
     &b-> &f/clan modbanner &8-&7 Modifica o banner do clan
@@ -115,6 +118,9 @@ chat:
     &b-> &f/clan convidar <player> &8-&7 Convida um player ao clan
     &b-> &f/clan kickar <player> &8-&7 Kicka um player do clan
     &b-> &f/clan membros &8-&7 Mostra os membros do clan
+    &b-> &f/clan rooster &8-&7 Mostra o elenco do clan
+    &b-> &f/clan rooster add <player> &8-&7 Adiciona um jogador ao elenco
+    &b-> &f/clan rooster remove <player> &8-&7 Remove um jogador do elenco
     &b-> &f/clan boletins &8-&7 Mostra os boletins do clan
     &b-> &f/clan transferir <player> &8-&7 Transferir a liderança do clan
     &b-> &f/clan modbanner &8-&7 Modifica o banner do clan
@@ -439,6 +445,18 @@ chat:
     &bMembros do seu clan:
     &7{players}
     <nl>
+  clan-roster: |
+    <nl>
+    &bElenco do clan:
+    &7{players}
+    <nl>
+    &7Jogadores no elenco podem sair e voltar sem convite.
+    <nl>
+  clan-roster-empty: '&cO elenco do clan está vazio.'
+  clan-roster-added: '&bVocê adicionou &f{player}&b ao elenco.'
+  clan-roster-removed: '&bVocê removeu &f{player}&b do elenco.'
+  clan-roster-already: '&cO jogador {player} já está no elenco.'
+  clan-roster-not: '&cO jogador {player} não está no elenco.'
   clan-info: |
     <nl>
     &bInformações do clan {clan_colortag} &b- &b{clan_name}&b:

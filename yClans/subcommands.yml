@@ -53,3 +53,4 @@ subcommands:
   resetkdr: 'resetkdr|resetarkdr'
   setowner: 'setowner|definirdono|setdono'
   force: 'force|forcar|forçar'
+  rooster: 'rooster|roster|elenco'
