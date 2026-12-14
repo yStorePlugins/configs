@@ -155,19 +155,19 @@ Mensagens:
       - '&b > &f/guerra unbanplayer'
       - '&b > &f/guerra unbanclan'
    Ja apostou player:
-   - ''
-   - '&cVocê ja realizou sua aposta.'
-   - ''
-   - '&7Apostou no jogador: &f{player}&7.'
-   - '&7Valor da aposta: &f{money}&7.'
-   - ''
+      - ''
+      - '&cVocê ja realizou sua aposta.'
+      - ''
+      - '&7Apostou no jogador: &f{player}&7.'
+      - '&7Valor da aposta: &f{money}&7.'
+      - ''
    Ja apostou clan:
-   - ''
-   - '&cVocê ja realizou sua aposta.'
-   - ''
-   - '&7Apostou no clan: &f{clan}&7.'
-   - '&7Valor da aposta: &f{money}&7.'
-   - ''
+      - ''
+      - '&cVocê ja realizou sua aposta.'
+      - ''
+      - '&7Apostou no clan: &f{clan}&7.'
+      - '&7Valor da aposta: &f{money}&7.'
+      - ''
 #
 #
 #

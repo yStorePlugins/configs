@@ -33,11 +33,14 @@ Perder itens: true
 
 # Desclassificar o jogador ao cair no void (false = teleporta para a entrada)
 Desclassificar no void: true
+# Altura Y para detectar o void (jogador abaixo disso é tratado como void)
+Y do void: 0
 
 # Permitir o jogador de dropar itens do inventário no chão
 Player drop: false
 
 # Comando para executar no jogador que mais matou
+# Placeholders: {player} {clan} {clan_tag}
 Comando mais matou: []
 
 #
@@ -187,6 +190,7 @@ Comandos permitidos:
   - '/l'
 
 #
+# Placeholders: {player} {clan} {clan_tag} {numero}/{numero1}...
 Recompensas:
   Primeiro:
     Colocacao: 1

@@ -33,11 +33,14 @@ Perder itens: true
 
 # Desclassificar o jogador ao cair no void (false = teleporta para a entrada)
 Desclassificar no void: true
+# Altura Y para detectar o void (jogador abaixo disso é tratado como void)
+Y do void: 0
 
 # Permitir o jogador de dropar itens do inventário no chão
 Player drop: false
 
 # comando para executar no jogador que mais matou
+# Placeholders: {player} {clan} {clan_tag}
 Comando mais matou: [ 'mito setar {player}' ]
 #
 Temporizador:
@@ -176,7 +179,8 @@ Recompensas:
   #   Arredondar decimal: true
   #   Comandos:
   #     - 'cash add {player} {numero1}'
-  # Isso só funciona com 'Precisa de clan: true'.
+  # {numero} só funciona com 'Precisa de clan: true'.
+  # Placeholders: {player} {clan} {clan_tag} {numero}/{numero1} {numero2}...
   Cargos:
     Lider:
       - 'give {player} emerald 64'
