@@ -14,6 +14,10 @@ mohist-chat: false
 Opcoes:
   # Ao dar /homes abrir um menu
   Home menu: true
+  # Permitir /invsee em jogadores offline
+  Invsee offline: true
+  # Permitir /echest em jogadores offline
+  Echest offline: true
   # Verificar se o inventário está cheio antes de pegar o kit
   Kit cheio: true
   # Teleportar ao spawn quando morrer
