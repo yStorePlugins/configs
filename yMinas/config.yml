@@ -58,6 +58,13 @@ auto-sell-perm: ''
 # Caso false, vai apenas multiplicar o valor atual do encantamento x o multiplicador
 price-multiplier-exponential: false
 
+# Reembolso do desencantado
+# fixo = Prices-Desencantador por nível (padrão, como é hoje)
+# porcentagem = soma o preço de cada nível removido (mesma conta da compra, incluindo o multiplicador) e devolve a %
+disenchanter:
+  mode: fixed
+  percentage: 80
+
 # Desativar a quebra do plugin e usar apenas o REGEN da mina
 Desativar-quebra: false
 

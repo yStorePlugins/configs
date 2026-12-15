@@ -14,9 +14,9 @@ Item:
     - '&fEncantamento: &7{enchant}'
     - '&fNíveis: &7{level}'
     - ''
-    - '&fIrá ganhar &a{yminas} blocos &fe'
-    - '&a{money} coins&f por nível.'
+    - '&aBotão &fESQUERDO &apara desencantar 1 nível'
+    - '&7Receberá: &a{yminas} blocos &7e &a{money} coins'
     - ''
-    - '&aBotão &fESQUERDO &apara desencatar 1 nível'
-    - '&aBotão &fDIREITO &apara desencatar {level} níveis'
+    - '&aBotão &fDIREITO &apara desencantar {level} níveis'
+    - '&7Receberá: &a{total_yminas} blocos &7e &a{total_money} coins'
 Itens: {}
