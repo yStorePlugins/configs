@@ -157,6 +157,22 @@ main:
         - '&fSua classe: &7{classe}'
         - ''
         - '&aClique para gerenciar as classes'
+    arsenal:
+      slot: 24
+      material: 'CHEST'
+      name: '&bArsenal'
+      lore:
+        - '&7Guarde seus deboosters no arsenal'
+        - '&7para usá-los na pescaria.'
+        - ''
+        - '&fItens: &b{amount}'
+        - ''
+        - '&aClique para abrir o arsenal'
+
+# Menu do arsenal
+arsenal:
+  name: '&8Arsenal'
+  size: 54
 
 # Menu de seleção de locais (jogador)
 locations:

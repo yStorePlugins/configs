@@ -71,6 +71,7 @@ chat:
     &a/pesca locais &8- &7Abre o menu de locais.
     &a/pesca criar <nome> &8- &7Cria um local de pesca.
     &a/pesca peixes &8- &7Abre o armazem de peixes.
+    &a/pesca arsenal &8- &7Abre o menu do arsenal.
     &a/pesca setspawn [local] &8- &7Seta o local de spawn da pesca.
     &a/pesca setsaida &8- &7Seta o local de saída da pesca.
     &a/pesca iniciartorneio &8- &7Inicia um torneio.
@@ -226,3 +227,7 @@ chat:
   local-digit-capacity: '&eDigite a capacidade de jogadores no chat. Use &f0 &epara ilimitado. Digite &fcancelar &epara cancelar.'
   local-digit-create: '&eDigite o ID do novo local no chat. Digite &fcancelar &epara cancelar.'
   local-digit-server: '&eDigite o nome do servidor Bungee no chat. Digite &fcancelar &epara cancelar.'
+  arsenal-shift: '&cVocê não pode usar shift no arsenal.'
+  arsenal-numkeys: '&cVocê não pode usar as teclas numéricas no arsenal.'
+  arsenal-creative: '&cVocê não pode clicar no arsenal estando no criativo.'
+  arsenal-blocked: '&cVocê pode colocar apenas itens permitidos no arsenal.'

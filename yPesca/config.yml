@@ -102,6 +102,15 @@ verify-inv: false
 # Desativar o menu de evolução
 disable-evolute-menu: false
 
+# Sistema de arsenal
+arsenal:
+  # Permitir a troca de itens via teclas numéricas
+  numkeys: false
+  # Lista de NBT permitidos no arsenal
+  # Itens que possuírem qualquer uma destas tags poderão ser armazenados
+  nbt:
+    - 'yPesca-Booster-Tipo'
+
 # Sistema de npc
 npc:
   skin: 'Pitombaa'
@@ -198,6 +207,14 @@ scoreboard:
 # Itens padrões definidos para o jogador.
 items:
   rod-slot: 1
+  # Item utilizado para abrir o arsenal
+  arsenal:
+    material: 'CHEST:0'
+    slot: 5
+    name: '&bArsenal'
+    lore:
+      - '&7Clique para gerenciar os'
+      - '&7itens do seu arsenal.'
   # Item utilizado para que o jogador veja os drops (peixes) armazenados/pescados
   fishing-net:
     material: '4cb3acdc11ca747bf710e59f4c8e9b3d949fdd364c6869831ca878f0763d1787'
