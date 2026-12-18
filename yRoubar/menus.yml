@@ -1,0 +1,46 @@
+#
+#    /\/\   ___ _ __  _   _ ___
+#   /    \ / _ \ '_ \| | | / __|
+#  / /\/\ \  __/ | | | |_| \__ \
+#  \/    \/\___|_| |_|\__,_|___/
+#
+# Sistema de menus.
+
+# Setas dos menus.
+arrows:
+  back:
+    material: 'ARROW:0'
+    name: '&cVoltar'
+    lore:
+      - ' &7Clique para voltar.'
+  previous:
+    material: 'ARROW:0'
+    name: '&cAnterior'
+    lore:
+      - ' &7Clique para ir à página anterior.'
+  next:
+    material: 'ARROW:0'
+    name: '&aPróximo'
+    lore:
+      - ' &7Clique para ir à próxima página.'
+
+steal-inventory:
+  name: '&8Roubando {player}'
+  size: 45
+  facing:
+    glass1:
+      slot: 41
+      material: STAINED_GLASS_PANE:15
+      name: ' '
+    glass2:
+      slot: 42
+      material: STAINED_GLASS_PANE:15
+      name: ' '
+    glass3:
+      slot: 43
+      material: STAINED_GLASS_PANE:15
+      name: ' '
+    glass4:
+      slot: 44
+      material: STAINED_GLASS_PANE:15
+      name: ' '

@@ -1,0 +1,109 @@
+#
+#    /\/\   ___ ___ ___  __ _  __ _  ___  ___
+#   /    \ / _ / __/ __|/ _` |/ _` |/ _ \/ __|
+#  / /\/\ \  __\__ \__ \ (_| | (_| |  __/\__ \
+#  \/    \/\___|___/___/\__,_|\__, |\___||___/
+#                             |___/
+#
+# Plugin messages
+
+chat:
+  syntax: '&cUse: /{command} {syntax}'
+  target: '&cJogador {player} não encontrado.'
+  number: '&cO argumento não é um número.'
+  permission: '&cVocê não tem permissão para fazer isto.'
+  console: '&cApenas jogadores in-game podem realizar esta ação.'
+  cancelled: '&cVocê cancelou a ação.'
+  reload: '&aConfigurações recarregadas com sucesso.'
+  inv-full: '&cSeu inventário está cheio.'
+  help: |
+
+    &8&m-&r &6&lRoubar &8— &7Comandos
+    &8&m-&r
+    &8&m-&r &e/{cmd} &8- &7Entra ou sai do modo de roubo.
+    &8&m-&r &e/{cmd} cancelar &8- &7Cancela o roubo atual.
+    &8&m-&r
+
+  admin-help: |
+
+    &8&m-&r &6&lRoubar Admin &8— &7Comandos
+    &8&m-&r
+    &8&m-&r &e/{cmd} &8- &7Entra ou sai do modo de roubo.
+    &8&m-&r &e/{cmd} cancelar &8- &7Cancela o roubo atual.
+    &8&m-&r &e/{cmd} give <jogador> <anti|freeze> [qtd] &8- &7Dá um item especial.
+    &8&m-&r &e/{cmd} cleardelay <jogador> &8- &7Limpa os delays de um jogador.
+    &8&m-&r &e/{cmd} reload &8- &7Recarrega as configurações.
+    &8&m-&r
+
+  mode-on: |
+
+    &aVocê entrou no modo de roubo!
+
+    &7Agache e clique com o botão direito em um jogador para roubá-lo.
+
+  mode-off: '&cVocê saiu do modo de roubo.'
+  already-stealing: '&cVocê já está roubando alguém.'
+  already-being-stolen: '&cEste jogador já está sendo roubado.'
+  cannot-self: '&cVocê não pode roubar a si mesmo.'
+  bypass: '&cEste jogador não pode ser roubado.'
+  world-blocked: '&cVocê não pode roubar neste mundo.'
+  region-blocked: '&cVocê não pode roubar nesta região.'
+  plot-blocked: '&cVocê não pode roubar dentro de terrenos.'
+  cooldown: '&cAguarde {seconds}s para roubar novamente.'
+  same-target-cooldown: '&cAguarde {seconds}s para roubar {player} novamente.'
+  delay-cleared: '&aDelays de {player} limpos com sucesso.'
+  not-in-mode: '&cEntre no modo de roubo com /{cmd} primeiro.'
+  no-session: '&cVocê não está roubando ninguém.'
+  empty-inventory: '&cEste jogador não possui itens para roubar.'
+  item-gone: '&cEste item não está mais no inventário do jogador.'
+  blacklisted: '&cEste item não pode ser roubado.'
+  steal-start: |
+
+    &aVocê começou a roubar &f{player}&a!
+
+    &7Fique próximo até a barra completar.
+
+  steal-start-target: |
+
+    &cVocê está sendo roubado por &f{player}&c!
+
+    &7Afaste-se &f{distance} &7blocos para cancelar.
+
+  steal-success: |
+
+    &aVocê roubou um item de &f{player}&a!
+
+    &7Item: &f{item}
+
+  steal-success-target: |
+
+    &c{player} &7roubou um item de você!
+
+    &7Item: &f{item}
+
+  steal-cancel: '&cO roubo foi cancelado.'
+  steal-cancel-distance: '&cO alvo se afastou e o roubo foi cancelado.'
+  steal-cancel-target: '&aO roubo foi cancelado!'
+  anti-steal: '&cO alvo usou um Anti Roubo e impediu a ação!'
+  anti-steal-target: |
+
+    &aSeu Anti Roubo foi ativado!
+
+    &7O item foi consumido e o roubo de &f{player} &7foi impedido.
+
+  freeze-hit: '&bVocê paralisou &f{player}&b! Agora roube-o.'
+  freeze-hit-target: '&bVocê foi paralisado por um Roubo Congelante!'
+  freeze-end: '&aA paralisia acabou.'
+  item-not-found: '&cItem não encontrado. Itens: {items}'
+  item-give: '&aVocê deu &f{amount}x {item} &apara &f{player}&a.'
+  item-received: '&aVocê recebeu &f{amount}x {item}&a.'
+
+actionbar:
+  progress: '&cRoubando &f{player} &8| &7{bar} &e{seconds}s'
+  robbed: '&cVocê está sendo roubado! &8| &7{bar} &e{seconds}s'
+  selecting: '&eEscolha um item para roubar de &f{player}'
+  selecting-target: '&c{player} &7está escolhendo um item do seu inventário!'
+
+title:
+  robbed: '&c&lVOCÊ ESTÁ SENDO ROUBADO!<nl>&7Afaste-se para cancelar'
+  freeze: '&b&lPARALISADO!<nl>&7Você foi atingido por um Roubo Congelante'
