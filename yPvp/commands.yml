@@ -11,3 +11,4 @@
 commands:
   pvp: "pvp|arena|ypvp"
   pvpAdmin: "pvpadmin|arenadmin|ypvpadmin"
+  admin: "admin|adm"

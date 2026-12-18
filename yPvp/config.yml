@@ -216,3 +216,107 @@ general:
         - ''
         - ' &7Clique para voltar ao lobby.'
         - ''
+
+  # Itens do modo /admin (staff). A chave vira a ação NBT YPvp-Admin.
+  admin-items:
+    compass:
+      slot: 0
+      material: COMPASS
+      name: '&aTeleportar'
+      lore:
+        - ''
+        - ' &7Clique para ir ao jogador'
+        - ' &7mais próximo da arena.'
+        - ''
+    vanish:
+      slot: 1
+      material: WATCH
+      name: '&eVanish'
+      lore:
+        - ''
+        - ' &7Clique para ativar/desativar'
+        - ' &7o vanish.'
+        - ''
+    fly:
+      slot: 2
+      material: FEATHER
+      name: '&bFly'
+      lore:
+        - ''
+        - ' &7Clique para ativar/desativar'
+        - ' &7o voo.'
+        - ''
+    kits:
+      slot: 3
+      material: CHEST
+      name: '&6Testar Kits'
+      lore:
+        - ''
+        - ' &7Abre o seletor de kits.'
+        - ''
+    apply:
+      slot: 4
+      material: DIAMOND_SWORD
+      name: '&aAplicar Kit'
+      lore:
+        - ''
+        - ' &7Aplica os kits selecionados'
+        - ' &7para teste.'
+        - ''
+    feast:
+      slot: 5
+      material: NETHER_STAR
+      name: '&6Iniciar Feast'
+      lore:
+        - ''
+        - ' &7Clique para nascer o feast.'
+        - ''
+    final:
+      slot: 6
+      material: BEACON
+      name: '&cArena Final'
+      lore:
+        - ''
+        - ' &7Clique para nascer a arena final.'
+        - ''
+    soup:
+      slot: 7
+      material: MUSHROOM_SOUP
+      name: '&aEncher sopas'
+      lore:
+        - ''
+        - ' &7Preenche o inventário com sopas.'
+        - ''
+    heal:
+      slot: 9
+      material: GOLDEN_APPLE
+      name: '&cCurar'
+      lore:
+        - ''
+        - ' &7Restaura vida e fome.'
+        - ''
+    info:
+      slot: 10
+      material: BOOK
+      name: '&eInfo do jogador'
+      lore:
+        - ''
+        - ' &7Clique em um jogador ou no ar'
+        - ' &7para ver estatísticas.'
+        - ''
+    spawn:
+      slot: 11
+      material: PAPER
+      name: '&aIr ao spawn'
+      lore:
+        - ''
+        - ' &7Teleporta para a plataforma.'
+        - ''
+    exit:
+      slot: 8
+      material: REDSTONE
+      name: '&cSair do Admin'
+      lore:
+        - ''
+        - ' &7Clique para sair do modo admin.'
+        - ''

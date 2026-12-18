@@ -10,6 +10,7 @@
 #
 # /pvpadmin setspawn          spawn da plataforma
 # /pvpadmin setspawnpos1/2    limites da área protegida
+# /pvpadmin setexit           local de saída (sem bungeecord-mode)
 # /pvpadmin setfeast          centro do feast
 # /pvpadmin addfeastchest     baú do feast (olhando para o baú)
 # /pvpadmin setfinal          centro da arena final

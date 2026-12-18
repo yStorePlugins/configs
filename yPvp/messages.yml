@@ -36,6 +36,7 @@ chat:
     &8&m-&r &e/{cmd} setspawn &8- &7Define o spawn da plataforma.
     &8&m-&r &e/{cmd} setspawnpos1 &8- &7Define pos1 da plataforma.
     &8&m-&r &e/{cmd} setspawnpos2 &8- &7Define pos2 da plataforma.
+    &8&m-&r &e/{cmd} setexit &8- &7Define o local de saída (sem bungee).
     &8&m-&r &e/{cmd} setfeast &8- &7Define o centro do feast.
     &8&m-&r &e/{cmd} addfeastchest &8- &7Adiciona um baú do feast.
     &8&m-&r &e/{cmd} setfinal &8- &7Define o centro da arena final.
@@ -46,11 +47,13 @@ chat:
     &8&m-&r &e/{cmd} startfeast &8- &7Inicia o feast agora.
     &8&m-&r &e/{cmd} startfinal &8- &7Inicia a arena final agora.
     &8&m-&r &e/{cmd} reload &8- &7Recarrega as configurações.
+    &8&m-&r &e/admin &8- &7Entra/sai do modo admin (ferramentas).
     &8&m-&r
 
   joined: '&aVocê entrou na arena. Selecione seus kits e pule da plataforma!'
   spawn-set: '&aSpawn da plataforma definido.'
   spawn-pos-set: '&aPosição {pos} da plataforma definida.'
+  exit-set: '&aLocal de saída definido.'
   feast-set: '&aLocal do feast definido.'
   feast-chest-added: '&aBaú do feast adicionado.'
   final-set: '&aLocal da arena final definido.'
@@ -118,6 +121,20 @@ chat:
   gladiator-lose: '&cVocê perdeu o Gladiator contra {player}.'
   ability-cooldown: '&cAguarde {seconds}s para usar esta habilidade.'
   ability-no-target: '&cNenhum alvo encontrado.'
+  combat-tagged: '&cVocê está em combate! Aguarde {seconds}s.'
+  spawn-not-set: '&cO spawn da arena ainda não foi definido.'
+  arena-full: '&cA arena está cheia.'
+  not-in-spawn: '&cVocê só pode fazer isso na plataforma.'
+  event-started: '&aEvento iniciado.'
+  admin-on: '&aVocê entrou no modo admin.'
+  admin-off: '&cVocê saiu do modo admin.'
+  admin-vanish-on: '&7Vanish &aativado.'
+  admin-vanish-off: '&7Vanish &cdesativado.'
+  admin-fly-on: '&7Fly &aativado.'
+  admin-fly-off: '&7Fly &cdesativado.'
+  admin-no-player: '&cNenhum jogador por perto.'
+  admin-soups: '&aInventário preenchido com sopas.'
+  admin-heal: '&aVida e fome restauradas.'
 
 # Títulos exibidos ao jogador (use <nl> para separar título e subtítulo)
 title:
