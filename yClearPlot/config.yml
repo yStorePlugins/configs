@@ -55,6 +55,8 @@ general:
   need-shift: true
   # Abrir o menu de confirmação
   open-menu: true
+  # Gastar o limpador se não houver blocos para limpar
+  consume-empty: false
   # Utilizar o WorldEdit
   worldedit: false
   # Limpar de forma instantânea
