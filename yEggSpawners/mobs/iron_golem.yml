@@ -1,0 +1,71 @@
+# Identificador único do mob (usado em comandos, banco de dados e placeholders).
+id: 'iron_golem'
+# Ordem de exibição na loja, menus e encantamentos globais.
+order: 2
+# Nome formatado exibido nos menus, mensagens e hologramas.
+name: '&2Golem de Ferro'
+
+# Tipo de entidade Bukkit principal (usado como hitbox e visual padrão).
+entity-type: 'IRON_GOLEM'
+# Entidade alternativa caso o servidor esteja em uma versão que não possua a principal.
+fallback-entity-type: 'IRON_GOLEM'
+
+# Integração opcional com MythicMobs (deixe vazio '' para não usar).
+mythic-mob: ''
+# Integração opcional com ModelEngine (deixe vazio '' para não usar).
+model-engine: ''
+
+# Entidade 3D exclusiva do yStore Plus (ModelPets do yPlugins).
+model-3d:
+  enabled: true
+  model: 'golem_mithril'
+  y-offset: 0.0
+
+# Vida máxima do mob (em pontos de vida).
+health: 40.0
+
+# Formato do holograma exibido acima do mob.
+hologram-format: '&f[{amount}x] {mob}'
+hologram-offset: 2.8
+
+mcmmo:
+  swords: 1
+  axes: 1
+  unarmed: 1
+
+# Configuração do item Ovo entregue ao jogador e usado nos geradores.
+egg-item:
+  material: 'MONSTER_EGG:99'
+  name: '&2Ovo de Golem de Ferro'
+  lore:
+    - ''
+    - ' &7Clique direito em um Gerador de Ovos'
+    - ' &7para invocar um &2Golem de Ferro&7.'
+
+egg-prices:
+  price1:
+    provider: 'coins'
+    amount: 12000.0
+
+drop-item:
+  material: 'PRISMARINE_SHARD'
+  name: '&fLingote de Ferro'
+
+drop-prices:
+  price1:
+    provider: 'coins'
+    amount: 50.0
+
+enchantments:
+  looting:
+    max-level: 50
+    prices:
+      price1:
+        provider: 'pontos'
+        amount: 150.0
+  kill-stack:
+    max-level: 50
+    prices:
+      price1:
+        provider: 'pontos'
+        amount: 200.0

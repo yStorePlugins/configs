@@ -1,0 +1,84 @@
+# Identificador único do mob (usado em comandos, banco de dados e placeholders).
+id: 'bee'
+# Ordem de exibição na loja, menus e encantamentos globais.
+order: 1
+# Nome formatado exibido nos menus, mensagens e hologramas.
+name: '&eAbelha'
+
+# Tipo de entidade Bukkit principal (usado como hitbox e visual padrão).
+entity-type: 'BEE'
+# Entidade alternativa caso o servidor esteja em uma versão que não possua a principal.
+fallback-entity-type: 'SILVERFISH'
+
+# Integração opcional com MythicMobs (deixe vazio '' para não usar).
+mythic-mob: ''
+# Integração opcional com ModelEngine (deixe vazio '' para não usar).
+model-engine: ''
+
+# Entidade 3D exclusiva do yStore Plus (ModelPets do yPlugins).
+# Se o servidor possuir yStore Plus ativo e estiver na 1.19.4+, este modelo 3D
+# será renderizado sobre uma hitbox invisível para manter o combate normal.
+# Lista de modelos em: plugins/yPlugins/modelpets/models/
+model-3d:
+  # Ativar ou desativar o modelo 3D para este mob.
+  enabled: true
+  # ID do arquivo .yml do modelo em plugins/yPlugins/modelpets/models/ (sem .yml).
+  model: 'abelha'
+  # Ajuste fino de altura (eixo Y) específico deste modelo.
+  y-offset: 0.0
+
+# Vida máxima do mob (em pontos de vida).
+health: 20.0
+
+# Formato do holograma exibido acima do mob.
+# Placeholders: {amount}, {mob}
+hologram-format: '&f[{amount}x] {mob}'
+hologram-offset: 1.0
+
+# XP de mcMMO / ySkills ao abater (multiplicado pela quantidade do stack).
+mcmmo:
+  swords: 1
+  axes: 1
+  unarmed: 1
+
+# Configuração do item Ovo entregue ao jogador e usado nos geradores.
+egg-item:
+  material: 'MONSTER_EGG:95'
+  name: '&eOvo de Abelha'
+  lore:
+    - ''
+    - ' &7Clique direito em um Gerador de Ovos'
+    - ' &7para invocar uma &eAbelha&7.'
+
+# Preços unitários do ovo na loja (/spawners) — formato multi-economia yStore.
+# Você pode adicionar várias entradas (price1, price2, ...) usando chaves de economies.yml.
+egg-prices:
+  price1:
+    provider: 'coins'
+    amount: 5000.0
+
+# Configuração do drop virtual gerado ao abater este mob.
+drop-item:
+  material: 'IRON_NUGGET'
+  name: '&fFavo de Mel'
+
+# Valores unitários pagos por cada drop vendido no armazém — formato multi-economia yStore.
+drop-prices:
+  price1:
+    provider: 'coins'
+    amount: 25.0
+
+# Configuração dos Encantamentos Globais exclusivos deste mob — formato multi-economia yStore.
+enchantments:
+  looting:
+    max-level: 50
+    prices:
+      price1:
+        provider: 'pontos'
+        amount: 100.0
+  kill-stack:
+    max-level: 50
+    prices:
+      price1:
+        provider: 'pontos'
+        amount: 150.0

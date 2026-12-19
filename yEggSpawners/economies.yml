@@ -1,0 +1,39 @@
+#     _____                                  _
+#    | ____|___ ___  _ __   ___  _ __ ___ (_) ___ ___
+#    |  _| / __/ _ \| '_ \ / _ \| '_ ` _ \| |/ _ \ __|
+#    | |__| (_| (_) | | | | (_) | | | | | | |  __\__ \
+#    |_____\___\___/|_| |_|\___/|_| |_| |_|_|\___|___/
+#
+# Sistema de multi-economias (integrado ao PointsManager do yPlugins).
+# Provedores suportados: money (Vault), playerpoints, ypoints, ycash, tokenmanager,
+# tgcash, nextcash, legendaryeconomy, entre outros suportados pelo yPlugins.
+
+# Economia padrão utilizada pelo plugin caso nenhuma seja especificada no mob.
+# Deve corresponder a uma das chaves definidas em 'economies' abaixo.
+default: coins
+
+economies:
+  # Economia usada na compra de ovos e na venda de drops do armazém.
+  coins:
+    # Identificador do provedor no PointsManager (minúsculo).
+    provider: 'Money'
+    # Nome completo exibido em mensagens.
+    display: 'Coins'
+    # Forma abreviada exibida ao lado dos valores (ex: 1.5K Coins).
+    abbreviated: 'Coins'
+    # Permissão necessária para usar esta economia (vazio = livre para todos).
+    permission: ''
+    # Permitir transações quando o jogador estiver offline.
+    allow-offline: true
+  # Economia usada na compra de Encantamentos Globais (Looting e Kill Stack).
+  pontos:
+    # Identificador do provedor no PointsManager (ex: playerpoints, ypoints, ycash).
+    provider: 'PlayerPoints'
+    # Nome completo exibido em mensagens.
+    display: 'Pontos'
+    # Forma abreviada exibida ao lado dos valores (ex: 150 Pontos).
+    abbreviated: 'Pontos'
+    # Permissão necessária para usar esta economia (vazio = livre para todos).
+    permission: ''
+    # Permitir transações quando o jogador estiver offline.
+    allow-offline: true

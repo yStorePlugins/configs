@@ -1,0 +1,472 @@
+#
+#    /\/\   ___ _ __  _   _ ___
+#   /    \ / _ \ '_ \| | | / __|
+#  / /\/\ \  __/ | | | |_| \__ \
+#  \/    \/\___|_| |_|\__,_|___/
+#
+# Sistema de menus do plugin.
+
+# Setas de navegação compartilhadas entre todos os menus.
+arrows:
+  # Botão de voltar ao menu anterior.
+  back:
+    material: 'ARROW:0'
+    name: '&cVoltar'
+    lore:
+      - ' &7Clique para voltar ao menu anterior.'
+  # Botão de página anterior (menus paginados).
+  previous:
+    material: 'ARROW:0'
+    name: '&cAnterior'
+    lore:
+      - ' &7Clique para ir à página anterior.'
+  # Botão de próxima página (menus paginados).
+  next:
+    material: 'ARROW:0'
+    name: '&aPróximo'
+    lore:
+      - ' &7Clique para ir à próxima página.'
+
+# Menu Principal do Gerador
+main:
+  # Título do inventário.
+  name: '&8Spawner'
+  # Tamanho do inventário (múltiplo de 9).
+  size: 27
+  # Slots dos botões principais.
+  upgrades-slot: 10
+  drops-slot: 11
+  eggs-slot: 12
+  friends-slot: 13
+  remove-slot: 16
+  items:
+    # Botão de upgrades do gerador (velocidade e drops).
+    # Placeholders: {interval}, {bonus}, {max_stack}
+    upgrades:
+      material: 'EXP_BOTTLE'
+      name: '&bUpgrades'
+      lore:
+        - ''
+        - ' &f▶ Intervalo: &b{interval} ticks'
+        - ' &f▶ Bônus de drops: &e{bonus}%'
+        - ' &f▶ Stack máximo: &d{max_stack}'
+        - ''
+        - ' &aClique para melhorar o gerador.'
+    # Botão de Drops (esquerdo vende tudo, direito abre o Armazém).
+    # Placeholders: {amount}, {value}
+    drops:
+      material: 'CHEST'
+      name: '&eDrops'
+      lore:
+        - ''
+        - ' &f▶ Drops Armazenados: &e{amount}'
+        - ' &f▶ Valor: &a{value}'
+        - ''
+        - ' &eClique para abrir o Armazém.'
+    # Botão de Ovos (abre o menu de ovos do gerador).
+    # Placeholders: {amount}
+    eggs:
+      material: 'MONSTER_EGG:0'
+      name: '&dOvos'
+      lore:
+        - ''
+        - ' &f▶ Total de ovos: &d{amount}'
+        - ''
+        - ' &aClique para ver/adicionar os ovos!'
+    # Botão de Amigos (abre o menu de gerenciamento de amigos).
+    # Placeholders: {amount}
+    friends:
+      material: 'SKULL_ITEM:3'
+      name: '&bAmigos'
+      lore:
+        - ''
+        - ' &f▶ Amigos: &b{amount}'
+        - ''
+        - ' &aClique para gerenciar os amigos.'
+    # Botão para remover o gerador (apenas o dono).
+    remove:
+      material: 'BARRIER'
+      name: '&cRemover Gerador'
+      lore:
+        - ''
+        - ' &7Remove este gerador e devolve'
+        - ' &7os itens configurados.'
+        - ''
+        - ' &cClique para remover.'
+
+# Menu de Armazém de Drops
+storage:
+  # Título do inventário.
+  name: '&8Spawners - Armazém'
+  size: 27
+  # Slots onde os drops armazenados serão exibidos.
+  slots: [10, 11, 12, 13, 14, 15, 16]
+  # Slot do botão voltar (-1 para desativar).
+  back-slot: 18
+  # Slot do botão de vender todos os drops (-1 para desativar).
+  sell-all-slot: 22
+  items:
+    # Template de cada drop exibido no armazém.
+    # Placeholders: {drop_name}, {mob}, {unit_value}, {amount}, {total_value}
+    drop-entry:
+      name: '{drop_name}'
+      lore:
+        - ''
+        - ' &f▶ Mob: &e{mob}'
+        - ' &f▶ Valor: &a{unit_value}'
+        - ' &f▶ Quantidade: &e{amount}'
+        - ' &f▶ Total: &a{total_value}'
+        - ''
+        - ' &aClique para vender.'
+    # Botão de vender todos os drops de uma só vez.
+    # Placeholders: {amount}, {value}
+    sell-all:
+      material: 'EMERALD'
+      name: '&aVender Todos os Drops'
+      lore:
+        - ''
+        - ' &f▶ Total de drops: &e{amount}'
+        - ' &f▶ Valor total: &a{value}'
+        - ''
+        - ' &aClique para vender tudo.'
+
+# Menu de Ovos do Gerador
+eggs:
+  name: '&8Spawners - Ovos'
+  size: 54
+  # Slots da área rolável de ovos.
+  slots: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34]
+  previous-slot: 18
+  next-slot: 26
+  back-slot: 49
+  items:
+    # Template de cada mob listado no menu de ovos.
+    # Placeholders: {mob}, {amount}, {inv_amount}
+    egg-entry:
+      name: '&d{mob}'
+      lore:
+        - ''
+        - ' &f▶ Ovos no gerador: &e{amount}'
+        - ' &f▶ Ovos no inventário: &a{inv_amount}'
+        - ''
+        - ' &aClique esquerdo para adicionar ovos do inventário.'
+        - ' &eClique direito para retirar 1 ovo (Shift: 64).'
+
+# Menu de Amigos do Gerador
+friends:
+  name: '&8Spawners - Amigos'
+  size: 54
+  slots: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34]
+  previous-slot: 18
+  next-slot: 26
+  back-slot: 48
+  # Slot do botão para adicionar um novo amigo via chat.
+  add-slot: 50
+  items:
+    # Template da cabeça de cada amigo listado. Placeholders: {friend}
+    friend-entry:
+      material: '{player}'
+      name: '&b{friend}'
+      lore:
+        - ''
+        - ' &f▶ Pode matar mobs e abrir este gerador.'
+        - ''
+        - ' &cClique para remover este amigo.'
+    # Botão de adicionar amigo.
+    add-friend:
+      material: 'EMERALD'
+      name: '&aAdicionar Amigo'
+      lore:
+        - ''
+        - ' &7Clique para digitar o nick do jogador'
+        - ' &7que deseja adicionar como amigo.'
+
+# Menu da Loja Global de Ovos
+shop:
+  name: '&8Spawners'
+  size: 54
+  slots: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34]
+  previous-slot: 18
+  next-slot: 26
+  # Slots dos atalhos inferiores (Ranking e Encantamentos Globais).
+  ranking-slot: 48
+  enchants-slot: 50
+  items:
+    # Template de cada ovo à venda na loja. Placeholders: {mob}, {price}
+    shop-entry:
+      name: '&d{mob}'
+      lore:
+        - ''
+        - ' &f▶ Coloque este ovo em um gerador.'
+        - ' &f▶ Preço: &6{price}'
+        - ''
+        - ' &aClique para comprar via menu.'
+    # Botão que abre o Ranking de Spawners.
+    ranking:
+      material: 'NAME_TAG'
+      name: '&eTop Spawners - Ranking'
+      lore:
+        - ''
+        - ' &7Veja os jogadores com mais ovos'
+        - ' &7ativos em seus geradores.'
+        - ''
+        - ' &aClique para abrir.'
+    # Botão que abre os Encantamentos Globais.
+    enchants:
+      material: 'DIAMOND_SWORD'
+      glow: true
+      name: '&dEncantamentos'
+      lore:
+        - ''
+        - ' &7Evolua &fLooting &7e &fKill Stack'
+        - ' &7na espada de spawners.'
+        - ''
+        - ' &aClique para abrir.'
+
+# Menu de Compra Rápida de Ovos
+buy-egg:
+  name: '&8Spawners - Comprar Ovo'
+  size: 27
+  back-slot: 18
+  # Quantidades pré-definidas exibidas no menu.
+  presets:
+    preset1:
+      slot: 10
+      amount: 1
+    preset2:
+      slot: 11
+      amount: 8
+    preset3:
+      slot: 12
+      amount: 16
+    preset4:
+      slot: 14
+      amount: 32
+    preset5:
+      slot: 15
+      amount: 64
+  # Slot da opção de digitar quantidade personalizada no chat.
+  custom-slot: 16
+  items:
+    # Template de cada botão de quantidade. Placeholders: {amount}, {mob}, {price}
+    preset:
+      name: '&aComprar {amount}x &f{mob}'
+      lore:
+        - ''
+        - ' &f▶ Quantidade: &e{amount}x'
+        - ' &f▶ Preço: &6{price}'
+        - ''
+        - ' &aClique para comprar.'
+    # Botão de quantidade personalizada via chat.
+    custom:
+      material: 'SIGN'
+      name: '&eQuantidade Personalizada'
+      lore:
+        - ''
+        - ' &7Clique para digitar no chat a'
+        - ' &7quantidade desejada.'
+
+# Menu de Ranking
+ranking:
+  name: '&8Spawners - Ranking'
+  size: 54
+  slots: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34]
+  previous-slot: 18
+  next-slot: 26
+  back-slot: 49
+  items:
+    # Template da cabeça de cada jogador no ranking.
+    # Placeholders: {pos}, {player}, {total}, {mob}, {count}
+    entry:
+      material: '{player}'
+      name: '&e#{pos} &f{player}'
+      lore-header:
+        - ''
+        - ' &f▶ Total de Ovos: &e{total}'
+        - ''
+      lore-mob-line: ' &f▶ {mob}: &d{count}'
+
+# Menu de Encantamentos Globais
+enchants:
+  name: '&8Spawners - Encantamentos'
+  size: 27
+  info-slot: 4
+  kill-stack-slot: 11
+  looting-slot: 13
+  damage-slot: 15
+  back-slot: 22
+  items:
+    # Placeholders: {looting}, {killstack}, {damage}
+    info-book:
+      material: 'BOOK'
+      glow: true
+      name: '&dEncantamentos da Espada'
+      lore:
+        - ''
+        - ' &eLooting: &f{looting}'
+        - ' &bKill Stack: &f{killstack}'
+        - ' &cDano: &f{damage}'
+    # Placeholders: {level}, {max_level}, {price}
+    kill-stack-book:
+      material: 'ENCHANTED_BOOK'
+      name: '&bLivro de Kill Stack'
+      lore:
+        - ''
+        - ' &7Aumenta quantos mobs do stack'
+        - ' &7são abatidos por golpe.'
+        - ''
+        - ' &f▶ Level Atual: &a{level}&7/{max_level}'
+        - ' &f▶ Preço: &b{price}'
+        - ''
+        - ' &aClique para comprar.'
+    looting-book:
+      material: 'ENCHANTED_BOOK'
+      name: '&eLivro de Looting'
+      lore:
+        - ''
+        - ' &7Aumenta a quantidade de drops'
+        - ' &7gerados ao abater.'
+        - ''
+        - ' &f▶ Level Atual: &a{level}&7/{max_level}'
+        - ' &f▶ Preço: &b{price}'
+        - ''
+        - ' &aClique para comprar.'
+    damage-book:
+      material: 'ENCHANTED_BOOK'
+      name: '&cLivro de Dano'
+      lore:
+        - ''
+        - ' &7Aumenta o dano causado'
+        - ' &7nos mobs dos geradores.'
+        - ''
+        - ' &f▶ Level Atual: &a{level}&7/{max_level}'
+        - ' &f▶ Preço: &b{price}'
+        - ''
+        - ' &aClique para comprar.'
+
+# Menu de Compra de Encantamentos
+buy-enchant:
+  name: '&8Spawners - Comprar {enchant}'
+  size: 27
+  back-slot: 18
+  presets:
+    preset1:
+      slot: 10
+      amount: 1
+    preset2:
+      slot: 11
+      amount: 5
+    preset3:
+      slot: 12
+      amount: 10
+    preset4:
+      slot: 14
+      amount: 25
+    preset5:
+      slot: 15
+      amount: 50
+  custom-slot: 16
+  items:
+    # Placeholders: {amount}, {mob}, {enchant}, {price}
+    preset:
+      name: '&aComprar {amount}x &d{enchant} &f{mob}'
+      lore:
+        - ''
+        - ' &f▶ Encantamento: &d{enchant}'
+        - ' &f▶ Mob: &e{mob}'
+        - ' &f▶ Quantidade: &e{amount}x'
+        - ' &f▶ Preço: &b{price}'
+        - ''
+        - ' &aClique para comprar.'
+    custom:
+      material: 'SIGN'
+      name: '&eQuantidade Personalizada'
+      lore:
+        - ''
+        - ' &7Clique para digitar no chat a'
+        - ' &7quantidade desejada.'
+
+# Menu de Upgrades do Gerador
+upgrades:
+  name: '&8Spawners - Upgrades'
+  size: 27
+  speed-slot: 11
+  stack-slot: 13
+  drops-slot: 15
+  back-slot: 22
+  items:
+    # Placeholders: {level}, {max_level}, {interval}, {price}
+    speed:
+      material: 'SUGAR'
+      name: '&bUpgrade de Velocidade'
+      lore:
+        - ''
+        - ' &7Reduz o tempo para os mobs'
+        - ' &7voltarem a nascer.'
+        - ''
+        - ' &f▶ Nível: &b{level}&7/{max_level}'
+        - ' &f▶ Intervalo: &e{interval} ticks'
+        - ' &f▶ Preço: &6{price}'
+        - ''
+        - ' &aClique para comprar.'
+    # Placeholders: {level}, {max_level}, {max_stack}, {price}
+    stack:
+      material: 'CHEST'
+      name: '&dUpgrade de Stack Máximo'
+      lore:
+        - ''
+        - ' &7Aumenta o limite de stack'
+        - ' &7por tipo de mob neste gerador.'
+        - ''
+        - ' &f▶ Nível: &d{level}&7/{max_level}'
+        - ' &f▶ Stack máximo: &e{max_stack}'
+        - ' &f▶ Preço: &6{price}'
+        - ''
+        - ' &aClique para comprar.'
+    # Placeholders: {level}, {max_level}, {bonus}, {price}
+    drops:
+      material: 'GOLD_INGOT'
+      name: '&eUpgrade de Drops'
+      lore:
+        - ''
+        - ' &7Aumenta a quantidade de drops'
+        - ' &7gerados ao abater os mobs.'
+        - ''
+        - ' &f▶ Nível: &e{level}&7/{max_level}'
+        - ' &f▶ Bônus: &a{bonus}%'
+        - ' &f▶ Preço: &6{price}'
+        - ''
+        - ' &aClique para comprar.'
+
+# Menu de Compra de Upgrades
+buy-upgrade:
+  name: '&8Spawners - Comprar {upgrade}'
+  size: 27
+  back-slot: 18
+  presets:
+    preset1:
+      slot: 10
+      amount: 1
+    preset2:
+      slot: 11
+      amount: 5
+    preset3:
+      slot: 12
+      amount: 10
+    preset4:
+      slot: 14
+      amount: 25
+    preset5:
+      slot: 15
+      amount: 50
+  items:
+    # Placeholders: {amount}, {upgrade}, {price}
+    preset:
+      name: '&aComprar {amount}x &d{upgrade}'
+      lore:
+        - ''
+        - ' &f▶ Upgrade: &d{upgrade}'
+        - ' &f▶ Quantidade: &e{amount}x'
+        - ' &f▶ Preço: &6{price}'
+        - ''
+        - ' &aClique para comprar.'

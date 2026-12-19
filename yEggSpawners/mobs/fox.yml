@@ -1,0 +1,59 @@
+id: 'fox'
+order: 5
+name: '&6Raposa'
+
+entity-type: 'FOX'
+fallback-entity-type: 'WOLF'
+
+mythic-mob: ''
+model-engine: ''
+
+model-3d:
+  enabled: true
+  model: 'lobo'
+  y-offset: 0.0
+
+health: 35.0
+hologram-format: '&f[{amount}x] {mob}'
+hologram-offset: 1.4
+
+mcmmo:
+  swords: 1
+  axes: 1
+  unarmed: 1
+
+egg-item:
+  material: 'MONSTER_EGG:95'
+  name: '&6Ovo de Raposa'
+  lore:
+    - ''
+    - ' &7Clique direito em um Gerador de Ovos'
+    - ' &7para invocar uma &6Raposa&7.'
+
+egg-prices:
+  price1:
+    provider: 'coins'
+    amount: 80000.0
+
+drop-item:
+  material: 'BLAZE_POWDER'
+  name: '&6Pó de Blaze'
+
+drop-prices:
+  price1:
+    provider: 'coins'
+    amount: 200.0
+
+enchantments:
+  looting:
+    max-level: 50
+    prices:
+      price1:
+        provider: 'pontos'
+        amount: 420.0
+  kill-stack:
+    max-level: 50
+    prices:
+      price1:
+        provider: 'pontos'
+        amount: 500.0

@@ -1,0 +1,59 @@
+id: 'ravager'
+order: 7
+name: '&cDevastador'
+
+entity-type: 'RAVAGER'
+fallback-entity-type: 'COW'
+
+mythic-mob: ''
+model-engine: ''
+
+model-3d:
+  enabled: true
+  model: 'vaca_cogumelo'
+  y-offset: 0.0
+
+health: 60.0
+hologram-format: '&f[{amount}x] {mob}'
+hologram-offset: 2.6
+
+mcmmo:
+  swords: 1
+  axes: 1
+  unarmed: 1
+
+egg-item:
+  material: 'MONSTER_EGG:92'
+  name: '&cOvo de Devastador'
+  lore:
+    - ''
+    - ' &7Clique direito em um Gerador de Ovos'
+    - ' &7para invocar um &cDevastador&7.'
+
+egg-prices:
+  price1:
+    provider: 'coins'
+    amount: 300000.0
+
+drop-item:
+  material: 'GHAST_TEAR'
+  name: '&cLágrima de Ghast'
+
+drop-prices:
+  price1:
+    provider: 'coins'
+    amount: 500.0
+
+enchantments:
+  looting:
+    max-level: 50
+    prices:
+      price1:
+        provider: 'pontos'
+        amount: 850.0
+  kill-stack:
+    max-level: 50
+    prices:
+      price1:
+        provider: 'pontos'
+        amount: 1000.0

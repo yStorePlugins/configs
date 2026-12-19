@@ -1,0 +1,122 @@
+#
+#    /\/\   ___ ___ ___  __ _  __ _  ___  ___
+#   /    \ / _ / __/ __|/ _` |/ _` |/ _ \/ __|
+#  / /\/\ \  __\__ \__ \ (_| | (_| |  __/\__ \
+#  \/    \/\___|___/___/\__,_|\__, |\___||___/
+#                             |___/
+#
+# Mensagens do plugin.
+# Suporta códigos de cor legacy (&a, &l) e hexadecimal (&#FF55FF).
+# Deixe vazio '' para desativar uma mensagem específica.
+
+# Mensagens exibidas no chat (agrupadas por sistema).
+chat:
+  # Mensagens gerais de comando e validação.
+  syntax: '&cUso incorreto. Utilize: &7{syntax}'
+  target: '&cJogador não encontrado ou offline.'
+  number: '&cDigite um número inteiro válido maior que zero.'
+  permission: '&cVocê não possui permissão para executar esta ação.'
+  plot-permission: '&cVocê não tem permissão neste plot para realizar esta ação.'
+  console: '&cEste comando só pode ser executado por jogadores.'
+  cancelled: '&cOperação cancelada.'
+  reload: '&aConfigurações recarregadas com sucesso!'
+
+  # Ajuda exibida para jogadores comuns. Placeholders: {cmd}
+  help: |
+
+    &5&l Spawners &7- &fComandos
+     &d/{cmd} &7- &fAbre a loja de ovos.
+     &d/{cmd} loja &7- &fAbre a loja de ovos.
+     &d/{cmd} top &7- &fAbre o ranking de spawners.
+     &d/{cmd} encantamentos &7- &fAbre os encantamentos globais.
+     &d/{cmd} ajuda &7- &fMostra esta lista de comandos.
+
+  # Ajuda exibida para administradores (yeggspawners.admin). Placeholders: {cmd}
+  admin-help: |
+
+    &5&l Spawners &7- &fComandos (Admin)
+     &d/{cmd} &7- &fAbre a loja de ovos.
+     &d/{cmd} top &7- &fAbre o ranking de spawners.
+     &d/{cmd} encantamentos &7- &fAbre os encantamentos globais.
+      &d/{cmd} givegerador <jogador> [quantia] &7- &fEntrega geradores.
+      &d/{cmd} giveovo <jogador> <mob> [quantia] &7- &fEntrega ovos de mob.
+      &d/{cmd} giveespada <jogador> [quantia] &7- &fEntrega a espada de encantamentos.
+      &d/{cmd} reload &7- &fRecarrega as configurações.
+
+  # Mensagens do sistema de geradores.
+  generator-placed: '&aVocê colocou um &5Gerador de Ovos&a! Clique com um ovo para iniciar.'
+  generator-broken: '&eVocê removeu seu &5Gerador de Ovos&e. Seus itens foram devolvidos.'
+  generator-give: '&aVocê entregou &f{amount}x &5Gerador de Ovos &apara &f{player}&a.'
+  generator-received: '&aVocê recebeu &f{amount}x &5Gerador de Ovos&a.'
+  generator-not-owner: '&cApenas o dono ou amigos autorizados podem acessar este gerador.'
+  generator-only-owner: '&cApenas o dono pode realizar esta ação neste gerador.'
+  generator-world-blocked: '&cVocê não pode colocar geradores neste mundo.'
+  sword-give: '&aVocê entregou &f{amount}x &dEspada de Spawners &apara &f{player}&a.'
+  sword-received: '&aVocê recebeu &f{amount}x &dEspada de Spawners&a.'
+  sword-required: '&cSegure a &dEspada de Spawners &cpara usar encantamentos.'
+
+  # Mensagens do sistema de ovos e loja.
+  egg-added: '&aForam adicionados &f{amount} &aovo(s) de &f{mob} &aao gerador.'
+  egg-give: '&aVocê entregou &f{amount}x &aovo(s) de &f{mob} &apara &f{player}&a.'
+  egg-received: '&aVocê recebeu &f{amount}x &aovo(s) de &f{mob}&a.'
+  egg-invalid: '&cMob inválido. Mobs disponíveis: &7{mobs}'
+  egg-withdrawn: '&aVocê retirou &f{amount}x &aovo(s) de &f{mob} &ado gerador.'
+  egg-none-in-inv: '&cVocê não possui ovos de &f{mob} &cno inventário.'
+  egg-bought: '&aVocê comprou &f{amount}x &aovo(s) de &f{mob} &apor &6{price}&a.'
+
+  # Mensagens do sistema de armazém e venda de drops.
+  drop-sold: '&aForam vendidos &f{amount} &adrops por &6{value}&a.'
+  drop-none: '&cNão há drops armazenados para vender.'
+
+  # Mensagens do sistema de encantamentos globais e multi-economia.
+  # Placeholders de no-balance: {provider}, {required}, {balance}
+  enchant-bought: '&aVocê comprou &f{amount} &aLivro(s) de &d{enchant} &f{mob}&a.'
+  enchant-max-level: '&cVocê já atingiu o nível máximo (&f{max}&c) de &d{enchant} &cpara &f{mob}&c.'
+  upgrade-bought: '&aVocê comprou &f{amount} &aníve(is) de &d{upgrade}&a. Nível atual: &f{level}&a.'
+  upgrade-max-level: '&cVocê já atingiu o nível máximo (&f{max}&c) de &d{upgrade}&c.'
+  no-balance: '&cSaldo insuficiente em &f{provider}&c! Você precisa de &6{required} &ce possui &6{balance}&c.'
+
+  # Mensagens do sistema de amigos do gerador.
+  friend-added: '&aO jogador &f{friend} &afoi adicionado como amigo deste gerador.'
+  friend-removed: '&eO jogador &f{friend} &efoi removido dos amigos deste gerador.'
+  friend-exists: '&cO jogador &f{friend} &cjá é amigo deste gerador.'
+  friend-not-found: '&cJogador não encontrado.'
+  friend-self: '&cVocê não pode adicionar a si mesmo como amigo.'
+  friend-max: '&cEste gerador atingiu o limite máximo de amigos (&f{max}&c).'
+
+  # Prompts interativos no chat.
+  # Placeholders: {mob}, {enchant}, {price}, {cancel}, {timeout}
+  chat-buy-egg-prompt: |
+
+    &eDigite a quantidade que deseja comprar:
+    &7Mob: &f{mob} &7| Preço unitário: &6{price}
+    &7Digite &c{cancel} &7para cancelar &8(auto-cancel em {timeout}s)&7.
+
+  chat-buy-enchant-prompt: |
+
+    &eDigite a quantidade que deseja comprar:
+    &7Encantamento: &d{enchant} &f{mob} &7| Preço unitário: &b{price}
+    &7Digite &c{cancel} &7para cancelar &8(auto-cancel em {timeout}s)&7.
+
+  chat-add-friend-prompt: |
+
+    &eDigite o nick do jogador que deseja adicionar como amigo:
+    &7Digite &c{cancel} &7para cancelar &8(auto-cancel em {timeout}s)&7.
+
+  chat-timeout: '&cTempo esgotado! Operação cancelada automaticamente.'
+  chat-command-blocked: '&cVocê não pode usar comandos agora. Digite &f{cancel} &cpara cancelar.'
+
+# Mensagens exibidas na Actionbar do jogador.
+actionbar:
+  # Exibida ao abater mobs de um gerador. Placeholders: {mob}, {killed}, {drops}, {remaining}
+  mob-kill: '&5{mob} &7| &f-{killed}x &7| &a+{drops} drops armazenados'
+  # Exibida ao vender drops. Placeholders: {amount}, {value}
+  drop-sold: '&a+{value} &7({amount} drops vendidos)'
+
+# Títulos exibidos na tela do jogador (utilize <nl> para separar título e subtítulo).
+title:
+  # Exibido ao adicionar ovos em um gerador. Placeholders: {amount}, {mob}
+  egg-added: '&5+{amount} Ovo(s)<nl>&f{mob} adicionado ao gerador!'
+  # Exibido ao comprar encantamentos globais. Placeholders: {amount}, {enchant}, {mob}, {level}
+  enchant-bought: '&d+{amount} {enchant}<nl>&f{mob} agora está nível {level}!'
+  upgrade-bought: '&d+{amount} {upgrade}<nl>&fAgora está nível {level}!'

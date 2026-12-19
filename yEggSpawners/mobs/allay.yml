@@ -1,0 +1,59 @@
+id: 'allay'
+order: 4
+name: '&bAllay'
+
+entity-type: 'ALLAY'
+fallback-entity-type: 'BAT'
+
+mythic-mob: ''
+model-engine: ''
+
+model-3d:
+  enabled: true
+  model: 'wisp_auralis'
+  y-offset: 0.0
+
+health: 30.0
+hologram-format: '&f[{amount}x] {mob}'
+hologram-offset: 1.0
+
+mcmmo:
+  swords: 1
+  axes: 1
+  unarmed: 1
+
+egg-item:
+  material: 'MONSTER_EGG:65'
+  name: '&bOvo de Allay'
+  lore:
+    - ''
+    - ' &7Clique direito em um Gerador de Ovos'
+    - ' &7para invocar um &bAllay&7.'
+
+egg-prices:
+  price1:
+    provider: 'coins'
+    amount: 45000.0
+
+drop-item:
+  material: 'NETHER_STAR'
+  name: '&bEstrela do Nether'
+
+drop-prices:
+  price1:
+    provider: 'coins'
+    amount: 130.0
+
+enchantments:
+  looting:
+    max-level: 50
+    prices:
+      price1:
+        provider: 'pontos'
+        amount: 300.0
+  kill-stack:
+    max-level: 50
+    prices:
+      price1:
+        provider: 'pontos'
+        amount: 380.0

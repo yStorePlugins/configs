@@ -1,0 +1,323 @@
+#         _____             ____
+#  _   _ | ____|__ _  __ _ / ___| _ __   __ ___      ___ __   ___ _ __ ___
+# | | | ||  _| / _` |/ _` |\___ \| '_ \ / _` \ \ /\ / / '_ \ / _ \ '__/ __|
+# | |_| || |__| (_| | (_| | ___) | |_) | (_| |\ V  V /| | | |  __/ |  \__ \
+#  \__, ||_____\__, |\__, ||____/| .__/ \__,_| \_/\_/ |_| |_|\___|_|  |___/
+#  |___/       |___/ |___/       |_|
+#
+# Discord: discord.ystoreplugins.com.br
+# Site: ystoreplugins.com.br
+#
+
+# Modo de depuração para correção de problemas no plugin.
+debug-mode: false
+
+#      ___      _        _
+#     /   \__ _| |_ __ _| |__   __ _ ___  ___
+#    / /\ / _` | __/ _` | '_ \ / _` / __|/ _ \
+#   / /_// (_| | || (_| | |_) | (_| \__ \  __/
+#  /___,' \__,_|\__\__,_|_.__/ \__,_|___/\___|
+#
+# Configurações do banco de dados.
+
+database:
+  # Determina o tipo de banco de dados. Valores válidos: [SQLITE, MYSQL, HIKARI (recomendado)]
+  storage-type: SQLITE
+
+  # Dados para conexão ao banco de dados MYSQL / HIKARI.
+  data:
+    # Endereço de conexão do banco de dados. [EX: 127.0.0.1]
+    host: localhost
+    # Porta de conexão do banco de dados. [EX: 3306]
+    port: 3306
+    # Nome do banco de dados a ser conectado. [EX: minecraft]
+    database: ''
+    # Usuário de conexão. [EX: root]
+    username: ''
+    # Senha do usuário de conexão. [EX: 123]
+    password: ''
+
+# Configurações do servidor redis.
+# Utilize apenas se desejar sincronização entre múltiplos servidores.
+redis:
+  # Ativar ou desativar o uso do Redis.
+  enabled: false
+  # Endereço do servidor Redis.
+  host: localhost
+  # Porta do servidor Redis.
+  port: 6379
+  # Senha de autenticação do Redis (deixe vazio se não usar).
+  password: ''
+
+#   __      _   _   _
+#  / _\ ___| |_| |_(_)_ __   __ _ ___
+#  \ \ / _ \ __| __| | '_ \ / _` / __|
+#  _\ \  __/ |_| |_| | | | | (_| \__ \
+#  \__/\___|\__|\__|_|_| |_|\__, |___/
+#                           |___/
+#
+# Sistemas principais.
+
+# Delay para carregar os dados depois do login.
+# Necessário para usar em servidor de mina separado.
+# Recomendado: 20 ticks
+login-delay: 20
+
+# Identificadores das skills (mcMMO / ySkills via yPlotCore).
+skills:
+  swords: 'SWORDS'
+  axes: 'AXES'
+  unarmed: 'UNARMED'
+
+# Sistemas gerais do plugin.
+general:
+  # Item do bloco Gerador entregue através do comando /spawners givegerador.
+  generator-item:
+    # Material do bloco (ex: MOB_SPAWNER ou SPAWNER).
+    material: 'MOB_SPAWNER'
+    # Nome exibido no item do gerador.
+    name: '&5Gerador de Ovos'
+    # Descrição (lore) do item do gerador.
+    # {storage} é substituído pela lore de dados salvos (ovos, stack, drops, upgrades).
+    lore:
+      - ''
+      - ' &7Coloque este bloco no chão e clique com'
+      - ' &7botão direito segurando um Ovo de Mob.'
+      - ''
+      - ' &aClique direito para gerenciar.'
+      - '{storage}'
+    # Lore extra quando o gerador possui dados salvos no NBT.
+    # Placeholders: {eggs}, {stack}, {drops}, {speed}, {drop_level}, {mobs}
+    storage-lore:
+      - ''
+      - ' &f▶ Ovos: &d{eggs}'
+      - ' &f▶ Stack: &e{stack}'
+      - ' &f▶ Drops: &a{drops}'
+      - ' &f▶ Velocidade: &b{speed}'
+      - ' &f▶ Drops Upg: &e{drop_level}'
+      - '{mobs}'
+    # Linha gerada por mob em {mobs}. Placeholders: {mob}, {eggs}, {stack}, {drops}
+    storage-mob-line: ' &7▸ {mob}&8: &d{eggs} ovos &8| &e{stack} stack &8| &a{drops} drops'
+
+  # Item da espada entregue através do comando /spawners giveespada.
+  # Os encantamentos de Looting, Dano e Kill Stack ficam nesta espada.
+  sword-item:
+    material: 'DIAMOND_SWORD'
+    glow: true
+    name: '&dEspada de Spawners'
+    lore:
+      - ''
+      - ' &7Use esta espada para aplicar Looting'
+      - ' &7e Kill Stack ao abater mobs dos geradores.'
+      - ''
+      - '{enchants}'
+    # Linhas de encantamentos globais. Placeholders: {looting}, {killstack}, {damage}
+    enchant-lines:
+      - ' &eLooting: &f{looting}'
+      - ' &bKill Stack: &f{killstack}'
+      - ' &cDano: &f{damage}'
+    # Exibida no lugar de {enchants} quando a espada não tem níveis.
+    enchant-empty: ' &7Nenhum encantamento aplicado.'
+
+  # Visual do gerador no mundo
+  # Prioridade: model-engine > head-entity > glass > bloco vanilla (generator-item).
+  generator-display:
+    # Modelo 3D do ModelEngine (plugin ModelEngine necessário). Deixa o bloco como AR.
+    model-engine:
+      enabled: false
+      model: ''
+    # ArmorStand virtual com o item na cabeça (bloco fica AR).
+    head-entity:
+      enabled: true
+      material: 'MOB_SPAWNER'
+      animation: true
+      up-down: true
+      # Altura máxima que o head sobe (blocos).
+      up-max: 0.6
+      # Altura máxima que o head desce (blocos).
+      down-max: 0.8
+      # Velocidade do sobe e desce (radianos por tick). Quanto maior, mais rápido. Recomendado: 0.08
+      speed: 0.08
+      shake: false
+      rotate: true
+    # Bloco de vidro + ArmorStand com o item na cabeça.
+    glass:
+      enabled: false
+      material: 'STAINED_GLASS'
+      head: 'MOB_SPAWNER'
+      data: 10
+      off-set: -1.2
+
+  # Integração com sistemas de Plots/Terrenos (PlotSquared, yPlots, yTerrenos, etc.).
+  plot:
+    # Ativar verificação de permissão de plot ao colocar, quebrar, interagir ou matar mobs.
+    enabled: false
+    # Permitir colocar geradores APENAS dentro de plots (bloqueia fora de plots).
+    only-in-plots: false
+    # Remover geradores automaticamente quando o plot for limpo.
+    remove-on-clear: true
+    # Remover geradores automaticamente quando o plot for deletado.
+    remove-on-delete: true
+    # Remover geradores automaticamente quando o plot mudar de dono.
+    remove-on-transfer: false
+
+  # Exibir holograma acima do bloco do gerador.
+  generator-hologram: true
+  # Altura (offset Y) do holograma do gerador caso esteja ativado.
+  generator-hologram-offset: 2.2
+  # Linhas exibidas no holograma do gerador.
+  # Placeholders: {owner}, {eggs}, {drops}
+  generator-hologram-lines:
+    - '&5Gerador de Ovos'
+    - '&fDono: &7{owner}'
+    - '&fOvos: &e{eggs}'
+
+  # Raio em blocos onde os diferentes mobs ficam posicionados ao redor do gerador.
+  spawn-radius: 2.2
+  # Altura (offset Y) do holograma exibido acima de cada mob.
+  mob-hologram-offset: 2.3
+  # Intervalo em ticks para sincronizar mobs e hologramas em chunks carregadas.
+  mob-sync-ticks: 20
+  # Intervalo em ticks de cada ciclo de spawn. A cada ciclo o stack soma a quantia de ovos daquele tipo.
+  spawn-interval-ticks: 200
+  # Redução do intervalo (em ticks) por nível do upgrade de velocidade.
+  spawn-speed-per-level: 10
+  # Intervalo mínimo em ticks, mesmo com o upgrade no nível máximo.
+  spawn-min-interval-ticks: 20
+  # Se true, o holograma fica 0x após zerar o stack até o próximo ciclo somar novamente.
+  keep-stack-zero-until-spawn: true
+
+  # Upgrades do gerador (velocidade de spawn e quantidade de drops).
+  upgrades:
+    speed:
+      max-level: 50
+      prices:
+        coins: 10000
+    drops:
+      max-level: 50
+      # Multiplicador extra de drops por nível (1.0 + level * per-level).
+      per-level: 0.1
+      prices:
+        coins: 10000
+    stack:
+      # Stack máximo inicial por tipo de mob (sem upgrades).
+      base: 64
+      max-level: 50
+      # Stack extra por nível de upgrade.
+      per-level: 16
+      prices:
+        coins: 10000
+
+  # Encantamentos globais da espada (valem para todos os mobs).
+  enchants:
+    looting:
+      max-level: 50
+      prices:
+        coins: 1000
+    kill-stack:
+      max-level: 50
+      prices:
+        coins: 1000
+    damage:
+      max-level: 50
+      # Dano extra = base + (nível * per-level)
+      base: 0.0
+      per-level: 1.0
+      prices:
+        coins: 1000
+
+  # Efeito de partículas ao inserir ovos no gerador.
+  particles:
+    # Ativar ou desativar as partículas.
+    enabled: true
+    # Quantidade de partículas geradas por inserção.
+    count: 18
+    # Raio de espalhamento das partículas ao redor do bloco.
+    radius: 0.9
+
+  # Fórmula do encantamento global Kill Stack.
+  # Quantidade abatida por golpe fatal = base + (level * per-level).
+  kill-stack:
+    base: 1
+    per-level: 1
+    # Ao matar segurando shift, mata apenas 1 mob do stack.
+    shift-unit: true
+    # Ao matar sem shift, mata apenas 1 mob do stack.
+    no-shift-unit: false
+
+  # Fórmula do encantamento global Looting.
+  # Multiplicador de drops por abate = base + (level * per-level).
+  looting:
+    base: 1.0
+    per-level: 0.5
+
+  # Comportamento ao quebrar um gerador no mundo.
+  break:
+    # Devolver o item do gerador ao jogador.
+    return-generator: true
+    # Devolver todos os ovos restantes no gerador ao jogador.
+    return-eggs: true
+    # Vender automaticamente os drops armazenados ao quebrar o gerador.
+    auto-sell-drops: true
+
+  # Configurações de entrada de dados pelo chat (compras de ovos, encantamentos e amigos).
+  chat-input:
+    # Palavra que o jogador digita no chat para cancelar a operação.
+    cancel-word: 'cancelar'
+    # Tempo máximo (em segundos) para auto-cancelar a operação automaticamente.
+    timeout-seconds: 30
+    # Reiniciar o contador de auto-cancel sempre que o jogador tentar novamente e errar.
+    refresh-on-error: true
+
+  # Mundos onde é proibido colocar geradores.
+  world-blacklist:
+    - 'none'
+
+  # Limite máximo de amigos por gerador (deixe 0 para infinito).
+  max-friends: 0
+
+  # Intervalo (em segundos) para recalcular o ranking de spawners.
+  ranking-update-seconds: 60
+
+# Sistema de entidades 3D (yStore+).
+# Requer servidor 1.19.4+ (Display Entities) e IP com plano yStore Plus ativo no site.
+# Em servidores sem Plus ou versões antigas, o plugin faz fallback automático para o mob padrão.
+model-3d:
+  # Ativar renderização de modelos 3D nos mobs configurados em mobs/*.yml.
+  enabled: true
+  # Distância máxima (em blocos) para os jogadores visualizarem os modelos 3D.
+  view-distance: 32.0
+  # Ajuste global de altura (eixo Y) aplicado sobre a posição dos modelos 3D.
+  y-offset: 0.0
+  # Envio opcional do resource pack dos modelos (plugins/yPlugins/modelpets/yPlugins-ModelPets.zip).
+  # Se outro plugin (como o yPets) já envia o resource pack, mantenha send-on-join: false.
+  resource-pack:
+    # Link público direto (HTTP/HTTPS) para o zip do resource pack.
+    url: ''
+    # Enviar automaticamente quando o jogador entrar no servidor.
+    send-on-join: false
+
+# Textos de status exibidos nos menus e placeholders.
+status:
+  enabled: '&aAtivado'
+  disabled: '&cDesativado'
+
+# Sons reproduzidos pelo plugin.
+# Deixe vazio '' para desativar um som específico.
+sounds:
+  # Som ao adicionar ovos no gerador.
+  egg-add: 'ENTITY_EXPERIENCE_ORB_PICKUP'
+  # Som ao vender drops do armazém.
+  drop-sell: 'ENTITY_PLAYER_LEVELUP'
+  # Som ao comprar ovos na loja.
+  egg-buy: 'ENTITY_EXPERIENCE_ORB_PICKUP'
+  # Som ao comprar níveis de encantamentos globais.
+  enchant-buy: 'BLOCK_ENCHANTMENT_TABLE_USE'
+  # Som ao colocar um gerador no chão.
+  generator-place: 'BLOCK_STONE_PLACE'
+  # Som ao quebrar um gerador.
+  generator-break: 'BLOCK_STONE_BREAK'
+  # Som de navegação / clique em menus.
+  menu-click: 'UI_BUTTON_CLICK'
+  # Som ao ocorrer erro ou saldo insuficiente.
+  error: 'ENTITY_VILLAGER_NO'

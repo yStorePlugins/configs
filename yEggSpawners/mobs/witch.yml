@@ -1,0 +1,59 @@
+id: 'witch'
+order: 6
+name: '&5Bruxa'
+
+entity-type: 'WITCH'
+fallback-entity-type: 'WITCH'
+
+mythic-mob: ''
+model-engine: ''
+
+model-3d:
+  enabled: true
+  model: 'enderman'
+  y-offset: 0.0
+
+health: 45.0
+hologram-format: '&f[{amount}x] {mob}'
+hologram-offset: 2.2
+
+mcmmo:
+  swords: 1
+  axes: 1
+  unarmed: 1
+
+egg-item:
+  material: 'MONSTER_EGG:66'
+  name: '&5Ovo de Bruxa'
+  lore:
+    - ''
+    - ' &7Clique direito em um Gerador de Ovos'
+    - ' &7para invocar uma &5Bruxa&7.'
+
+egg-prices:
+  price1:
+    provider: 'coins'
+    amount: 150000.0
+
+drop-item:
+  material: 'ENDER_PEARL'
+  name: '&5Pérola do End'
+
+drop-prices:
+  price1:
+    provider: 'coins'
+    amount: 320.0
+
+enchantments:
+  looting:
+    max-level: 50
+    prices:
+      price1:
+        provider: 'pontos'
+        amount: 600.0
+  kill-stack:
+    max-level: 50
+    prices:
+      price1:
+        provider: 'pontos'
+        amount: 750.0
