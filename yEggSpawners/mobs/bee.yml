@@ -67,18 +67,3 @@ drop-prices:
   price1:
     provider: 'coins'
     amount: 25.0
-
-# Configuração dos Encantamentos Globais exclusivos deste mob — formato multi-economia yStore.
-enchantments:
-  looting:
-    max-level: 50
-    prices:
-      price1:
-        provider: 'pontos'
-        amount: 100.0
-  kill-stack:
-    max-level: 50
-    prices:
-      price1:
-        provider: 'pontos'
-        amount: 150.0

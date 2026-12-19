@@ -43,17 +43,3 @@ drop-prices:
   price1:
     provider: 'coins'
     amount: 200.0
-
-enchantments:
-  looting:
-    max-level: 50
-    prices:
-      price1:
-        provider: 'pontos'
-        amount: 420.0
-  kill-stack:
-    max-level: 50
-    prices:
-      price1:
-        provider: 'pontos'
-        amount: 500.0
