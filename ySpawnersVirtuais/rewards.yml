@@ -1,0 +1,21 @@
+# Recompensas sorteadas ao matar mobs (influenciadas pelo encantamento "Sortudo" da espada matadora).
+rewards:
+  reco1:
+    # Item entregue quando command.enabled = false (formato SetupItem).
+    item:
+      material: 'STONE'
+      amount: 64
+      glow: true
+      name: '&8Pedra'
+      lore:
+        - '&aVocê ganhou uma pedra!'
+      # Encantamentos extras no formato NOME:NIVEL (deixe [] se não quiser).
+      enchants: []
+    # Chance base em porcentagem (0.0 a 100.0).
+    chance: 30.0
+    command:
+      # true = executa os comandos abaixo em vez de entregar o item.
+      enabled: false
+      # Placeholder disponível: {player}
+      list:
+        - 'give {player} stone 1'

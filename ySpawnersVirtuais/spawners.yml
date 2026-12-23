@@ -1,18 +1,16 @@
-Spawners:
-  1:
-    # Esta opção servirá para usar nos comandos de setspawn e delspawn
-    # Caso não esteja definida, irá pegar o nome da seção que neste caso é (1)
-    # Defina identificadores diferentes para cada spawner
-    Identificador: 'Creeper'
-    # Item do spawner.
-    Item:
-      CustomSkull: false
-      URL: ''
-      ID: 383
-      Data: 50
-      Glow: true
-      Name: '&aSpawner de Creeper'
-      Lore:
+# Cada seção dentro de "spawners" representa um gerador único.
+# Placeholders na lore do item: {ativo}, {quantia}, {tempo}, {tempoplayer}
+# Lista de EntityTypes: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
+spawners:
+  '1':
+    # Identificador amigável usado em /spawners setspawn e delspawn.
+    # Caso omitido, será utilizada a própria chave da seção ("1").
+    identifier: 'Creeper'
+    item:
+      material: 'MONSTER_EGG:50'
+      glow: true
+      name: '&aSpawner de Creeper'
+      lore:
         - ''
         - '&fAtivo: {ativo}'
         - '&fQuantidade: &b{quantia}'
@@ -23,28 +21,26 @@ Spawners:
         - '&7Clique com o scroll para remover o local de spawn.'
         - '&7Clique com shift+botão esquerdo para recolher.'
         - ''
-    # Delay para spawnar um mob.
-    Delay de spawn: 5 # Em segundos
-    # Mob que será spawnado.
-    # Lista de entidades (1.8.x): https://helpch.at/docs/1.8.8/org/bukkit/entity/EntityType.html
-    Tipo: 'CREEPER'
-    # Data que será liberado o spawner para ser comprado na loja.
-    Libera em: '01/01/2020-10:00'
-    # Opções de compra.
-    Comprar:
-      # Preço de cada spawner.
-      Preco: 100.0
-      # Permissão para comprar o spawner.
-      Permissao: 'yspawners.creeper'
-  2:
-    Item:
-      CustomSkull: false
-      URL: ''
-      ID: 383
-      Data: 54
-      Glow: true
-      Name: '&aSpawner de Zumbi'
-      Lore:
+    # Intervalo base em segundos entre cada ciclo de spawn.
+    spawn-delay: 5
+    # Entidade Bukkit que será gerada.
+    entity-type: 'CREEPER'
+    # Data/hora em que o spawner é liberado na loja (formato dd/MM/yyyy-HH:mm ou '0').
+    unlock-at: '01/01/2020-10:00'
+    buy:
+      # Preço unitário na loja.
+      price: 100.0
+      # Provedor de economia definido em economies.yml (padrão: 'money').
+      economy: 'money'
+      # Permissão exigida para comprar (deixe '' para liberar para todos).
+      permission: 'yspawners.creeper'
+  '2':
+    identifier: 'Zumbi'
+    item:
+      material: 'MONSTER_EGG:54'
+      glow: true
+      name: '&aSpawner de Zumbi'
+      lore:
         - ''
         - '&fAtivo: {ativo}'
         - '&fQuantidade: &b{quantia}'
@@ -55,9 +51,10 @@ Spawners:
         - '&7Clique com o scroll para remover o local de spawn.'
         - '&7Clique com shift+botão esquerdo para recolher.'
         - ''
-    Delay de spawn: 10 #em segundos
-    Tipo: 'ZOMBIE'
-    Libera em: '16/10/2020-10:00'
-    Comprar:
-      Preco: 110.0
-      Permissao: 'yspawners.zumbi'
+    spawn-delay: 10
+    entity-type: 'ZOMBIE'
+    unlock-at: '16/10/2020-10:00'
+    buy:
+      price: 110.0
+      economy: 'money'
+      permission: 'yspawners.zumbi'

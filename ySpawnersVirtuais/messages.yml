@@ -1,0 +1,139 @@
+#
+#    /\/\   ___  ___ ___  __ _  __ _  ___  ___
+#   /    \ / _ \/ __/ __|/ _` |/ _` |/ _ \/ __|
+#  / /\/\ \  __/\__ \__ \ (_| | (_| |  __/\__ \
+#  \/    \/\___||___/___/\__,_|\__, |\___||___/
+#                              |___/
+#
+# Mensagens a serem enviadas pelo plugin.
+
+chat:
+  # Erros gerais de comando e permissão.
+  permission: '&cVocê não tem permissão para usar isto.'
+  console: '&cEste comando só pode ser utilizado por jogadores.'
+  target: '&cJogador não encontrado.'
+  number: '&cO argumento informado não é um número válido.'
+  syntax: '&cSintaxe incorreta. Use: &7{syntax}'
+  reload: '&aConfigurações do ySpawnersVirtuais recarregadas com sucesso!'
+
+  # Ajuda exibida para jogadores comuns. Placeholder: {cmd}
+  help: |
+
+    &e&l ySpawnersVirtuais &8- &7Comandos
+    &e/{cmd} &8- &7Abre o menu principal de geradores.
+    &e/{cmd} setspawn <spawner> &8- &7Define o local de spawn do gerador.
+    &e/{cmd} delspawn <spawner> &8- &7Remove o local de spawn do gerador.
+    &e/limite &8- &7Visualiza seus limites atuais.
+
+  # Ajuda completa exibida para administradores. Placeholder: {cmd}
+  help-admin: |
+
+    &e&l ySpawnersVirtuais &8- &7Comandos Administrativos
+    &e/{cmd} &8- &7Abre o menu principal de geradores.
+    &e/{cmd} setspawn <spawner> &8- &7Define o local de spawn do gerador.
+    &e/{cmd} delspawn <spawner> &8- &7Remove o local de spawn do gerador.
+    &e/{cmd} espada [player] &8- &7Entrega a espada matadora.
+    &e/{cmd} givespawner <item/direto> <player> <spawner> <qtd> &8- &7Dá spawners.
+    &e/{cmd} givelimite <player> <qtd> &8- &7Dá limite de compra.
+    &e/{cmd} givelimitespawners <player> <qtd> &8- &7Dá limite de spawners.
+    &e/{cmd} givelimitedrops <player> <qtd> &8- &7Dá limite de drops.
+    &e/{cmd} reload &8- &7Recarrega todas as configurações.
+
+  # Sistema da espada matadora.
+  slayer-disabled: '&cO sistema de espada matadora está desativado.'
+  # Placeholder: {player}
+  slayer-given: '&aEspada matadora entregue ao jogador &f{player}&a.'
+  slayer-required: '&cVocê necessita da espada matadora para matar estes mobs.'
+
+  # Economia, loja e compras.
+  # Placeholders: {money}, {economy}
+  no-money: '&cDesculpe, mas você não possui &7{money} {economy}&c.'
+  # Placeholders: {quantia}, {spawner}
+  bought-spawner: '&aObrigado pela compra! Você adquiriu &f{quantia}x &7Spawner ({spawner}&7)&a.'
+  bought-upgrade: '&aVocê adquiriu esta melhoria com sucesso!'
+  cancelled: '&cVocê cancelou a operação.'
+  # Prompt para digitar quantidade no chat.
+  type-amount: |
+
+    &aDigite a quantidade de spawners que deseja.
+    &7Para cancelar digite &ncancelar&7.
+
+  # Locais de spawn e terrenos (PlotSquared).
+  location-not-set: '&cO local de spawn deste spawner ainda não foi definido.'
+  location-set: '&aVocê definiu o local de spawn deste spawner com sucesso.'
+  location-removed: '&aVocê removeu o local de spawn deste spawner.'
+  plot-no-permission: '&cVocê não possui permissão neste terreno.'
+  plot-already-set: '&cJá existe um spawner deste tipo definido neste terreno.'
+
+  # Armazém virtual.
+  cannot-sell: '&cA venda direta de drops está bloqueada.'
+  cannot-collect: '&cA coleta física de drops está bloqueada.'
+  # Placeholders: {quantia}, {item}, {preco}
+  sold-drops: '&aVocê vendeu &7{quantia}x {item} &apor &7{preco}&a.'
+  inv-full: '&cSeu inventário está cheio.'
+  no-xp: '&cVocê não possui XP de evolução suficiente para isto.'
+
+  # Limites e itens ativáveis.
+  # Placeholder: {limite}
+  insufficient-limit: '&cVocê não possui limite suficiente. Disponível: &7{limite}&c.'
+  max-limit: '&cVocê já atingiu o limite máximo permitido.'
+  # Placeholders: {player}, {quantia}
+  gave-limit: '&aVocê entregou &e{quantia} &ade limite para o jogador &e{player}&a.'
+  compacted-limits: '&aVocê compactou todos os seus limites do inventário em 1 só.'
+  # Placeholder: {quantia}
+  activated-limit: '&aVocê ativou &e{quantia} &ade limite com sucesso.'
+
+  # Spawners (dar, armazenar, recolher).
+  # Placeholders: {quantia}, {spawner}
+  stored-spawner: '&aVocê armazenou &7{quantia}x &aspawner(s) de &7({spawner}&7)&a.'
+  # Placeholders: {quantia}, {spawner}, {player}
+  gave-spawner: '&aVocê entregou &7{quantia}x &aspawner(s) de &7({spawner}&7) &apara &7{player}&a.'
+  # Placeholders: {quantia}, {spawner}
+  collected-spawner: '&aVocê recolheu &7{quantia}x &aspawner(s) de &7({spawner}&7)&a.'
+  insufficient-spawners: '&cVocê não possui spawners suficientes.'
+  # Placeholder: {spawners}
+  spawner-not-found: |
+
+    &cSpawner não encontrado.
+    &eSpawners disponíveis: &f{spawners}
+
+  # Placeholder: {spawners}
+  your-spawners: |
+
+    &cVocê não possui este spawner.
+    &7Disponíveis: &f{spawners}
+
+  # Consulta de limites (/limite).
+  # Placeholders: {limite_compra}, {limite_spawners}, {limite_drops}
+  your-limits: |
+
+    &bInformações sobre seus limites:
+    &bLimite de compra: &7{limite_compra}
+    &bLimite de spawners: &7{limite_spawners}
+    &bLimite de drops: &7{limite_drops}
+
+  # Placeholders: {player}, {limite_compra}, {limite_spawners}, {limite_drops}
+  player-limits: |
+
+    &bInformações sobre os limites de &f{player}&b:
+    &bLimite de compra: &7{limite_compra}
+    &bLimite de spawners: &7{limite_spawners}
+    &bLimite de drops: &7{limite_drops}
+
+  # Inspeção de mob stackado (clique direito no mob).
+  # Placeholders: {mob}, {xp}, {spawner}, {dono}, {quantidade}
+  mob-inspect: |
+
+    &cTipo do mob: &7{mob}
+    &cXP de evolução dropável: &7{xp}
+    &cSpawnado por: &7{spawner}
+    &cDono do spawner: &7{dono}
+    &cQuantidade stackada: &7{quantidade}
+
+actionbar:
+  # Placeholder: {quantia}, {spawner}
+  bought-spawner: ''
+
+title:
+  # Exemplo: "&aCompra realizada!<nl>&7Você adquiriu {quantia}x {spawner}"
+  bought-spawner: ''

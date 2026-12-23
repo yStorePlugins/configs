@@ -1,11 +1,10 @@
-# Cadastro dos mobs e drops dos spawners.
-# Obs: Será necessário configurar o drop na precos.yml.
-# Lista de entidades (1.8.x): https://helpch.at/docs/1.8.8/org/bukkit/entity/EntityType.html
-Mobs:
+# Cada chave deve corresponder a um EntityType válido do Spigot.
+# IMPORTANTE: o "drop" configurado aqui deve existir também em prices.yml.
+mobs:
   CREEPER:
-    # Drop que será armazenado ao matar este mob.
-    Drop: '289:0'
-    # Quantia de XP que será dada ao matar este mob.
-    XP: 20
-    # Deixe 0 para ser o do vanilla.
-    Quantia: 1
+    # Item dropado no formato ID:DATA (ex: '289:0' = Pólvora).
+    drop: '289:0'
+    # XP de evolução concedido ao matar o mob.
+    xp: 20
+    # Quantidade base de drops por mob (deixe 0 para usar o drop vanilla).
+    amount: 1

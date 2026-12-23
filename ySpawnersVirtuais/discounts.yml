@@ -1,0 +1,8 @@
+# Descontos aplicados na loja de spawners e na loja de melhorias.
+# Quanto maior a "order", maior a prioridade quando stack-bonuses = false.
+discounts:
+  vip:
+    permission: 'yspawners.vip'
+    # Porcentagem de desconto (ex: 10.0 = -10%).
+    discount: 10.0
+    order: 1

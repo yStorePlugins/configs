@@ -1,0 +1,11 @@
+# Configure aqui o preço de venda de cada drop registrado em mobs.yml.
+prices:
+  preco1:
+    # Deve ser idêntico ao campo "drop" de mobs.yml.
+    drop: '289:0'
+    # Preço unitário ao vender no armazém.
+    price: 10.0
+    # Economia creditada ao vender (chave de economies.yml).
+    economy: 'money'
+    # Nome de exibição do drop no armazém e nas mensagens.
+    name: '&cPólvora'

@@ -1,0 +1,46 @@
+#  _____                                  _
+# | ____| ___  ___  _ __   ___  _ __ ___ (_) ___  ___
+# |  _|  / __|/ _ \| '_ \ / _ \| '_ ` _ \| |/ _ \/ __|
+# | |___| (__| (_) | | | | (_) | | | | | | |  __/\__ \
+# |_____|\___|\___/|_| |_|\___/|_| |_| |_|_|\___||___/
+
+# Economia padrão utilizada quando nenhum provedor específico for informado.
+# Deve corresponder a uma das chaves definidas em "economies" abaixo.
+default: 'money'
+
+economies:
+  money:
+    # Identificador exato enviado ao PointsManager (minúsculo internamente).
+    provider: 'money'
+    # Nome legível exibido nas mensagens.
+    display: '&aCoins'
+    # Forma abreviada usada em lores e preços.
+    abbreviated: 'coins'
+    # Símbolo monetário.
+    symbol: '$'
+    # Permissão necessária para usar este provedor (deixe '' para liberar).
+    permission: ''
+    # Permite transações mesmo se o jogador estiver offline.
+    allow-offline: true
+    # Ícone de exibição em menus (formato SetupItem).
+    item-settings:
+      material: 'GOLD_INGOT'
+      name: '&aCoins'
+      lore:
+        - ''
+        - ' &7Saldo atual: &a{balance}'
+        - ''
+  playerpoints:
+    provider: 'playerpoints'
+    display: '&bPontos'
+    abbreviated: 'pts'
+    symbol: '✦'
+    permission: ''
+    allow-offline: true
+    item-settings:
+      material: 'EMERALD'
+      name: '&bPontos'
+      lore:
+        - ''
+        - ' &7Saldo atual: &b{balance}'
+        - ''

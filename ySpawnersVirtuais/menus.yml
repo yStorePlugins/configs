@@ -1,0 +1,326 @@
+#
+#    /\/\   ___ _ __  _   _ ___
+#   /    \ / _ \ '_ \| | | / __|
+#  / /\/\ \  __/ | | | |_| \__ \
+#  \/    \/\___|_| |_|\__,_|___/
+#
+# Sistema de menus.
+
+# Setas dos menus.
+arrows:
+  back:
+    material: 'ARROW'
+    glow: true
+    name: '&cVoltar'
+    lore:
+      - ''
+      - '&7Clique para voltar ao menu anterior.'
+      - ''
+  previous:
+    material: 'ARROW'
+    glow: true
+    name: '&cPágina anterior'
+    lore:
+      - ''
+      - '&7Clique para ir à página anterior.'
+      - ''
+  next:
+    material: 'ARROW'
+    glow: true
+    name: '&aPróxima página'
+    lore:
+      - ''
+      - '&7Clique para ir à próxima página.'
+      - ''
+
+# Menu principal
+main:
+  name: '&8Geradores - Principal'
+  size: 27
+  items:
+    # Cabeça do jogador com resumo geral.
+    # Placeholders: {player}, {ativos}, {dropsarmazenados}, {xp},
+    # {tempomin}, {tempomax}, {tempo}, {dropbonusmin}, {dropbonusmax},
+    # {dropbonus}, {bonusvendamin}, {bonusvendamax}, {bonusvenda}
+    profile:
+      slot: 10
+      name: '&f{player}'
+      lore:
+        - ''
+        - '&fGeradores ativos: &a{ativos}&fx.'
+        - '&fDrops armazenados: &a{dropsarmazenados}&fx.'
+        - ''
+        - '&fXP de evolução: &a{xp}&f.'
+        - ''
+        - '&e⭐ Melhorias'
+        - ''
+        - '&f > Tempo de spawn: &7({tempomin}/{tempomax}) &e-{tempo}s'
+        - '&f > Drop bônus: &7({dropbonusmin}/{dropbonusmax}) &e+{dropbonus}%'
+        - '&f > Bônus de venda: &7({bonusvendamin}/{bonusvendamax}) &e+{bonusvenda}%'
+        - ''
+    # Placeholders: {geradores}, {limite}
+    spawners:
+      slot: 11
+      material: '4faaf642babf93f96e146e2bb7b3cd70a4ec9d17f4a2957a99e2d8ed5bc8306d'
+      glow: false
+      name: '&eGeradores'
+      lore:
+        - '&7Clique para acessar seus geradores.'
+        - '&fGeradores sendo usados: &a{geradores}&f.'
+        - '&fSeu limite: &a{limite}&f.'
+    # Placeholders: {drops}, {limite}
+    warehouse:
+      slot: 12
+      material: '95732d3e57b9a62159b35d2754574452a32b4c221fc4fd363bff522ff04a577e'
+      glow: false
+      name: '&bArmazém'
+      lore:
+        - '&7Clique para acessar seu armazém.'
+        - '&fDrops disponíveis: &a{drops}x&f.'
+        - '&fSeu limite: &a{limite}&f.'
+    shop:
+      slot: 15
+      material: 'GOLD_INGOT'
+      glow: false
+      name: '&aLoja'
+      lore:
+        - '&7Clique para comprar geradores e melhorias.'
+    top:
+      slot: 16
+      material: '15a7ee9a86de203674a93b570bc8992e500363dd32f2b9813daaeeabccf92151'
+      glow: true
+      name: '&eTOP Geradores'
+      lore:
+        - '&7Clique para ver os jogadores com o maior'
+        - '&7valor de geradores acumulados.'
+
+# Menu de loja
+shop:
+  name: '&8Geradores - Loja'
+  size: 27
+  back-slot: 9
+  items:
+    spawners:
+      slot: 12
+      material: '4faaf642babf93f96e146e2bb7b3cd70a4ec9d17f4a2957a99e2d8ed5bc8306d'
+      glow: false
+      name: '&eGeradores'
+      lore:
+        - '&7Clique para abrir a loja de geradores.'
+    upgrades:
+      slot: 15
+      material: 'e9e4bdcf172d5dc77c2bd4e37ad985399a9f2cdebf72463929ea4b666ef6f80'
+      glow: false
+      name: '&aMelhorias'
+      lore:
+        - '&7Clique para comprar melhorias para'
+        - '&7os seus geradores.'
+
+# Menu de upgrades
+shop-upgrades:
+  name: '&8Geradores - Melhorias'
+  size: 27
+  back-slot: 9
+  items:
+    drop-bonus:
+      slot: 12
+      material: '4cb3acdc11ca747bf710e59f4c8e9b3d949fdd364c6869831ca878f0763d1787'
+      glow: false
+      name: '&aDrop bônus'
+      lore:
+        - ''
+        - '&fSeu nível: &e{playerlevel}&f.'
+        - '&fPróximo: &e{proximolevel} &f- &7(&a{preco}c &7(&e-{desconto}%&7)&7)&f.'
+        - ''
+        - '&aClique para comprar.'
+        - ''
+      lore-max:
+        - ''
+        - '&aVocê já está no nível'
+        - '&amáximo do drop bônus.'
+        - ''
+    spawn-speed:
+      slot: 13
+      material: '81359b8150b25cca5dc3a92ece02f2dfb6a5235d4f7bffacc3934880033a7'
+      glow: false
+      name: '&aSpawnar mais rápido'
+      lore:
+        - ''
+        - '&fSeu nível: &e{playerlevel}s'
+        - '&fPróximo: &e{proximolevel}s &f- &7(&a{preco}c &7(&e-{desconto}%&7)&7)&f.'
+        - ''
+        - '&aClique para comprar.'
+        - ''
+      lore-max:
+        - ''
+        - '&aVocê já está no nível'
+        - '&amáximo de spawnar rápido.'
+        - ''
+    sell-bonus:
+      slot: 14
+      material: '7e3deb57eaa2f4d403ad57283ce8b41805ee5b6de912ee2b4ea736a9d1f465a7'
+      glow: false
+      name: '&aBônus de venda'
+      lore:
+        - ''
+        - '&fSeu nível: &b{playerlevel}%'
+        - '&fPróximo: &b{proximolevel}% &f- &7(&a{preco}c &7(&e-{desconto}%&7)&7)&f.'
+        - ''
+        - '&aClique para comprar.'
+        - ''
+      lore-max:
+        - ''
+        - '&aVocê já está no nível'
+        - '&amáximo do bônus de venda.'
+        - ''
+
+# Menu de loja de spawners
+shop-spawners:
+  name: '&8Geradores - SLoja'
+  size: 27
+  slots: [11, 12, 13, 14, 15]
+  back-slot: 9
+  previous-slot: 10
+  next-slot: 17
+  # Cabeça de perfil exibindo o limite de compra. Placeholders: {player}, {limite}
+  limit-profile:
+    slot: 4
+    name: '&b{player}'
+    lore:
+      - '&fVocê possui &a{limite} &fem limite.'
+
+# Menu de armazém de spawners
+spawners:
+  name: '&8Spawners - Armazenados'
+  size: 54
+  slots: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34, 37, 38, 39, 40, 41, 42, 43]
+  back-slot: 45
+  previous-slot: 18
+  next-slot: 26
+  empty:
+    slot: 22
+    material: 'HOPPER_MINECART'
+    glow: true
+    name: '&cVazio'
+    lore:
+      - '&7Você não possui nenhum spawner.'
+
+# Menu de armazém de drops
+warehouse:
+  name: '&8Armazém'
+  size: 54
+  slots: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34, 37, 38, 39, 40, 41, 42, 43]
+  back-slot: 45
+  previous-slot: 18
+  next-slot: 26
+  empty:
+    slot: 22
+    material: 'HOPPER_MINECART'
+    glow: true
+    name: '&cVazio'
+    lore:
+      - '&7Você não possui nenhum drop.'
+  # Item de cada drop armazenado.
+  # Placeholders: {item}, {quantia}, {preco}, {precototal}, {playerbonus}, {bonus}
+  item:
+    name: '&b{item}'
+    lore:
+      - ''
+      - '&fQuantidade: &b{quantia}'
+      - '&fPreço unitário: &a{preco}'
+      - '&fPreço total: &a{precototal} &f+ (&a{playerbonus}% &f+ &a{bonus}%&f).'
+      - ''
+      - '&7Clique com botão esquerdo para vender.'
+      - '&7Clique com botão direito para recolher.'
+
+# Menu de evolução da espada
+slayer:
+  name: '&8Evolução da espada'
+  size: 36
+  items:
+    # Placeholder: {xp}
+    profile:
+      slot: 4
+      lore:
+        - ''
+        - '&eQuantia de XP: &a{xp}&e.'
+    # Placeholders: {agora}, {proximo}, {max}, {porcentagem_agora}, {porcentagem_prox}, {preco}
+    looting:
+      slot: 20
+      material: 'EMERALD'
+      glow: true
+      name: '&eLooting'
+      lore:
+        - ''
+        - '&7Este encantamento permite multiplicar seus drops.'
+        - ''
+        - '&7Seu nível: &f{agora} &7(&e{porcentagem_agora}%&7)'
+        - '&7Próximo nível: &f{proximo} &f/ &7{max} &7(&e{porcentagem_prox}%&7)'
+        - '&7Custo: &f{preco}'
+        - ''
+        - '&7Clique para encantar.'
+      lore-max:
+        - ''
+        - '&7Este encantamento permite multiplicar seus drops.'
+        - ''
+        - '&cVocê chegou ao nível máximo.'
+    # Placeholders: {agora}, {proximo}, {max}, {dano_agora}, {dano_prox}, {preco}
+    damage:
+      slot: 22
+      material: 'REDSTONE'
+      glow: true
+      name: '&eDano'
+      lore:
+        - ''
+        - '&7Este encantamento permite aumentar seu dano.'
+        - ''
+        - '&7Seu nível: &f{agora} &7(&e{dano_agora}&c❤&7)'
+        - '&7Próximo nível: &f{proximo} &f/ &7{max} &7(&e{dano_prox}&c❤&7)'
+        - '&7Custo: &f{preco}'
+        - ''
+        - '&7Clique para encantar.'
+      lore-max:
+        - ''
+        - '&7Este encantamento permite aumentar seu dano.'
+        - ''
+        - '&cVocê chegou ao nível máximo.'
+    # Placeholders: {agora}, {proximo}, {max}, {porcentagem_agora}, {porcentagem_prox}, {preco}
+    lucky:
+      slot: 24
+      material: 'NETHER_STAR'
+      glow: true
+      name: '&eSortudo'
+      lore:
+        - ''
+        - '&7Este encantamento permite aumentar sua chance de'
+        - '&7ganhar recompensas.'
+        - ''
+        - '&7Seu nível: &f{agora} &7(&e{porcentagem_agora}%&7)'
+        - '&7Próximo nível: &f{proximo} &f/ &7{max} &7(&e{porcentagem_prox}%&7)'
+        - '&7Custo: &f{preco}'
+        - ''
+        - '&7Clique para encantar.'
+      lore-max:
+        - ''
+        - '&7Este encantamento permite aumentar sua chance de'
+        - '&7ganhar recompensas.'
+        - ''
+        - '&cVocê chegou ao nível máximo.'
+
+# Menu do top
+top:
+  name: '&8TOP Geradores'
+  size: 54
+  slots: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34, 37, 38, 39, 40, 41, 42, 43]
+  back-slot: 45
+  previous-slot: 18
+  next-slot: 26
+  # Placeholders: {player}, {pos}, {geradores}, {valor}
+  item:
+    name: '&b{player}'
+    lore:
+      - ''
+      - '&fPosição: &e{pos}º'
+      - '&fGeradores comprados: &e{geradores}'
+      - '&fValor atual dos geradores: &e{valor}'
+      - ''
