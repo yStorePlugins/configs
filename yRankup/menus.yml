@@ -151,6 +151,15 @@ ranks:
         - ''
         - '&d PorcoII -> PorcoI &f: &7&a{money_pig1} coins, {yrankup-head-pig_pig1} Cabeças de Porco'
         - ''
+  # Item gerado automaticamente quando ranks infinitos estão ativados
+  infinite-item:
+    material: 'PAPER'
+    name: '{tag}'
+    lore:
+      - '&7Rank: &f{name}'
+      - ''
+      - ' &7Custo: &a{money}'
+      - ''
 
 # Menu de heads
 heads:

@@ -1,3 +1,63 @@
+# Sistema de ranks infinitos (opcional)
+# Se ativado, a lista "ranks:" abaixo é ignorada e os ranks são gerados automaticamente
+infinite:
+  enabled: false
+  # Rank inicial
+  start: 0
+  # Rank máximo. -1 = infinito
+  max: -1
+  # A cada X ranks o jogador pode dar prestígio (substitui prestiges.yml need-rank)
+  prestige-every: 100
+  # Quantos ranks o menu de ranks irá pré-gerar ao redor do jogador
+  menu-limit: 100
+  # Tag e nome. Placeholders: {rank} {rank_raw}
+  tag: '&7[{rank}]'
+  name: 'Rank {rank}'
+  # Se false, as economias NÃO serão cobradas ao upar
+  consume: true
+  # Calcular o custo por potenciação (custo * 2^passos a partir do checkpoint)
+  pow: false
+  # Acréscimo em % por rank (cost-add * passos) — usado se pow: false
+  cost-add: 2.0
+  # Custo do primeiro rankup (start -> start+1)
+  first-prices:
+    price1:
+      provider: 'money'
+      price: 10000.0
+  # Checkpoints: muda o preço-base a partir do rank indicado
+  # O rank do checkpoint usa o preço definido; os seguintes calculam a partir dele
+  # pow e cost-add são opcionais (herdam os valores globais se omitidos)
+  checkpoints:
+    '50':
+      prices:
+        price1:
+          provider: 'money'
+          price: 50000.0
+    '100':
+      prices:
+        price1:
+          provider: 'money'
+          price: 200000.0
+      pow: false
+      cost-add: 5.0
+  # Ações de rankup (templates)
+  # Placeholders: {player} {rank} {rank_raw} {tag} {name}
+  # balance: {<provider>_has} {<provider>_need} {<provider>_has_time} {<provider>_need_time}
+  rankup:
+    command: []
+    messages:
+      chat: ''
+      actionbar: ''
+      title: ''
+    private-messages:
+      chat: ''
+      actionbar: '&aVocê upou para {tag}'
+      title: ''
+      balance: |
+        &6&lRANKUP! &fRequisitos para evoluir de rank:
+        &r
+        &8 * &fCoins: &2$&a{money_has}&7/&a{money_need}
+
 ranks:
   pig3:
     # Ordem do rank

@@ -1,4 +1,5 @@
 # Rank necessário para dar prestígio
+# Ignorado se ranks infinitos estiverem ativados (usa infinite.prestige-every)
 need-rank: 3
 
 # Deixe -1 para ser infinito
