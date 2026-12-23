@@ -89,6 +89,10 @@ Itens:
             Chat: '&aObrigado &f{player}&a por comprar!'
             Actionbar: '&aObrigado &f{player}&a por comprar!'
             Title: ''
+            # Mensagens enviadas para todo o servidor (opcional)
+            # Deixe [] ou apague para não usar
+            # Placeholders: {player}, {quantia}, {item}, {money_amount}, {money_symbol}...
+            Broadcast: []
          Itens:
             Pedra preciosa:
                material: STONE
@@ -147,6 +151,8 @@ Itens:
             Chat: '&aObrigado &f{player}&a por comprar!'
             Actionbar: '&aObrigado &f{player}&a por comprar!'
             Title: ''
+            # Mensagens enviadas para todo o servidor (opcional)
+            Broadcast: []
          Itens:
             Pedra preciosa:
                material: STONE
@@ -156,6 +162,9 @@ Itens:
                lore: [ '&aVocê é um mago' ]
       Vender:
          Quantia: 1
+         # Mensagens enviadas para todo o servidor ao vender (opcional)
+         Messages:
+            Broadcast: []
          Depositos:
             Deposito1:
                Tipo: 'money'
